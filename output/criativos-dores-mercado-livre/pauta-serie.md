@@ -38,6 +38,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 29 Raio-x das ferramentas do ML que você não usa | a gerar | 04/12 16h |
 | 30 Mexeu no anúncio que vendia | a gerar | 04/12 18h |
 | 31 Em qual produto reinvestir o lucro | a gerar | 04/12 20h |
+| 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -229,3 +230,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) antes de tirar dinheiro pra você, separa o que volta pro negócio; 2) põe primeiro no produto que gira rápido e deixa sobra boa por venda; 3) confere quantos dias de estoque ele ainda tem, pra não deixar zerar; 4) produto parado não recebe dinheiro novo até girar.
 - Pergunta: "Dos meus anúncios, quais vendem todo dia, deixam boa sobra por venda e têm estoque pra menos de 30 dias? Ordena por onde reinvestir primeiro."
 - Resposta: produto · vendas/dia · sobra por venda · dias de estoque · prioridade de reposição (valores de exemplo).
+
+### 32. Duas contas no mesmo marketplace — paleta rosa-chiclete (#831843 / #ec4899 / #fce7f3)
+- Gancho: "Abriu uma segunda conta achando que ia vender o dobro? Olha o que está acontecendo com as duas."
+- Passos: 1) duas contas vendendo o mesmo produto disputam o mesmo comprador, uma contra a outra; 2) cada conta junta metade das vendas e das avaliações, e nenhuma fica forte; 3) junta a força: o produto que se repete fica só na conta com melhor reputação; 4) a outra conta, se ficar, vende uma linha diferente, sem anúncio repetido.
+- Pergunta: "Compara minhas duas contas do Mercado Livre: quais produtos estão anunciados nas duas, quanto cada uma vendeu deles no último mês e qual tem a reputação melhor?"
+- Resposta: produto · vendas conta A × conta B · reputação de cada conta · "manter só na conta A" (valores de exemplo).
