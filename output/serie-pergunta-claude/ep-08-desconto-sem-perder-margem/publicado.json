@@ -1,0 +1,11 @@
+{
+ "ig_agendamento": "ig-serie-pc-08-20261128",
+ "ig_quando": "2026-11-28 16:00 BRT",
+ "previa": "https://tiops-public-assets-1785392019.s3.amazonaws.com/temp/agendados/serie-pc-08-20261128.mp4",
+ "short": {
+  "id": "jnXuCnzbg8s",
+  "url": "https://youtube.com/shorts/jnXuCnzbg8s",
+  "publica_em": "2026-11-28T19:14:08Z"
+ },
+ "cancelar": "python3 scripts/ig-agendado/agenda.py cancela serie-pc-08-20261128  +  apagar o Short jnXuCnzbg8s no YouTube Studio"
+}

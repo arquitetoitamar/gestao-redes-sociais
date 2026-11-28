@@ -17,9 +17,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | Chatiops + Claude (avulso, fora da série) | agendado IG + Shorts | 26/11 16h |
 | 9 Resumo da manhã | agendado 26/11 18h · Short opBffLjRhVU | 26/11 18h |
 | 7 Subir preço em degraus | agendado 26/11 20h · Short t9r7BvW5Z1I | 26/11 20h |
-| 8 Desconto com selo e piso de margem | a gerar | 28/11 16h |
-| 10 Números do anúncio | a gerar | 28/11 18h |
-| 13 Reclamação e reputação | a gerar | 28/11 20h |
+| 8 Desconto com selo e piso de margem | agendado 28/11 16h · Short jnXuCnzbg8s | 28/11 16h |
+| 10 Números do anúncio | agendado 28/11 18h · Short xkL5LvXH_T0 | 28/11 18h |
+| 13 Reclamação e reputação | agendado 28/11 20h · Short 0NrLUWxXtUg | 28/11 20h |
 | 12 Mesmo produto no ML e na Shopee | a gerar | 29/11 16h |
 | 14 Qual logística usar | a gerar | 29/11 18h |
 | 16 Quem vende o ano inteiro | a gerar | 29/11 20h |

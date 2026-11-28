@@ -1,0 +1,106 @@
+{
+ "num": 13,
+ "slug": "reclamacao-e-reputacao",
+ "data": "2026-11-28",
+ "hora": "20:00",
+ "paleta": {
+  "accent": "#dc2626",
+  "accent2": "#f87171",
+  "destaque": "#b91c1c",
+  "brilho": "#fef2f2"
+ },
+ "narracao": "Uma reclamação sem resposta pode derrubar a sua cor de reputação.\nFaz assim. Primeiro: responde em até vinte e quatro horas. Segundo: oferece a solução antes de virar mediação. Terceiro: olha o motivo que se repete. Quarto: corrige o anúncio que gera a reclamação, na foto, na medida ou na descrição.\nAgora, fazer essa conta em cento e cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais reclamações abertas afetam minha reputação e qual o prazo de cada uma?\nEle devolve cada reclamação com o motivo, o prazo e se pesa na reputação.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Reclamação<br><span class=\"a\">sem resposta?</span>",
+  "emoji": "👟",
+  "produto": "Tênis de corrida",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Reclamações abertas",
+    "valor": 3
+   },
+   {
+    "rotulo": "Horas sem resposta",
+    "valor": 30,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 0,
+   "para": 30
+  },
+  "alerta": "⚠ reputação pode mudar de cor"
+ },
+ "c2": {
+  "titulo": "Reclamação e reputação<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Responde rápido",
+    "em até 24 horas"
+   ],
+   [
+    "Solução primeiro",
+    "antes de virar mediação"
+   ],
+   [
+    "Motivo que se repete",
+    "é o sinal do problema"
+   ],
+   [
+    "Corrige o anúncio",
+    "foto, medida ou descrição"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 150,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo as <b>reclamações abertas</b> da conta…",
+  "prompt": "Quais reclamações abertas afetam minha reputação e qual o prazo de cada uma?",
+  "titulo": "Reclamações abertas",
+  "linhas": [
+   {
+    "emoji": "👟",
+    "nome": "Tênis de corrida",
+    "detalhe": "tamanho diferente · prazo hoje",
+    "tag": "afeta reputação"
+   },
+   {
+    "emoji": "🎒",
+    "nome": "Mochila escolar",
+    "detalhe": "não chegou · prazo 2 dias",
+    "tag": "afeta reputação"
+   },
+   {
+    "emoji": "☕",
+    "nome": "Caneca térmica",
+    "detalhe": "arrependimento · prazo 3 dias",
+    "tag": "não afeta"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "prazo",
+  "botao": "Responder agora"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Uma reclamação sem resposta pode derrubar a sua cor de reputação no Mercado Livre:\n\n1. Responde em até 24 horas.\n2. Oferece a solução antes de virar mediação.\n3. Olha o motivo que se repete: ele mostra onde está o problema.\n4. Corrige o anúncio que gera a reclamação: foto, medida ou descrição.\n\nCom 150 anúncios, acompanhar cada prazo vira correria. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as reclamações abertas da sua conta do Mercado Livre e devolve o motivo, o prazo e se pesa na reputação. Nada é respondido sem o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #vendasonline #ecommerce #inteligenciaartificial #empreendedorismo",
+ "short": {
+  "titulo": "Reclamação no Mercado Livre sem derrubar a reputação: 4 passos (e com IA) #shorts",
+  "tags": [
+   "reclamacao mercado livre",
+   "reputacao mercado livre",
+   "mediacao mercado livre",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

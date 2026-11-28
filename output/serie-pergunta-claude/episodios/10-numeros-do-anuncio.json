@@ -1,0 +1,106 @@
+{
+ "num": 10,
+ "slug": "numeros-do-anuncio",
+ "data": "2026-11-28",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#4f46e5",
+  "accent2": "#818cf8",
+  "destaque": "#4338ca",
+  "brilho": "#eef2ff"
+ },
+ "narracao": "Como saber se o seu anúncio está bom? Três números.\nFaz assim. Primeiro: de impressão pra clique, pelo menos um por cento. Segundo: abaixo disso, mexe na capa e no título. Terceiro: de visita pra venda, de dois a três por cento. Quarto: abaixo disso, o problema está dentro do anúncio: foto, descrição, preço.\nAgora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: compara meus anúncios com essas réguas. Onde cada um está travando?\nEle devolve o clique e a conversão de cada anúncio, e onde está a trava: na capa ou dentro do anúncio.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Seu anúncio está bom?<br><span class=\"a\">Três números.</span>",
+  "emoji": "🎒",
+  "produto": "Mochila para notebook",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Visitas (30 dias)",
+    "valor": 300
+   },
+   {
+    "rotulo": "Vendas",
+    "valor": 2,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 300
+  },
+  "alerta": "⚠ conversão de 0,7%"
+ },
+ "c2": {
+  "titulo": "Os números<br><span>do anúncio</span>",
+  "passos": [
+   [
+    "Impressão → clique",
+    "pelo menos 1%"
+   ],
+   [
+    "Abaixo de 1%?",
+    "mexe na capa e no título"
+   ],
+   [
+    "Visita → venda",
+    "de 2 a 3%"
+   ],
+   [
+    "Abaixo de 2%?",
+    "o problema está dentro do anúncio"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 120,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo visitas, vendas e Ads de <b>120 anúncios</b>…",
+  "prompt": "Compara meus anúncios com as réguas: clique de 1% e conversão de 2 a 3%. Onde cada um está travando?",
+  "titulo": "Onde cada anúncio trava",
+  "linhas": [
+   {
+    "emoji": "🎒",
+    "nome": "Mochila para notebook",
+    "detalhe": "clique 1,6% · conversão 0,7%",
+    "tag": "trava dentro"
+   },
+   {
+    "emoji": "🖱️",
+    "nome": "Mouse sem fio",
+    "detalhe": "clique 0,6% · conversão 2,8%",
+    "tag": "trava na capa"
+   },
+   {
+    "emoji": "⌨️",
+    "nome": "Teclado mecânico",
+    "detalhe": "clique 1,3% · conversão 2,4%",
+    "tag": "ok"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "trava",
+  "botao": "Ver o que mexer"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Como saber se o seu anúncio está bom? Três números e duas réguas:\n\n1. De impressão pra clique: pelo menos 1%.\n2. Abaixo disso, mexe na foto de capa e no título.\n3. De visita pra venda: de 2 a 3%.\n4. Abaixo disso, o problema está dentro do anúncio: foto, descrição, preço.\n\nCom 120 anúncios, fazer essa conta toda semana não cabe no dia. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê visitas e vendas da sua conta do Mercado Livre (e impressão e clique dos anúncios no Mercado Ads) e aponta onde cada um trava. Nada muda na loja sem o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #vendasonline #ecommerce #inteligenciaartificial #empreendedorismo",
+ "short": {
+  "titulo": "Seu anúncio no Mercado Livre está bom? 3 números pra saber (e com IA) #shorts",
+  "tags": [
+   "anuncio mercado livre",
+   "taxa de conversao",
+   "taxa de clique",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

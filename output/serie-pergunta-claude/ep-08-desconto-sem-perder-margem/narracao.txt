@@ -1,0 +1,5 @@
+Dá pra ganhar o selo de desconto sem tirar nada da margem.
+Faz assim. Primeiro: sobe o preço cheio e dá o desconto na central de promoções; o preço final fica o mesmo. Segundo: anota o piso de margem de cada anúncio. Terceiro: campanha pedindo desconto maior? Confere o piso antes. Quarto: desconto de cinquenta, setenta por cento vicia o cliente.
+Agora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais campanhas ativas me deixam abaixo do piso de margem?
+Ele devolve cada campanha com o preço final e marca onde fica abaixo do piso.
+Comenta CONNECT que eu te mando o link no direct.

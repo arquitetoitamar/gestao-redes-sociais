@@ -1,0 +1,106 @@
+{
+ "num": 8,
+ "slug": "desconto-sem-perder-margem",
+ "data": "2026-11-28",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#0d9488",
+  "accent2": "#2dd4bf",
+  "destaque": "#0f766e",
+  "brilho": "#f0fdfa"
+ },
+ "narracao": "Dá pra ganhar o selo de desconto sem tirar nada da margem.\nFaz assim. Primeiro: sobe o preço cheio e dá o desconto na central de promoções; o preço final fica o mesmo. Segundo: anota o piso de margem de cada anúncio. Terceiro: campanha pedindo desconto maior? Confere o piso antes. Quarto: desconto de cinquenta, setenta por cento vicia o cliente.\nAgora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais campanhas ativas me deixam abaixo do piso de margem?\nEle devolve cada campanha com o preço final e marca onde fica abaixo do piso.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Selo de desconto<br><span class=\"a\">sem perder margem?</span>",
+  "emoji": "☕",
+  "produto": "Caneca térmica",
+  "selo": "-40%",
+  "stats": [
+   {
+    "rotulo": "Desconto pedido (%)",
+    "valor": 40
+   },
+   {
+    "rotulo": "Margem (%)",
+    "valor": 3,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 22,
+   "para": 3
+  },
+  "alerta": "⚠ abaixo do piso de margem"
+ },
+ "c2": {
+  "titulo": "Selo de desconto<br><span>sem perder margem</span>",
+  "passos": [
+   [
+    "Preço cheio maior",
+    "e desconto na central: final igual"
+   ],
+   [
+    "Anota o piso",
+    "de margem de cada anúncio"
+   ],
+   [
+    "Campanha pede mais?",
+    "confere o piso antes de aceitar"
+   ],
+   [
+    "Nada de 50, 70%",
+    "desconto alto vicia o cliente"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 100,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo campanhas e promoções de <b>100 anúncios</b>…",
+  "prompt": "Quais campanhas ativas me deixam abaixo do piso de margem? Usa o piso que eu anotei de cada anúncio.",
+  "titulo": "Campanhas × piso de margem",
+  "linhas": [
+   {
+    "emoji": "☕",
+    "nome": "Caneca térmica",
+    "detalhe": "final R$ 59,90 · piso R$ 69,90",
+    "tag": "abaixo do piso"
+   },
+   {
+    "emoji": "🥤",
+    "nome": "Garrafa squeeze",
+    "detalhe": "final R$ 34,90 · piso R$ 29,90",
+    "tag": "ok"
+   },
+   {
+    "emoji": "🥡",
+    "nome": "Kit potes herméticos",
+    "detalhe": "final R$ 44,90 · piso R$ 52,00",
+    "tag": "abaixo do piso"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "piso",
+  "botao": "Revisar campanhas"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Dá pra ganhar o selo de desconto sem tirar nada da margem:\n\n1. Sobe o preço cheio e dá o desconto na central de promoções. O preço final fica o mesmo.\n2. Anota o piso de margem de cada anúncio.\n3. Campanha pedindo desconto maior? Confere o piso antes de aceitar.\n4. Desconto de 50, 70% vicia o cliente a só comprar em promoção.\n\nCom 100 anúncios e campanha nova toda semana, ninguém confere tudo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as campanhas e promoções da sua conta do Mercado Livre e marca onde o preço final fica abaixo do piso que você definiu. Nada muda na loja sem o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #vendasonline #ecommerce #inteligenciaartificial #empreendedorismo",
+ "short": {
+  "titulo": "Selo de desconto no Mercado Livre sem perder margem: 4 passos (e com IA) #shorts",
+  "tags": [
+   "desconto mercado livre",
+   "campanha mercado livre",
+   "margem de lucro",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

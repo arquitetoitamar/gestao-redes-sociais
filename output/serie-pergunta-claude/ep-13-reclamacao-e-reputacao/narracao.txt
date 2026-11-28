@@ -1,0 +1,5 @@
+Uma reclamação sem resposta pode derrubar a sua cor de reputação.
+Faz assim. Primeiro: responde em até vinte e quatro horas. Segundo: oferece a solução antes de virar mediação. Terceiro: olha o motivo que se repete. Quarto: corrige o anúncio que gera a reclamação, na foto, na medida ou na descrição.
+Agora, fazer essa conta em cento e cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais reclamações abertas afetam minha reputação e qual o prazo de cada uma?
+Ele devolve cada reclamação com o motivo, o prazo e se pesa na reputação.
+Comenta CONNECT que eu te mando o link no direct.
