@@ -817,3 +817,9 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Notícia: ritmo ~10 mil pessoas/dia → ~60 mil até 30/11 (não chega a 100 mil). Lembrete 30/11: leitura final e decidir versão em Reel.
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 11 cliques em 26/11 (meta-madeira); `bf2026-guia` 2 em 26/11 (manychat); `bf2026` 0 em 26/11.
 - WhatsApp: **falhou** (`ERR_WAPP_NOT_INITIALIZED` no Chatiops). Texto salvo em `resumo-pendente.md`.
+
+### 28/11/2026 ~16h40 — 1 milhão pausada + rodízio diário (pedido do Itamar)
+- **1 milhão de visualizações** `120255364658680007` **PAUSADA** ("sim" do Itamar à pergunta de 26/11). Acumulado: R$ 315,49 · 164.042 impressões (16,4% de 1 mi) · 130.686 pessoas. Motivo: critério do plano não atingido (~2,5 assinaturas/dia com ela no ar contra ~3 exigidas; gasto por assinatura subiu de R$ 8 para R$ 55).
+- Gasto 27/11: R$ 145,93 (A1 46,41 · remarketing 16,39 · notícia 21,29 · 1 milhão 61,84). Hoje até ~16h25: R$ 99,21. Saldo estimado agora: R$ 653 − 322,73 − 145,93 − 99,21 = **~R$ 85** → acaba na madrugada de 29/11 sem recarga. Sem o 1 milhão o gasto cai para ~R$ 80/dia.
+- Nova regra (Itamar, 28/11: "vai rotacionando para não ficar tudo na mesma coisa, vai analisando todo dia e vendo melhor estratégia de manter ou desligar"): a rotina das 08h passa a decidir sozinha — pausar anúncio/campanha que bate critério de corte e trocar criativo cansado (7+ dias ou frequência alta) pelo melhor Reel MC dos últimos 7 dias, 1 troca por campanha por dia. Orçamento, campanha nova, reativação e recarga continuam com o Itamar.
+- Rotinas de 28/11 08h (resumo) e 09h30 (perfil de referência) falharam por falta de internet (ENOTFOUND); rodadas de novo às ~16h45.
