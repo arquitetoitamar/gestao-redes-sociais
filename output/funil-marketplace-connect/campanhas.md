@@ -823,3 +823,21 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Gasto 27/11: R$ 145,93 (A1 46,41 · remarketing 16,39 · notícia 21,29 · 1 milhão 61,84). Hoje até ~16h25: R$ 99,21. Saldo estimado agora: R$ 653 − 322,73 − 145,93 − 99,21 = **~R$ 85** → acaba na madrugada de 29/11 sem recarga. Sem o 1 milhão o gasto cai para ~R$ 80/dia.
 - Nova regra (Itamar, 28/11: "vai rotacionando para não ficar tudo na mesma coisa, vai analisando todo dia e vendo melhor estratégia de manter ou desligar"): a rotina das 08h passa a decidir sozinha — pausar anúncio/campanha que bate critério de corte e trocar criativo cansado (7+ dias ou frequência alta) pelo melhor Reel MC dos últimos 7 dias, 1 troca por campanha por dia. Orçamento, campanha nova, reativação e recarga continuam com o Itamar.
 - Rotinas de 28/11 08h (resumo) e 09h30 (perfil de referência) falharam por falta de internet (ENOTFOUND); rodadas de novo às ~16h45.
+
+### 27/11/2026 (lida em 28/11 pela rotina das 08h, rodada de novo às ~16h30)
+| Campanha | 27/11 | Acumulado (até 28/11 ~16h30) |
+|---|---|---|
+| A1 Topo VSL | R$ 46,41 · 268 visitas · R$ 0,17/visita · freq. 1,00 (7 dias: 1,15) | R$ 522,83 · 3.164 visitas · R$ 0,17 |
+| Remarketing /comece | R$ 16,39 · 67 visitas · R$ 0,24/visita · freq. 1,06 (7 dias: 1,48) | R$ 191,10 · 747 visitas · R$ 0,26 · freq. 1,99 |
+| Alcance notícia | R$ 21,29 · 10.338 pessoas · R$ 1,99/mil impressões · 3 visitas | 41.958 de 100 mil pessoas · R$ 86,57 · R$ 2,06 por mil alcançados · freq. 1,08 |
+| 1 milhão (pausada 28/11) | R$ 61,84 · 28.403 impressões · R$ 2,18/mil · 14 cliques · 8 visitas | 164.131 de 1 mi (16,4%) · 130.686 pessoas · R$ 315,67 |
+- Gasto 27/11: R$ 145,93. Hoje até ~16h30: R$ 99,56. Saldo estimado: R$ 653 − 322,73 − 145,93 − 99,56 = **~R$ 85** → acaba ~29/11 à tarde. ⚠️ Recarregar hoje.
+- A1, remarketing e notícia ACTIVE, sem erro de entrega. Anúncios (3 dias): A1 Claude+ML+Shopee R$ 0,16 (R$ 156,57); MadeiraMadeira R$ 0,14 (R$ 1,84, quase não entrega); C2 PqTec R$ 0,23 (R$ 50,36); C1 R$ 0,04. Nenhum acima de R$ 0,45.
+- **Decisão diária: nenhuma mudança.** Saldo acaba em até 1 dia (regra: não trocar, anúncio novo volta para análise). Pendente para quando houver saldo: rodízio do A1 Claude+ML+Shopee (no ar desde 03/11, > 7 dias).
+- Pixel 27/11 (só navegador, dia BRT): PageView 6.407 (pico atípico, conferir robô), ConectouCanal 33, ClicouAssinar 8, ViewContent 5, CompleteRegistration 3, InitiateCheckout 1, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 5.
+- Taxa VSL → Assinar: 8 ClicouAssinar ÷ 335 visitas pagas = 2,4% (meta 5%).
+- Stripe 27/11: **5 assinaturas Marketplace Connect** (4 Plus mensal + 1 Pro Max mensal) + 1 de outro produto (não contada). 2 das 5 trazem `meta_fbp`.
+- Critério 1 milhão: 27/11 foi o melhor dia (5), mas a média com ela no ar segue perto de 3/dia; já pausada a pedido do Itamar.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 5 cliques em 27/11 e 12 em 28/11 (meta-madeira); `bf2026-guia` 1 em 27/11 (manychat); `bf2026` 0.
+- Lembrete: 30/11 fim do Alcance notícia (leitura final e decidir versão em Reel); 04/12 fim do A1 e do remarketing.
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
