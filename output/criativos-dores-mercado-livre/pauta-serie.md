@@ -39,6 +39,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 30 Mexeu no anúncio que vendia | a gerar | 04/12 18h |
 | 31 Em qual produto reinvestir o lucro | a gerar | 04/12 20h |
 | 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
+| 33 Marca dos outros no título | a gerar | 05/12 18h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -236,3 +237,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) duas contas vendendo o mesmo produto disputam o mesmo comprador, uma contra a outra; 2) cada conta junta metade das vendas e das avaliações, e nenhuma fica forte; 3) junta a força: o produto que se repete fica só na conta com melhor reputação; 4) a outra conta, se ficar, vende uma linha diferente, sem anúncio repetido.
 - Pergunta: "Compara minhas duas contas do Mercado Livre: quais produtos estão anunciados nas duas, quanto cada uma vendeu deles no último mês e qual tem a reputação melhor?"
 - Resposta: produto · vendas conta A × conta B · reputação de cada conta · "manter só na conta A" (valores de exemplo).
+
+### 33. Marca dos outros no título — paleta verde-garrafa (#14532d / #16a34a / #dcfce7)
+- Gancho: "Colocou o nome de uma marca famosa no título pra aparecer mais? Isso pode derrubar o seu anúncio."
+- Passos: 1) nome de marca no título só se você revende aquela marca com autorização; 2) "compatível com", "tipo" ou a marca no fim do título continuam sendo uso da marca; 3) varre todos os títulos e anota onde aparece marca que não é sua; 4) troca pelo que descreve o produto: tipo, medida, material, uso.
+- Pergunta: "Lista os meus anúncios ativos cujo título cita uma marca diferente da marca cadastrada no próprio anúncio, e sugere um título novo sem ela."
+- Resposta: anúncio · marca citada no título · marca do anúncio · sugestão de título sem a marca (valores de exemplo).
