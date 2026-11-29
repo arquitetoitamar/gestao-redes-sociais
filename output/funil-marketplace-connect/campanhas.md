@@ -841,3 +841,20 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 5 cliques em 27/11 e 12 em 28/11 (meta-madeira); `bf2026-guia` 1 em 27/11 (manychat); `bf2026` 0.
 - Lembrete: 30/11 fim do Alcance notícia (leitura final e decidir versão em Reel); 04/12 fim do A1 e do remarketing.
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 28/11/2026 (lida em 29/11 pela rotina das 08h, executada às ~14h35)
+| Campanha | 28/11 | Acumulado (até 29/11 ~14h35) |
+|---|---|---|
+| A1 Topo VSL | R$ 56,26 · 307 visitas · R$ 0,18/visita · freq. 1,02 (7 dias: 1,17) | R$ 542,56 · 3.283 visitas · R$ 0,17 |
+| Remarketing /comece | R$ 18,45 · 61 visitas · R$ 0,30/visita · freq. 1,07 (7 dias: 1,50) | R$ 199,10 · 777 visitas · R$ 0,26 · freq. 2,00 |
+| Alcance notícia | R$ 22,19 · 9.762 pessoas · R$ 2,17/mil impressões · 7 visitas | 46.879 de 100 mil pessoas · R$ 98,53 · R$ 2,10 por mil alcançados · freq. 1,09 |
+| 1 milhão (pausada 28/11 ~16h40) | R$ 42,40 · 19.362 impressões · R$ 2,19/mil · 16 cliques · 5 visitas | 164.282 de 1 mi (16,4%) · 130.796 pessoas · R$ 315,95 |
+- Gasto 28/11: R$ 139,30. Saldo estimado: R$ 653 − 322,73 − 145,93 − 139,30 = **~R$ 45**. ⚠️ Na prática o saldo **zerou na madrugada de 29/11**: hoje até ~14h35 o gasto total foi R$ 0,23 (A1, remarketing e notícia seguem ACTIVE, mas sem entrega). A estimativa ficou ~R$ 45 acima do real; na próxima recarga, anotar o saldo lido para zerar a conta.
+- Anúncios (3 dias): A1 Claude+ML+Shopee R$ 0,17 (R$ 151,96); MadeiraMadeira R$ 0,15 (R$ 3,78); C2 PqTec R$ 0,24 (R$ 52,12); C1 R$ 0,08 (sem visitas). Nenhum acima de R$ 0,45.
+- **Decisão diária: nenhuma mudança.** Sem saldo (regra: não trocar, anúncio novo volta para análise). Pendente: rodízio do A1 Claude+ML+Shopee (no ar desde 03/11) quando houver saldo.
+- Pixel 28/11 (só navegador): PageView 18.129 (⚠️ ~17x o normal, provável robô), ConectouCanal 18, CompleteRegistration 5, InitiateCheckout 2, ViewContent 1, ClicouAssinar 0, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 1.
+- Taxa VSL → Assinar: 0 ÷ 368 visitas pagas = 0% (meta 5%).
+- Stripe 28/11: **1 assinatura Marketplace Connect** (Plus mensal, ativa).
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 16 cliques em 28/11 e 6 em 29/11 (meta-madeira); `bf2026-guia` 0; `bf2026` 0.
+- Lembrete: 30/11 fim do Alcance notícia (leitura final e decidir versão em Reel); 04/12 fim do A1 e do remarketing.
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
