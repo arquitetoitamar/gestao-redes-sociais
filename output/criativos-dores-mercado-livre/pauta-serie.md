@@ -40,6 +40,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 31 Em qual produto reinvestir o lucro | a gerar | 04/12 20h |
 | 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
 | 33 Marca dos outros no título | a gerar | 05/12 18h |
+| 34 Produto da moda que já está caindo | a gerar | 05/12 20h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -243,3 +244,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) nome de marca no título só se você revende aquela marca com autorização; 2) "compatível com", "tipo" ou a marca no fim do título continuam sendo uso da marca; 3) varre todos os títulos e anota onde aparece marca que não é sua; 4) troca pelo que descreve o produto: tipo, medida, material, uso.
 - Pergunta: "Lista os meus anúncios ativos cujo título cita uma marca diferente da marca cadastrada no próprio anúncio, e sugere um título novo sem ela."
 - Resposta: anúncio · marca citada no título · marca do anúncio · sugestão de título sem a marca (valores de exemplo).
+
+### 34. Produto da moda que já está caindo — paleta marrom-café (#3b2414 / #8b5e34 / #f5ebe0)
+- Gancho: "Aquele produto que explodiu de venda mês passado… você vai recomprar o mesmo tanto?"
+- Passos: 1) separa venda de pico (subiu rápido em poucas semanas) de venda de giro (parecida toda semana); 2) olha as últimas 4 semanas do produto de pico: se cada semana vende menos, a onda está passando; 3) produto de pico só recebe compra pequena, do tamanho da semana mais recente; 4) o dinheiro grande vai pro produto de giro, que você repete sem susto.
+- Pergunta: "Compara a venda semana a semana dos meus produtos nas últimas 8 semanas e separa: quais vendem estável e quais tiveram pico e já estão caindo. Antes de recomprar, quero essa lista."
+- Resposta: produto · vendas das últimas semanas · "giro estável" ou "pico em queda (−x% na última semana)" · sugestão de recompra (valores de exemplo).
