@@ -1,0 +1,50 @@
+{
+ "num": 18,
+ "slug": "estoque-parado",
+ "data": "2026-11-30",
+ "hora": "18:00",
+ "paleta": {"accent": "#475569", "accent2": "#94a3b8", "destaque": "#334155", "brilho": "#f1f5f9"},
+ "narracao": "Tem produto parado há dois meses prendendo o seu dinheiro? Estoque que não gira não paga boleto.\nFaz assim. Primeiro: lista o que não vende há sessenta dias. Segundo: vê se o problema é o anúncio ou o produto. Terceiro: monta um kit ou faz uma promoção pra girar. Quarto: não recompra o que encalhou, por mais barato que esteja.\nAgora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos com estoque não tiveram venda nos últimos sessenta dias?\nEle devolve cada produto com o estoque, a data da última venda e se vale kit ou promoção.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Produto parado<br><span class=\"a\">prendendo seu dinheiro?</span>",
+  "emoji": "📦",
+  "produto": "Organizador de gaveta",
+  "selo": "",
+  "stats": [
+   {"rotulo": "Unidades em estoque", "valor": 120},
+   {"rotulo": "Dias sem venda", "valor": 63, "ruim": true}
+  ],
+  "anima": {"stat": 1, "de": 0, "para": 63},
+  "alerta": "⚠ dinheiro parado no estoque"
+ },
+ "c2": {
+  "titulo": "Estoque parado<br><span>em 4 passos</span>",
+  "passos": [
+   ["60 dias sem venda", "lista o que parou"],
+   ["Anúncio ou produto?", "descobre onde está o problema"],
+   ["Kit ou promoção", "pra fazer girar"],
+   ["Não recompra", "o que encalhou"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 80, "rotulo": "anúncios", "sub": "toda semana"},
+ "chat": {
+  "pensando": "Lendo <b>estoque e vendas</b> dos últimos 60 dias…",
+  "prompt": "Quais produtos com estoque não tiveram venda nos últimos 60 dias?",
+  "titulo": "Estoque parado (60 dias)",
+  "linhas": [
+   {"emoji": "📦", "nome": "Organizador de gaveta", "detalhe": "120 un · última venda há 63 dias", "tag": "kit"},
+   {"emoji": "🕯️", "nome": "Vela aromática", "detalhe": "45 un · última venda há 71 dias", "tag": "promoção"},
+   {"emoji": "🧤", "nome": "Luva térmica", "detalhe": "30 un · última venda há 88 dias", "tag": "promoção"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "kit",
+  "botao": "Ver sugestões"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Tem produto parado há 2 meses prendendo o seu dinheiro? Estoque que não gira não paga boleto.\n\nFaz em 4 passos:\n1. Lista o que não vende há 60 dias.\n2. Vê se o problema é o anúncio ou o produto.\n3. Monta um kit ou faz uma promoção pra girar.\n4. Não recompra o que encalhou, por mais barato que esteja.\n\nCom 80 anúncios, cruzar estoque com a última venda de cada um toma a semana. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê estoque e vendas do seu Mercado Livre e devolve o que está parado, há quantos dias, e se vale kit ou promoção.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #estoque #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Estoque parado no Mercado Livre? Faça girar em 4 passos (e com IA) #shorts",
+  "tags": ["estoque parado", "estoque mercado livre", "giro de estoque", "vender no mercado livre", "claude", "chatgpt", "marketplace connect", "ia para ecommerce"]
+ }
+}

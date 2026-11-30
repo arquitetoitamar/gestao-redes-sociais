@@ -1,0 +1,5 @@
+Tem produto parado há dois meses prendendo o seu dinheiro? Estoque que não gira não paga boleto.
+Faz assim. Primeiro: lista o que não vende há sessenta dias. Segundo: vê se o problema é o anúncio ou o produto. Terceiro: monta um kit ou faz uma promoção pra girar. Quarto: não recompra o que encalhou, por mais barato que esteja.
+Agora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos com estoque não tiveram venda nos últimos sessenta dias?
+Ele devolve cada produto com o estoque, a data da última venda e se vale kit ou promoção.
+Comenta CONNECT que eu te mando o link no direct.

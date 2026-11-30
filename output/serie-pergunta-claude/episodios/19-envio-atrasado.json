@@ -1,0 +1,50 @@
+{
+ "num": 19,
+ "slug": "envio-atrasado",
+ "data": "2026-11-30",
+ "hora": "20:00",
+ "paleta": {"accent": "#b91c1c", "accent2": "#f87171", "destaque": "#991b1b", "brilho": "#fef2f2"},
+ "narracao": "Um envio atrasado já pesa na sua reputação. E o comprador não quer saber se a coleta passou cedo.\nFaz assim. Primeiro: confere todo dia o que vence hoje. Segundo: prioriza o pedido mais perto do prazo. Terceiro: imprime a etiqueta cedo, antes da coleta. Quarto: produto que sempre atrasa, revê o prazo de envio do anúncio.\nAgora, fazer essa conta em oitenta pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais pedidos precisam ser despachados hoje e quais já estão atrasados?\nEle devolve cada pedido com o produto, o prazo e o status, com os atrasados no topo.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Um envio atrasado<br><span class=\"a\">pesa na reputação</span>",
+  "emoji": "📮",
+  "produto": "Pedido de ontem",
+  "selo": "",
+  "stats": [
+   {"rotulo": "Vencem hoje", "valor": 14},
+   {"rotulo": "Já atrasados", "valor": 3, "ruim": true}
+  ],
+  "anima": {"stat": 1, "de": 0, "para": 3},
+  "alerta": "⚠ prazo de envio vencido"
+ },
+ "c2": {
+  "titulo": "Envio no prazo<br><span>em 4 passos</span>",
+  "passos": [
+   ["O que vence hoje", "confere todo dia"],
+   ["Mais perto do prazo", "sai primeiro"],
+   ["Etiqueta cedo", "antes da coleta"],
+   ["Sempre atrasa?", "revê o prazo do anúncio"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 80, "rotulo": "pedidos", "sub": "todo dia"},
+ "chat": {
+  "pensando": "Lendo <b>pedidos e prazos de envio</b>…",
+  "prompt": "Quais pedidos precisam ser despachados hoje e quais já estão atrasados?",
+  "titulo": "Envios de hoje",
+  "linhas": [
+   {"emoji": "🎧", "nome": "Fone Bluetooth", "detalhe": "prazo era ontem 23h59", "tag": "atrasado"},
+   {"emoji": "💡", "nome": "Luminária LED", "detalhe": "prazo hoje 14h", "tag": "hoje"},
+   {"emoji": "🧴", "nome": "Garrafa térmica 1 L", "detalhe": "prazo hoje 18h", "tag": "hoje"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "atrasados",
+  "botao": "Ver os pedidos"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Um envio atrasado já pesa na sua reputação. E o comprador não quer saber se a coleta passou cedo.\n\nFaz em 4 passos:\n1. Confere todo dia o que vence hoje.\n2. Prioriza o pedido mais perto do prazo.\n3. Imprime a etiqueta cedo, antes da coleta.\n4. Produto que sempre atrasa? Revê o prazo de envio do anúncio.\n\nCom 80 pedidos por dia, conferir prazo um por um vira correria. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os pedidos do seu Mercado Livre e devolve o que precisa sair hoje e o que já atrasou, com os atrasados no topo.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #reputacao #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Envio atrasado no Mercado Livre derruba a reputação: 4 passos (e com IA) #shorts",
+  "tags": ["envio atrasado", "reputação mercado livre", "prazo de envio", "vender no mercado livre", "claude", "chatgpt", "marketplace connect", "ia para ecommerce"]
+ }
+}

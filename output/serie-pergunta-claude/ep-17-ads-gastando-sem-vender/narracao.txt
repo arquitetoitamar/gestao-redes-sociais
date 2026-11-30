@@ -1,0 +1,5 @@
+Seu Mercado Ads está gastando e não vende? O problema quase nunca é a campanha toda.
+Faz assim. Primeiro: olha o gasto por anúncio, não o total. Segundo: gastou catorze dias sem nenhuma venda? Pausa. Terceiro: põe a verba no anúncio que já vende. Quarto: revisa toda semana, não todo dia: o Ads precisa de tempo pra aprender.
+Agora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios no Ads gastaram mais de cinquenta reais nos últimos catorze dias sem nenhuma venda?
+Ele devolve a lista com o gasto de cada um e marca o que pausar primeiro.
+Comenta CONNECT que eu te mando o link no direct.

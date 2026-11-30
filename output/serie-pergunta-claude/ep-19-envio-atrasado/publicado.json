@@ -1,0 +1,11 @@
+{
+ "ig_agendamento": "ig-serie-pc-19-20261130",
+ "ig_quando": "2026-11-30 20:00 BRT",
+ "previa": "https://tiops-public-assets-1785392019.s3.amazonaws.com/temp/agendados/serie-pc-19-20261130.mp4",
+ "short": {
+  "id": "1-ldJUJAlBA",
+  "url": "https://youtube.com/shorts/1-ldJUJAlBA",
+  "publica_em": "2026-11-30T23:00:00Z"
+ },
+ "cancelar": "python3 scripts/ig-agendado/agenda.py cancela serie-pc-19-20261130  +  apagar o Short 1-ldJUJAlBA no YouTube Studio"
+}

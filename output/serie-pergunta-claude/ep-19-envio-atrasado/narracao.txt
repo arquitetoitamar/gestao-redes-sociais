@@ -1,0 +1,5 @@
+Um envio atrasado já pesa na sua reputação. E o comprador não quer saber se a coleta passou cedo.
+Faz assim. Primeiro: confere todo dia o que vence hoje. Segundo: prioriza o pedido mais perto do prazo. Terceiro: imprime a etiqueta cedo, antes da coleta. Quarto: produto que sempre atrasa, revê o prazo de envio do anúncio.
+Agora, fazer essa conta em oitenta pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais pedidos precisam ser despachados hoje e quais já estão atrasados?
+Ele devolve cada pedido com o produto, o prazo e o status, com os atrasados no topo.
+Comenta CONNECT que eu te mando o link no direct.

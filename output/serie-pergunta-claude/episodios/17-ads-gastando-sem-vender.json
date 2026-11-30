@@ -1,0 +1,50 @@
+{
+ "num": 17,
+ "slug": "ads-gastando-sem-vender",
+ "data": "2026-11-30",
+ "hora": "16:00",
+ "paleta": {"accent": "#ea580c", "accent2": "#fb923c", "destaque": "#c2410c", "brilho": "#fff7ed"},
+ "narracao": "Seu Mercado Ads está gastando e não vende? O problema quase nunca é a campanha toda.\nFaz assim. Primeiro: olha o gasto por anúncio, não o total. Segundo: gastou catorze dias sem nenhuma venda? Pausa. Terceiro: põe a verba no anúncio que já vende. Quarto: revisa toda semana, não todo dia: o Ads precisa de tempo pra aprender.\nAgora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios no Ads gastaram mais de cinquenta reais nos últimos catorze dias sem nenhuma venda?\nEle devolve a lista com o gasto de cada um e marca o que pausar primeiro.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Seu Ads está gastando<br><span class=\"a\">e não vende?</span>",
+  "emoji": "🧴",
+  "produto": "Garrafa térmica 1 L",
+  "selo": "ADS",
+  "stats": [
+   {"rotulo": "Gasto em 14 dias (R$)", "valor": 87, "ruim": true},
+   {"rotulo": "Vendas pelo Ads", "valor": 0, "ruim": true}
+  ],
+  "anima": {"stat": 0, "de": 0, "para": 87},
+  "alerta": "⚠ verba sem retorno"
+ },
+ "c2": {
+  "titulo": "Ads sem venda<br><span>em 4 passos</span>",
+  "passos": [
+   ["Gasto por anúncio", "não olha só o total"],
+   ["14 dias sem venda", "pausa o anúncio"],
+   ["Verba no que vende", "quem já converte leva mais"],
+   ["Revisa toda semana", "não todo dia"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 80, "rotulo": "anúncios", "sub": "toda semana"},
+ "chat": {
+  "pensando": "Lendo o gasto do <b>Mercado Ads</b>…",
+  "prompt": "Quais anúncios no Ads gastaram mais de R$ 50 nos últimos 14 dias sem nenhuma venda?",
+  "titulo": "Ads sem venda (14 dias)",
+  "linhas": [
+   {"emoji": "🧴", "nome": "Garrafa térmica 1 L", "detalhe": "R$ 87 gastos · 0 vendas", "tag": "pausar"},
+   {"emoji": "🎒", "nome": "Mochila para notebook", "detalhe": "R$ 64 gastos · 0 vendas", "tag": "pausar"},
+   {"emoji": "🔌", "nome": "Extensão 5 tomadas", "detalhe": "R$ 55 gastos · 0 vendas", "tag": "pausar"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "pausar",
+  "botao": "Revisar e pausar"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu Mercado Ads está gastando e não vende? O problema quase nunca é a campanha inteira.\n\nFaz em 4 passos:\n1. Olha o gasto por anúncio, não o total.\n2. Gastou 14 dias sem nenhuma venda? Pausa.\n3. Põe a verba no anúncio que já vende.\n4. Revisa toda semana, não todo dia: o Ads precisa de tempo pra aprender.\n\nCom 80 anúncios, abrir o Ads e cruzar gasto com venda toda semana toma horas. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê o Mercado Ads do seu Mercado Livre e devolve a lista do que gastou sem vender, com o que pausar primeiro.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #mercadoads #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Mercado Ads gastando sem vender? Resolva em 4 passos (e com IA) #shorts",
+  "tags": ["mercado ads", "mercado livre ads", "anúncio patrocinado mercado livre", "vender no mercado livre", "claude", "chatgpt", "marketplace connect", "ia para ecommerce"]
+ }
+}
