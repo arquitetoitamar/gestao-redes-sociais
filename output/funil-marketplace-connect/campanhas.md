@@ -858,3 +858,19 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 16 cliques em 28/11 e 6 em 29/11 (meta-madeira); `bf2026-guia` 0; `bf2026` 0.
 - Lembrete: 30/11 fim do Alcance notícia (leitura final e decidir versão em Reel); 04/12 fim do A1 e do remarketing.
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 29/11/2026 (lida em 30/11 pela rotina das 08h, executada às ~10h15)
+| Campanha | 29/11 | Acumulado (até 30/11 ~10h15) |
+|---|---|---|
+| A1 Topo VSL | R$ 0,03 · 3 impressões · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · freq. 1,43 |
+| Remarketing /comece | R$ 0,16 · 25 impressões · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 · freq. 2,00 |
+| Alcance notícia (fim 30/11) | R$ 0,04 · 20 pessoas | 46.879 de 100 mil pessoas · R$ 98,53 · R$ 2,10 por mil alcançados · freq. 1,09 · 17 visitas |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11. Gasto 29/11: R$ 0,23; 30/11 até ~10h15: R$ 0. As três campanhas seguem ACTIVE, sem entrega. Saldo real R$ 0 (a estimativa R$ 653 − gasto daria ~R$ 45; ficou acima do real).
+- **Decisão diária: nenhuma mudança** (sem saldo). Pendente: rodízio do A1 Claude+ML+Shopee (no ar desde 03/11) quando houver recarga.
+- Pixel 29/11 (só navegador, dia BRT aproximado): PageView 22.734 (⚠️ sem anúncio no ar → robô), ConectouCanal 21, CompleteRegistration 6, ClicouAssinar 4, ViewContent 2, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 3.
+- Taxa VSL → Assinar: sem visitas pagas, não se aplica.
+- Stripe 29/11: **3 assinaturas Marketplace Connect** (1 Plus anual + 2 Plus mensal), todas ativas, com os anúncios sem entrega. 1 das 3 traz `meta_fbp`.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 11 cliques em 28/11 e 6 em 29/11 (meta-madeira); `bf2026-guia` 0; `bf2026` 0.
+- Notícia termina hoje (30/11): ficou em ~47 mil de 100 mil pessoas (meta não batida, saldo acabou um dia antes). Decidir versão em Reel com o Itamar.
+- Lembrete: 04/12 fim do A1 e do remarketing (~R$ 60/dia; ~R$ 250 para chegar lá).
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
