@@ -1,0 +1,50 @@
+{
+ "num": 14,
+ "slug": "qual-logistica-usar",
+ "data": "2026-11-29",
+ "hora": "18:00",
+ "paleta": {"accent": "#38bdf8", "accent2": "#7dd3fc", "destaque": "#0284c7", "brilho": "#f0f9ff"},
+ "narracao": "Correios, Agência, Flex ou Full? A escolha errada te tira da primeira página.\nFaz assim. Primeiro: conta quantos anúncios da primeira página estão no Full. Segundo: produto de giro rápido vai pro Full. Terceiro: usa o Flex quando você entrega na sua cidade no mesmo dia. Quarto: Correios e Agência servem pra começar e testar.\nAgora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais dos meus anúncios vendem mais de dois por dia e ainda não estão no Full?\nEle devolve cada anúncio com a venda por dia, a logística atual e a sugestão.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Correios, Flex<br><span class=\"a\">ou Full?</span>",
+  "emoji": "🧴",
+  "produto": "Garrafa térmica 1 L",
+  "selo": "",
+  "stats": [
+   {"rotulo": "Vende por dia", "valor": 3},
+   {"rotulo": "Posição na busca", "valor": 14, "ruim": true}
+  ],
+  "anima": {"stat": 1, "de": 4, "para": 14},
+  "alerta": "⚠ concorrente no Full passou na frente"
+ },
+ "c2": {
+  "titulo": "Qual logística usar<br><span>em 4 passos</span>",
+  "passos": [
+   ["Olha a 1ª página", "quantos estão no Full"],
+   ["Giro rápido", "vai pro Full"],
+   ["Flex na sua cidade", "entrega no mesmo dia"],
+   ["Correios e Agência", "pra começar e testar"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 100, "rotulo": "anúncios", "sub": "toda semana"},
+ "chat": {
+  "pensando": "Lendo a <b>venda por dia</b> e a logística de cada anúncio…",
+  "prompt": "Quais dos meus anúncios vendem mais de 2 por dia e ainda não estão no Full?",
+  "titulo": "Candidatos ao Full",
+  "linhas": [
+   {"emoji": "🧴", "nome": "Garrafa térmica 1 L", "detalhe": "3 por dia · Correios", "tag": "mandar pro Full"},
+   {"emoji": "🎒", "nome": "Mochila escolar", "detalhe": "2,5 por dia · Agência", "tag": "mandar pro Full"},
+   {"emoji": "🕯️", "nome": "Vela aromática", "detalhe": "2 por dia · Flex", "tag": "manter no Flex"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "sugest",
+  "botao": "Ver a lista"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Correios, Agência, Flex ou Full? A escolha errada te tira da primeira página do Mercado Livre:\n\n1. Conta quantos anúncios da primeira página estão no Full.\n2. Produto de giro rápido vai pro Full.\n3. Usa o Flex quando você entrega na sua cidade no mesmo dia.\n4. Correios e Agência servem pra começar e testar.\n\nCom 100 anúncios, saber quem já merece o Full vira planilha toda semana. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê sua conta do Mercado Livre e devolve os anúncios que vendem mais de 2 por dia e ainda não estão no Full, com a logística atual e a sugestão. Nada muda sem o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #mercadolivrefull #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Correios, Flex ou Full no Mercado Livre? Como escolher em 4 passos (e com IA) #shorts",
+  "tags": ["mercado livre full", "mercado envios flex", "logistica mercado livre", "vender no mercado livre", "claude", "chatgpt", "marketplace connect", "ia para ecommerce"]
+ }
+}

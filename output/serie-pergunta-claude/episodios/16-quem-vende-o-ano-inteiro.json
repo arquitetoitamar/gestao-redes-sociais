@@ -1,0 +1,50 @@
+{
+ "num": 16,
+ "slug": "quem-vende-o-ano-inteiro",
+ "data": "2026-11-29",
+ "hora": "20:00",
+ "paleta": {"accent": "#65a30d", "accent2": "#a3e635", "destaque": "#4d7c0f", "brilho": "#f7fee7"},
+ "narracao": "Seu produto vende o ano todo ou só em dezembro?\nFaz assim. Primeiro: olha a venda mês a mês do último ano. Segundo: mês fraco não quer dizer anúncio ruim. Terceiro: o estoque acompanha a curva, então compra antes do pico. Quarto: produto de ano inteiro é a base da loja.\nAgora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: mostra a venda mês a mês dos meus dez principais produtos e quais são sazonais?\nEle devolve cada produto com a curva do ano e diz se vende o ano inteiro ou se tem pico em algum mês.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Vende o ano todo<br><span class=\"a\">ou só em dezembro?</span>",
+  "emoji": "🎄",
+  "produto": "Pisca-pisca LED",
+  "selo": "",
+  "stats": [
+   {"rotulo": "Vendas em dezembro", "valor": 240},
+   {"rotulo": "Vendas em março", "valor": 12, "ruim": true}
+  ],
+  "anima": {"stat": 1, "de": 240, "para": 12},
+  "alerta": "⚠ estoque comprado fora da curva"
+ },
+ "c2": {
+  "titulo": "Ano inteiro ou sazonal<br><span>em 4 passos</span>",
+  "passos": [
+   ["Venda mês a mês", "do último ano"],
+   ["Mês fraco", "não é anúncio ruim"],
+   ["Estoque na curva", "compra antes do pico"],
+   ["Ano inteiro", "é a base da loja"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 80, "rotulo": "anúncios", "sub": "toda semana"},
+ "chat": {
+  "pensando": "Lendo a <b>venda mês a mês</b> do último ano…",
+  "prompt": "Mostra a venda mês a mês dos meus 10 principais produtos e quais são sazonais.",
+  "titulo": "Curva do ano",
+  "linhas": [
+   {"emoji": "🎄", "nome": "Pisca-pisca LED", "detalhe": "pico em dezembro", "tag": "sazonal"},
+   {"emoji": "🧴", "nome": "Garrafa térmica 1 L", "detalhe": "estável o ano todo", "tag": "ano inteiro"},
+   {"emoji": "🌂", "nome": "Guarda-chuva", "detalhe": "pico de nov a fev", "tag": "sazonal"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "pico",
+  "botao": "Ver a curva"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu produto vende o ano todo ou só em dezembro?\n\n1. Olha a venda mês a mês do último ano.\n2. Mês fraco não quer dizer anúncio ruim.\n3. O estoque acompanha a curva: compra antes do pico.\n4. Produto de ano inteiro é a base da loja.\n\nCom 80 anúncios, montar essa curva na mão toma a semana. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê suas vendas do Mercado Livre e mostra a curva de cada produto: ano inteiro ou sazonal, e em que mês é o pico.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #vendasonline #ecommerce #inteligenciaartificial #empreendedorismo",
+ "short": {
+  "titulo": "Seu produto vende o ano todo ou só em dezembro? Descubra em 4 passos (e com IA) #shorts",
+  "tags": ["sazonalidade mercado livre", "estoque mercado livre", "vender no mercado livre", "curva de vendas", "claude", "chatgpt", "marketplace connect", "ia para ecommerce"]
+ }
+}

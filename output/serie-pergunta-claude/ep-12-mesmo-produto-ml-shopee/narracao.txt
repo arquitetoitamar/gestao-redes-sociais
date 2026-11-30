@@ -1,0 +1,5 @@
+Mesmo preço no Mercado Livre e na Shopee? Sua margem não é a mesma.
+Faz assim. Primeiro: a comissão muda de um canal pro outro. Segundo: o frete e o subsídio também mudam. Terceiro: calcula o preço de cada canal a partir do seu piso de margem. Quarto: revisa sempre que o canal muda a taxa.
+Agora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre e na Shopee pelo Marketplace Connect: qual a margem dos meus dez produtos mais vendidos em cada canal?
+Ele devolve cada produto com a margem no Mercado Livre, a margem na Shopee e o ajuste de preço sugerido.
+Comenta CONNECT que eu te mando o link no direct.

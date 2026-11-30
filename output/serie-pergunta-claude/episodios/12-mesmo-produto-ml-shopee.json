@@ -1,0 +1,50 @@
+{
+ "num": 12,
+ "slug": "mesmo-produto-ml-shopee",
+ "data": "2026-11-29",
+ "hora": "16:00",
+ "paleta": {"accent": "#fb923c", "accent2": "#fdba74", "destaque": "#ea580c", "brilho": "#fff7ed"},
+ "narracao": "Mesmo preço no Mercado Livre e na Shopee? Sua margem não é a mesma.\nFaz assim. Primeiro: a comissão muda de um canal pro outro. Segundo: o frete e o subsídio também mudam. Terceiro: calcula o preço de cada canal a partir do seu piso de margem. Quarto: revisa sempre que o canal muda a taxa.\nAgora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre e na Shopee pelo Marketplace Connect: qual a margem dos meus dez produtos mais vendidos em cada canal?\nEle devolve cada produto com a margem no Mercado Livre, a margem na Shopee e o ajuste de preço sugerido.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Mesmo preço,<br><span class=\"a\">margem diferente?</span>",
+  "emoji": "🎧",
+  "produto": "Fone Bluetooth",
+  "selo": "",
+  "stats": [
+   {"rotulo": "Margem no ML (%)", "valor": 18},
+   {"rotulo": "Margem na Shopee (%)", "valor": 9, "ruim": true}
+  ],
+  "anima": {"stat": 1, "de": 18, "para": 9},
+  "alerta": "⚠ mesmo preço, sobra diferente"
+ },
+ "c2": {
+  "titulo": "Preço por canal<br><span>em 4 passos</span>",
+  "passos": [
+   ["Comissão muda", "de um canal pro outro"],
+   ["Frete e subsídio", "também mudam"],
+   ["Preço pelo piso", "calculado em cada canal"],
+   ["Revisa a taxa", "sempre que o canal muda"]
+  ],
+  "conta": null
+ },
+ "c3": {"n": 120, "rotulo": "anúncios", "sub": "toda semana"},
+ "chat": {
+  "pensando": "Calculando a <b>margem por canal</b> dos mais vendidos…",
+  "prompt": "Qual a margem dos meus 10 produtos mais vendidos em cada canal?",
+  "titulo": "Margem por canal",
+  "linhas": [
+   {"emoji": "🎧", "nome": "Fone Bluetooth", "detalhe": "ML 18% · Shopee 9%", "tag": "+R$ 6 na Shopee"},
+   {"emoji": "⌚", "nome": "Smartwatch", "detalhe": "ML 15% · Shopee 14%", "tag": "manter"},
+   {"emoji": "🔌", "nome": "Carregador turbo", "detalhe": "ML 8% · Shopee 16%", "tag": "+R$ 3 no ML"}
+  ],
+  "destaque": 0,
+  "destaque_palavra": "ajuste",
+  "botao": "Ver os ajustes"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Mesmo preço no Mercado Livre e na Shopee? Sua margem não é a mesma:\n\n1. A comissão muda de um canal pro outro.\n2. O frete e o subsídio também mudam.\n3. Calcula o preço de cada canal a partir do seu piso de margem.\n4. Revisa sempre que o canal muda a taxa.\n\nCom 120 anúncios em dois canais, refazer essa conta toda semana não cabe na rotina. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê suas contas do Mercado Livre e da Shopee e devolve a margem de cada produto em cada canal, com o ajuste de preço sugerido. Nenhum preço muda sem o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #shopee #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Mesmo preço no Mercado Livre e na Shopee? Sua margem não é a mesma (e com IA) #shorts",
+  "tags": ["margem mercado livre", "margem shopee", "preco por canal", "taxa shopee", "comissao mercado livre", "claude", "chatgpt", "marketplace connect"]
+ }
+}

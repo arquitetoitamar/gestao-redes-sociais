@@ -20,9 +20,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 8 Desconto com selo e piso de margem | agendado 28/11 16h · Short jnXuCnzbg8s | 28/11 16h |
 | 10 Números do anúncio | agendado 28/11 18h · Short xkL5LvXH_T0 | 28/11 18h |
 | 13 Reclamação e reputação | agendado 28/11 20h · Short 0NrLUWxXtUg | 28/11 20h |
-| 12 Mesmo produto no ML e na Shopee | a gerar | 29/11 16h |
-| 14 Qual logística usar | a gerar | 29/11 18h |
-| 16 Quem vende o ano inteiro | a gerar | 29/11 20h |
+| 12 Mesmo produto no ML e na Shopee | aguardando HeyGen (29/11: voz falhou "fetch failed", horário passou; JSON pronto) | 29/11 16h |
+| 14 Qual logística usar | aguardando HeyGen (29/11 não saiu; JSON pronto) | 29/11 18h |
+| 16 Quem vende o ano inteiro | aguardando HeyGen (29/11 não saiu; JSON pronto) | 29/11 20h |
 | 17 Ads gastando sem vender | a gerar | 30/11 16h |
 | 18 Estoque parado | a gerar | 30/11 18h |
 | 19 Envio atrasado | a gerar | 30/11 20h |
