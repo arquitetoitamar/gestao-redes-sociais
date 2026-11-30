@@ -874,3 +874,9 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Notícia termina hoje (30/11): ficou em ~47 mil de 100 mil pessoas (meta não batida, saldo acabou um dia antes). Decidir versão em Reel com o Itamar.
 - Lembrete: 04/12 fim do A1 e do remarketing (~R$ 60/dia; ~R$ 250 para chegar lá).
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 30/11/2026 — Black Friday encerrada (pedido do Itamar: "black já passou pode encerrar")
+- Automação ManyChat `BLACK - Guia Black Friday com IA` (palavras BLACK, MARGEM) **interrompida** (STOPPED, reversível pelo botão Ativar). Resultado final: 8 pessoas comentaram BLACK no Reel DgA0H5BnM07 e todas receberam a resposta pública + boas-vindas na DM; 7 pediram o link, 6 clicaram (86%).
+- Campanha Meta Black Friday `120255360898750007` segue pausada desde 25/11 (R$ 27,87); não arquivada.
+- Links `bf2026-guia`/`bf2026` continuam no ar (quem tiver o link ainda abre), fora da leitura diária.
+- Itamar: "chatiops não precisa divulgar" → Chatiops fora da pauta, dos anúncios e do rodízio. Automação WHATSAPP do ManyChat continua respondendo quem comentar no Reel já publicado.
