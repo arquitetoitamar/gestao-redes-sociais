@@ -1,0 +1,106 @@
+{
+ "num": 20,
+ "slug": "devolucao-que-se-repete",
+ "data": "2026-12-01",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#9333ea",
+  "accent2": "#c084fc",
+  "destaque": "#7e22ce",
+  "brilho": "#faf5ff"
+ },
+ "narracao": "Devolução com o mesmo motivo é o anúncio avisando que está errado. E cada volta custa frete e reputação.\nFaz assim. Primeiro: agrupa as devoluções por motivo. Segundo: não era o esperado quase sempre é foto ou descrição. Terceiro: defeito é conversa com o fornecedor. Quarto: corrige o anúncio antes de vender mais.\nAgora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos tiveram devolução nos últimos trinta dias e qual o motivo mais comum de cada um?\nEle devolve cada produto com o número de devoluções, o motivo e o que corrigir.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Devolveram de novo<br><span class=\"a\">pelo mesmo motivo?</span>",
+  "emoji": "👟",
+  "produto": "Tênis de corrida",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Vendas (30 dias)",
+    "valor": 40
+   },
+   {
+    "rotulo": "Devoluções",
+    "valor": 6,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 0,
+   "para": 6
+  },
+  "alerta": "⚠ mesmo motivo 4 vezes"
+ },
+ "c2": {
+  "titulo": "Devolução repetida<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Agrupa por motivo",
+    "não olha uma por uma"
+   ],
+   [
+    "Não era o esperado?",
+    "é foto ou descrição"
+   ],
+   [
+    "Defeito?",
+    "conversa com o fornecedor"
+   ],
+   [
+    "Corrige o anúncio",
+    "antes de vender mais"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 120,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>devoluções e motivos</b> dos últimos 30 dias…",
+  "prompt": "Quais produtos tiveram devolução nos últimos 30 dias e qual o motivo mais comum de cada um?",
+  "titulo": "Devoluções em 30 dias",
+  "linhas": [
+   {
+    "emoji": "👟",
+    "nome": "Tênis de corrida",
+    "detalhe": "6 devoluções · 4× não era o esperado",
+    "tag": "foto da numeração"
+   },
+   {
+    "emoji": "🎧",
+    "nome": "Fone Bluetooth",
+    "detalhe": "3 devoluções · defeito",
+    "tag": "falar c/ fornecedor"
+   },
+   {
+    "emoji": "🧥",
+    "nome": "Jaqueta corta-vento",
+    "detalhe": "2 devoluções · tamanho errado",
+    "tag": "tabela de medidas"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "motivo",
+  "botao": "Ver as devoluções"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Devolução com o mesmo motivo é o anúncio avisando que está errado. E cada volta custa frete e reputação.\n\nFaz em 4 passos:\n1. Agrupa as devoluções por motivo.\n2. \"Não era o esperado\" quase sempre é foto ou descrição.\n3. \"Defeito\" é conversa com o fornecedor.\n4. Corrige o anúncio antes de vender mais.\n\nCom 120 anúncios, juntar devolução por motivo na mão toma a semana. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as devoluções do seu Mercado Livre e devolve cada produto com o número de devoluções, o motivo mais comum e o que corrigir.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #devolucao #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Devolução que se repete no Mercado Livre: 4 passos pra corrigir (e com IA) #shorts",
+  "tags": [
+   "devolução mercado livre",
+   "motivo de devolução",
+   "reputação mercado livre",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

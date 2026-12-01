@@ -1,0 +1,107 @@
+{
+ "num": 22,
+ "slug": "mensagem-pos-venda",
+ "data": "2026-12-01",
+ "hora": "20:00",
+ "paleta": {
+  "accent": "#0d9488",
+  "accent2": "#2dd4bf",
+  "destaque": "#0f766e",
+  "brilho": "#f0fdfa"
+ },
+ "narracao": "Cliente que comprou e não teve resposta vira reclamação. E reclamação pesa na reputação.\nFaz assim. Primeiro: responde mensagem de comprador no mesmo dia. Segundo: dúvida de entrega, manda o rastreio. Terceiro: problema com o produto, oferece solução antes de virar reclamação. Quarto: pergunta que se repete vira informação no anúncio.\nAgora, fazer essa conta em noventa pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais mensagens de compradores estão sem resposta e há quanto tempo?\nEle devolve cada pedido com o assunto, há quanto tempo espera e uma sugestão de resposta, que só vai com o seu OK.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Comprador mandou<br><span class=\"a\">e ninguém respondeu?</span>",
+  "emoji": "💬",
+  "produto": "Cafeteira elétrica",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Sem resposta",
+    "valor": 7,
+    "ruim": true
+   },
+   {
+    "rotulo": "Mais antiga (horas)",
+    "valor": 31,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 7
+  },
+  "alerta": "⚠ cliente esperando há 31 h"
+ },
+ "c2": {
+  "titulo": "Pós-venda em dia<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Responde no mesmo dia",
+    "toda mensagem de comprador"
+   ],
+   [
+    "Dúvida de entrega",
+    "manda o rastreio"
+   ],
+   [
+    "Problema no produto",
+    "solução antes da reclamação"
+   ],
+   [
+    "Pergunta repetida",
+    "vira informação no anúncio"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 90,
+  "rotulo": "pedidos",
+  "sub": "todo dia"
+ },
+ "chat": {
+  "pensando": "Lendo <b>mensagens dos compradores</b>…",
+  "prompt": "Quais mensagens de compradores estão sem resposta e há quanto tempo?",
+  "titulo": "Mensagens sem resposta",
+  "linhas": [
+   {
+    "emoji": "☕",
+    "nome": "Cafeteira elétrica",
+    "detalhe": "há 31 h · cadê meu pedido?",
+    "tag": "mandar rastreio"
+   },
+   {
+    "emoji": "🎧",
+    "nome": "Fone Bluetooth",
+    "detalhe": "há 9 h · um lado não funciona",
+    "tag": "oferecer troca"
+   },
+   {
+    "emoji": "💡",
+    "nome": "Luminária LED",
+    "detalhe": "há 3 h · serve em 220 V?",
+    "tag": "pôr no anúncio"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "resposta",
+  "botao": "Revisar respostas"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Cliente que comprou e não teve resposta vira reclamação. E reclamação pesa na reputação.\n\nFaz em 4 passos:\n1. Responde mensagem de comprador no mesmo dia.\n2. Dúvida de entrega? Manda o rastreio.\n3. Problema com o produto? Oferece solução antes de virar reclamação.\n4. Pergunta que se repete vira informação no anúncio.\n\nCom 90 pedidos por dia, mensagem escapa. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as mensagens do seu Mercado Livre e devolve as que estão sem resposta, há quanto tempo e uma sugestão de resposta, que só vai com o seu OK.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #posvenda #atendimento #vendasonline #inteligenciaartificial",
+ "short": {
+  "titulo": "Mensagem de comprador sem resposta no Mercado Livre: 4 passos (e com IA) #shorts",
+  "tags": [
+   "pós-venda mercado livre",
+   "mensagens do comprador",
+   "reputação mercado livre",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

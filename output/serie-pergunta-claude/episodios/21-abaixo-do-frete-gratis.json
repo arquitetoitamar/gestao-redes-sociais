@@ -1,0 +1,106 @@
+{
+ "num": 21,
+ "slug": "abaixo-do-frete-gratis",
+ "data": "2026-12-01",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#0e7490",
+  "accent2": "#22d3ee",
+  "destaque": "#155e75",
+  "brilho": "#ecfeff"
+ },
+ "narracao": "Seu produto custa setenta e cinco reais e perde venda por causa do frete? Abaixo do frete grátis, o comprador paga a entrega.\nFaz assim. Primeiro: lista o que está pouco abaixo do frete grátis. Segundo: monta um kit com duas unidades. Terceiro: ou um acessório junto. Quarto: compara a venda antes e depois.\nAgora, fazer essa conta em cento e cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios estão entre sessenta e setenta e oito reais e vendem pelo menos um por dia?\nEle devolve cada anúncio com o preço, a venda por dia e uma sugestão de kit.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Custa R$ 75 e<br><span class=\"a\">perde pro frete?</span>",
+  "emoji": "🍳",
+  "produto": "Frigideira 24 cm",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Preço (R$)",
+    "valor": 75
+   },
+   {
+    "rotulo": "Falta pro grátis (R$)",
+    "valor": 4,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 75
+  },
+  "alerta": "⚠ comprador paga o frete"
+ },
+ "c2": {
+  "titulo": "Perto do frete grátis<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Pouco abaixo do grátis",
+    "lista esses anúncios"
+   ],
+   [
+    "Kit com 2 unidades",
+    "passa do valor"
+   ],
+   [
+    "Ou um acessório",
+    "que combina com o produto"
+   ],
+   [
+    "Compara a venda",
+    "antes e depois"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 150,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>preço e vendas</b> de 150 anúncios…",
+  "prompt": "Quais anúncios estão entre R$ 60 e R$ 78 e vendem pelo menos 1 por dia?",
+  "titulo": "Perto do frete grátis",
+  "linhas": [
+   {
+    "emoji": "🍳",
+    "nome": "Frigideira 24 cm",
+    "detalhe": "R$ 75 · 2 vendas/dia",
+    "tag": "kit com 2 unidades"
+   },
+   {
+    "emoji": "🔦",
+    "nome": "Lanterna recarregável",
+    "detalhe": "R$ 68 · 1,5 venda/dia",
+    "tag": "+ cabo de carga"
+   },
+   {
+    "emoji": "🧦",
+    "nome": "Meia esportiva 3 pares",
+    "detalhe": "R$ 62 · 3 vendas/dia",
+    "tag": "kit com 6 pares"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "kit",
+  "botao": "Ver os anúncios"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu produto custa R$ 75 e perde venda por causa do frete? Abaixo do frete grátis, quem paga a entrega é o comprador.\n\nFaz em 4 passos:\n1. Lista o que está pouco abaixo do frete grátis.\n2. Monta um kit com 2 unidades.\n3. Ou junta um acessório que combina.\n4. Compara a venda antes e depois.\n\nCom 150 anúncios, achar quem está nessa faixa um por um não dá. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os anúncios do seu Mercado Livre e devolve os que estão entre R$ 60 e R$ 78 vendendo todo dia, com o preço, a venda por dia e uma sugestão de kit.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #fretegratis #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Produto abaixo do frete grátis no Mercado Livre: kit em 4 passos (e com IA) #shorts",
+  "tags": [
+   "frete grátis mercado livre",
+   "kit de produtos",
+   "preço mercado livre",
+   "vender no mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce"
+  ]
+ }
+}

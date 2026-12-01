@@ -1,0 +1,5 @@
+Seu produto custa setenta e cinco reais e perde venda por causa do frete? Abaixo do frete grátis, o comprador paga a entrega.
+Faz assim. Primeiro: lista o que está pouco abaixo do frete grátis. Segundo: monta um kit com duas unidades. Terceiro: ou um acessório junto. Quarto: compara a venda antes e depois.
+Agora, fazer essa conta em cento e cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios estão entre sessenta e setenta e oito reais e vendem pelo menos um por dia?
+Ele devolve cada anúncio com o preço, a venda por dia e uma sugestão de kit.
+Comenta CONNECT que eu te mando o link no direct.

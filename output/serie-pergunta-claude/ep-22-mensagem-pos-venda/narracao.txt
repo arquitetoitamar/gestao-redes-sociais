@@ -1,0 +1,5 @@
+Cliente que comprou e não teve resposta vira reclamação. E reclamação pesa na reputação.
+Faz assim. Primeiro: responde mensagem de comprador no mesmo dia. Segundo: dúvida de entrega, manda o rastreio. Terceiro: problema com o produto, oferece solução antes de virar reclamação. Quarto: pergunta que se repete vira informação no anúncio.
+Agora, fazer essa conta em noventa pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais mensagens de compradores estão sem resposta e há quanto tempo?
+Ele devolve cada pedido com o assunto, há quanto tempo espera e uma sugestão de resposta, que só vai com o seu OK.
+Comenta CONNECT que eu te mando o link no direct.

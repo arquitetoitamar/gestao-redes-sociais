@@ -26,9 +26,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 17 Ads gastando sem vender | agendado 30/11 16h · Short wZJlVBGwH_s | 30/11 16h |
 | 18 Estoque parado | agendado 30/11 18h · Short ub5IofwG2y4 | 30/11 18h |
 | 19 Envio atrasado | agendado 30/11 20h · Short 1-ldJUJAlBA | 30/11 20h |
-| 20 Devolução que se repete | a gerar | 01/12 16h |
-| 21 Abaixo do frete grátis | a gerar | 01/12 18h |
-| 22 Mensagem pós-venda sem resposta | a gerar | 01/12 20h |
+| 20 Devolução que se repete | agendado 01/12 16h · Short N7T1t97i5M0 | 01/12 16h |
+| 21 Abaixo do frete grátis | agendado 01/12 18h · Short CKXyAdCl96c | 01/12 18h |
+| 22 Mensagem pós-venda sem resposta | agendado 01/12 20h · Short EvTxapvyxGM | 01/12 20h |
 | 23 Campanha do ML que você perdeu | a gerar | 02/12 16h |
 | 24 Quanto sobra de cada venda | a gerar | 02/12 18h |
 | 25 Estoque demais no Full | a gerar | 02/12 20h |

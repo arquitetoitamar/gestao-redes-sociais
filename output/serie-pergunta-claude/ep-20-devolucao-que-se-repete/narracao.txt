@@ -1,0 +1,5 @@
+Devolução com o mesmo motivo é o anúncio avisando que está errado. E cada volta custa frete e reputação.
+Faz assim. Primeiro: agrupa as devoluções por motivo. Segundo: não era o esperado quase sempre é foto ou descrição. Terceiro: defeito é conversa com o fornecedor. Quarto: corrige o anúncio antes de vender mais.
+Agora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos tiveram devolução nos últimos trinta dias e qual o motivo mais comum de cada um?
+Ele devolve cada produto com o número de devoluções, o motivo e o que corrigir.
+Comenta CONNECT que eu te mando o link no direct.

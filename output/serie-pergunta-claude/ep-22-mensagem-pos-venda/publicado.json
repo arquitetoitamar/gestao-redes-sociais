@@ -1,0 +1,11 @@
+{
+ "ig_agendamento": "ig-serie-pc-22-20261201",
+ "ig_quando": "2026-12-01 20:00 BRT",
+ "previa": "https://tiops-public-assets-1785392019.s3.amazonaws.com/temp/agendados/serie-pc-22-20261201.mp4",
+ "short": {
+  "id": "EvTxapvyxGM",
+  "url": "https://youtube.com/shorts/EvTxapvyxGM",
+  "publica_em": "2026-12-01T23:00:00Z"
+ },
+ "cancelar": "python3 scripts/ig-agendado/agenda.py cancela serie-pc-22-20261201  +  apagar o Short EvTxapvyxGM no YouTube Studio"
+}
