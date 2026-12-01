@@ -41,6 +41,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
 | 33 Marca dos outros no título | a gerar | 05/12 18h |
 | 34 Produto da moda que já está caindo | a gerar | 05/12 20h |
+| 35 Conta nova: cedo demais pro Full | a gerar | 06/12 16h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -250,3 +251,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) separa venda de pico (subiu rápido em poucas semanas) de venda de giro (parecida toda semana); 2) olha as últimas 4 semanas do produto de pico: se cada semana vende menos, a onda está passando; 3) produto de pico só recebe compra pequena, do tamanho da semana mais recente; 4) o dinheiro grande vai pro produto de giro, que você repete sem susto.
 - Pergunta: "Compara a venda semana a semana dos meus produtos nas últimas 8 semanas e separa: quais vendem estável e quais tiveram pico e já estão caindo. Antes de recomprar, quero essa lista."
 - Resposta: produto · vendas das últimas semanas · "giro estável" ou "pico em queda (−x% na última semana)" · sugestão de recompra (valores de exemplo).
+
+### 35. Conta nova: cedo demais pro Full — paleta lavanda (#4c1d95 / #a78bfa / #ede9fe)
+- Gancho: "Conta nova, quase nenhuma venda e você já quer mandar estoque pro Full? Calma que a ordem importa."
+- Passos: 1) antes de anunciar, confere se o produto tem procura e espaço de preço; 2) primeiro mês é pra conta ganhar histórico: venda pequena é normal, não desiste nem queima preço; 3) acompanha a reputação e conta as vendas entregues sem reclamação, uma por uma; 4) o Full entra quando a conta já tem as primeiras vendas boas e um produto mostrou que gira.
+- Pergunta: "Minha conta é nova: quantas vendas eu já entreguei, como está minha reputação, teve reclamação ou atraso, e qual produto já mostrou giro suficiente pra ser o primeiro a ir pro Full?"
+- Resposta: vendas entregues · cor da reputação · reclamações/atrasos · produto candidato ao Full com venda por semana · "ainda não" ou "pode mandar um lote pequeno" (valores de exemplo).
