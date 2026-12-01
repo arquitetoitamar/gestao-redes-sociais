@@ -880,3 +880,18 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Campanha Meta Black Friday `120255360898750007` segue pausada desde 25/11 (R$ 27,87); não arquivada.
 - Links `bf2026-guia`/`bf2026` continuam no ar (quem tiver o link ainda abre), fora da leitura diária.
 - Itamar: "chatiops não precisa divulgar" → Chatiops fora da pauta, dos anúncios e do rodízio. Automação WHATSAPP do ManyChat continua respondendo quem comentar no Reel já publicado.
+
+### 30/11/2026 (lida em 01/12 pela rotina das 08h, executada às ~08h15)
+| Campanha | 30/11 | Acumulado |
+|---|---|---|
+| A1 Topo VSL | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 |
+| Remarketing /comece | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 |
+| Alcance notícia (encerrou 30/11) | R$ 0 | 46.879 de 100 mil pessoas · R$ 98,53 · R$ 2,10 por mil alcançados (meta não batida) |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (3º dia). Gasto 30/11: R$ 0; 01/12 até ~08h15: R$ 0. Campanhas seguem ACTIVE, sem entrega. Sem recarga registrada.
+- **Decisão diária: nenhuma mudança** (sem saldo). Pendente: rodízio do A1 Claude+ML+Shopee (no ar desde 03/11) quando houver recarga.
+- Pixel 30/11 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 39.405 (⚠️ sem anúncio → robô), ConectouCanal 27, ViewContent 23, ClicouAssinar 5, CompleteRegistration 4, Lead 1, SubscribedButtonClick 0. Purchase (servidor): 3.
+- Taxa VSL → Assinar: sem visitas pagas, não se aplica.
+- Stripe 30/11: **5 assinaturas Marketplace Connect** (4 Plus mensal + 1 Pro Max mensal), todas ativas, sem anúncio no ar. Últimos 3 dias sem anúncio: 3, 3, 5.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques (1 robô).
+- Lembrete: 04/12 fim do A1 e do remarketing (~R$ 60/dia; ~R$ 250 para chegar lá). Decidir versão em Reel da notícia.
+- WhatsApp: **falhou** ("conexão WhatsApp não está ativa" no Chatiops). Texto salvo em `resumo-pendente.md`.

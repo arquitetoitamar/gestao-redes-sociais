@@ -1,16 +1,16 @@
-# Resumo pendente — leitura de 26/11/2026 (rotina 27/11)
+# Resumo pendente — leitura de 30/11/2026 (rotina 01/12)
 
-Envio por WhatsApp falhou: Chatiops respondeu `ERR_WAPP_NOT_INITIALIZED` (1ª tentativa: servidor sem resposta; 2ª: erro). Texto abaixo para enviar manualmente.
+Envio por WhatsApp falhou: Chatiops respondeu "Sua conexão WhatsApp não está ativa. Use connect_whatsapp primeiro." Texto abaixo para enviar manualmente.
 
 ```
-📊 Campanhas MC — ontem (26/11)
-Gasto: R$ 153,23 · saldo estimado: R$ 330 (acaba ~29/11)
-A1 VSL: 357 visitas · R$ 0,15/visita · 2 cliques em Assinar (0,4% das visitas pagas)
-Remarketing /comece: 85 visitas · R$ 0,20/visita (freq. 1,5 na semana)
-Alcance notícia: 30 mil de 100 mil pessoas · R$ 1,99 por mil (até 30/11)
-1 milhão: 123 mil de 1 milhão de visualizações · R$ 1,95 por mil · 8 visitas (até 14/12)
-   Cadastros: 6 · Assinaturas novas: 1 · Compras no Meta: 1
-⚠️ Saldo acaba ~29/11 e aí TODAS param, inclusive o A1: recarregar até amanhã (28/11).
-⚠️ 1 milhão: 1 assinatura ontem, abaixo das ~3/dia do plano. A verba rende mais no A1.
-👉 Recarga até 28/11 e decidir se reduz o 1 milhão.
+📊 Campanhas MC — ontem (30/11)
+Gasto: R$ 0 · saldo: R$ 0 desde a madrugada de 29/11 (3º dia sem anúncio no ar)
+A1 VSL: 0 visitas (sem saldo) · acumulado R$ 542,56 · 3.283 visitas · R$ 0,17/visita
+Remarketing /comece: 0 visitas (sem saldo) · acumulado R$ 199,10 · 777 visitas · R$ 0,26/visita
+Alcance notícia: terminou ontem com ~47 mil de 100 mil pessoas · R$ 2,10 por mil (meta não batida, saldo acabou antes)
+   Cadastros: 4 · Assinaturas novas: 5 (4 Plus + 1 Pro Max) · Compras no Meta: 3
+Cliques em Assinar: 5 (sem visita paga, taxa não se aplica)
+🔁 Mudanças de hoje: nenhuma (sem saldo, anúncio novo nem entregaria)
+⚠️ Mesmo sem anúncio: 3, 3 e 5 assinaturas nos últimos 3 dias (orgânico + série)
+👉 Recarregar? A1 e remarketing vão até 04/12 (~R$ 60/dia, ~R$ 250). Com saldo, troco o Reel do A1 (no ar desde 03/11). E a notícia: vira Reel ou encerra?
 ```
