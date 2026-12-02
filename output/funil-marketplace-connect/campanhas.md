@@ -895,3 +895,18 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques (1 robô).
 - Lembrete: 04/12 fim do A1 e do remarketing (~R$ 60/dia; ~R$ 250 para chegar lá). Decidir versão em Reel da notícia.
 - WhatsApp: **falhou** ("conexão WhatsApp não está ativa" no Chatiops). Texto salvo em `resumo-pendente.md`.
+
+### 01/12/2026 (lida em 02/12 pela rotina das 08h, executada às ~08h20)
+| Campanha | 01/12 | Acumulado |
+|---|---|---|
+| A1 Topo VSL | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · freq. 1,43 |
+| Remarketing /comece | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 · freq. 2,00 |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (4º dia). Gasto 01/12: R$ 0; 02/12 até ~08h20: R$ 0. A1 e remarketing seguem ACTIVE, sem entrega. Alcance notícia também ACTIVE na Meta, mas a janela terminou em 30/11 (sem gasto). Sem recarga registrada.
+- **Decisão diária: nenhuma mudança** (sem saldo). Pendente: rodízio do A1 Claude+ML+Shopee (no ar desde 03/11) se houver recarga.
+- Pixel 01/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 16.482 (⚠️ sem anúncio → robô), ConectouCanal 42, CompleteRegistration 18, ViewContent 12, ClicouAssinar 5, InitiateCheckout 3, Lead 1, SubscribedButtonClick 0. Purchase (servidor): 5.
+- Taxa VSL → Assinar: sem visitas pagas, não se aplica.
+- Stripe 01/12: **6 assinaturas Marketplace Connect** (todas Plus mensal), ativas, sem anúncio no ar. 1 das 6 traz `meta_fbp`. Últimos 4 dias sem anúncio: 3, 3, 5, 6.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques (2 robôs).
+- Perguntado ao Itamar: recarregar ~R$ 150 para A1 + remarketing até 04/12 ou deixar encerrar.
+- Lembrete: 04/12 fim do A1 e do remarketing.
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
