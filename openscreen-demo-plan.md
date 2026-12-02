@@ -48,3 +48,9 @@ Pedido do Itamar (02/12/2026): usar o OpenScreen (https://github.com/getopenscre
 
 ## Para continuar
 Numa sessão nova, dizer: **"continue the OpenScreen demo"** (ou "continua a demo do OpenScreen"). Ler este arquivo e seguir a skill `openscreen-demo` a partir do passo 2 (storyboard).
+
+## Feito em 02/12 (versão com imagens, sem OpenScreen)
+- Demo "visão geral" montada a partir de capturas retina da conta São Paulo Autopeças, com os dados do cliente borrados na página e no render: `output/demo-gestorpro-visao-geral/` (`trab/render.py`, `trab/video.html`, `trab/cenas.json` 16:9, `trab/cenas-9x16.json`, `trab/trilha.py`).
+- Sem voz (HeyGen sem saldo de API, chave do Gemini inválida). Só trilha sintetizada, baixa.
+- Publicada no mesmo dia a pedido do Itamar ("publique no instagram e no shorts", "agora"): Short https://youtube.com/shorts/wiiTtq1spQk e Reel no @tiopstecnologia às 20h39 (ver `publicado.json`).
+- A gravação de verdade pelo OpenScreen continua pendente (permissões de Gravação de Tela e Acessibilidade).
