@@ -1,155 +1,162 @@
 {
-  "version": 1,
   "skills": {
     "ad-creative-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
+      "computedHash": "8c7089ab4336e3f7498f81b31c29527aa249092fc06153227578a14b10a66f2b",
       "skillPath": "skills/ad-creative-video/SKILL.md",
-      "computedHash": "94c33e3435abd802773c4b7e6058f3d47456bc56354d87b1e6fc2b689757735d"
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
     },
     "brand-intake": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "ac290459db68024cb9c401510769ee967aab8948ffe3794f0f8df87f707e4fca",
       "skillPath": "brand-intake/SKILL.md",
-      "computedHash": "e16d9849231f2fcb1f54a5c744455f214301a6d6857fb1b62dafb9d6250d120a"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "caption-animation": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "85e2df35826e3dda204d0dd9f1238d649eebcc1037dd8c6ee924304c19eed6e8",
       "skillPath": "skills/caption-animation/SKILL.md",
-      "computedHash": "e42c4828d3c6115dfb4d8fd3c3fd485b8e6a89c35a8835eee6dae39fb83210a4"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "countdown-video": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "0880e2c2c689a9b19d72946e75d04b1e3e780aa8877cae43ec11738bb9a367b1",
       "skillPath": "skills/countdown-video/SKILL.md",
-      "computedHash": "dafb9127ededa76d0df08be73adc46e18d6ec3955153f6ecfd0f928984ce95b2"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "creative-mechanics": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "babda8e37a1003a3a3808f2477cec7fb59f7bce3bdc7d2d2ff06f2cf4e71eef8",
       "skillPath": "creative-mechanics/SKILL.md",
-      "computedHash": "38575061f3230bee65a398114160d61b3a95d499f09287576242ff8e671ad0f1"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "creative-strategy-engine": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "c01f251642c3a903099409ea29ecfb5146b17671f63177673504ce3499566865",
       "skillPath": "creative-strategy-engine/SKILL.md",
-      "computedHash": "a40db1d0840d113b157e11cc4f0b4c64c15db1cbaafd0c60dbb8cb3ed4ab97bb"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "figma": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "4216ab5e85cff17940bec200b73f467f0ab126f1624fc1767cbcaedcef05fd0b",
       "skillPath": "skills/figma/SKILL.md",
-      "computedHash": "898884228cf905eedc1aac9d5d059f28c66c711ec4b950f627ec3d495c304da3"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "hook-tactics": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "c7c07114b21f56450907a459e74d0ce1e535caffbf97de116923a11c63232585",
       "skillPath": "hook-tactics/SKILL.md",
-      "computedHash": "3440c72534dd22a3fbd17002b6645e8ed3423de510088726a81e484a1b1babc6"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "hook-voice-patterns": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "aba17b26d85fb2edbcc56f9f74b84a727f17a18ff26cecd6b9173e7acb9c0b6a",
       "skillPath": "hook-voice-patterns/SKILL.md",
-      "computedHash": "7b336ce6f6363cfd7bc6fc964f85c6bd14bea769bbfe9074ced9dba295b92fc7"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "hook-writing": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "ccf6a89b46a36702c0c1fdc8a562ee291e053fef255092e2a89a3d92645a96de",
       "skillPath": "hook-writing/SKILL.md",
-      "computedHash": "a72041e94cb9927d7b49c8019763e43dcc8d4370beaf3c73ba60e39e668bd58c"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "hyperframes": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "1bb6878ceee385c6d0869bedf5667593ef34cc6c511c78bbd46a9a837e44020f",
       "skillPath": "skills/hyperframes/SKILL.md",
-      "computedHash": "126f3b0588ba564c4d5767d12357eebda38c006a375015eb4a563c23337ce6f9"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "hyperframes-cli": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "754d8541bc56ec632477ffbdfd08b61814e26efab01df666ef3b6ec37cff0142",
       "skillPath": "skills/hyperframes-cli/SKILL.md",
-      "computedHash": "3717d873cba9db11041f1b11e3e83d2bef78e513134f7d153fe487ca5bd65db8"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "hyperframes-registry": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "2d66276be4b8e36e2320a425e4b7075e477bb4329dbc13cafa87beed9b30062b",
       "skillPath": "skills/hyperframes-registry/SKILL.md",
-      "computedHash": "73d399bf84e34d7868ff473c0b9f5971d52ed5aadb453384116207890b6750cd"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "launch-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
+      "computedHash": "6ded8ddfd08de6207fe725dbb99ceba4eac59312521a590c1c7a6626b68a2ebe",
       "skillPath": "skills/launch-video/SKILL.md",
-      "computedHash": "a55b82d2ca76de5bb80a1217594b11d1bf1ae4485b487bcad7ab256e2f116790"
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
     },
     "lower-thirds": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "dac7be08c227707dcb0b248cb9b720fbbdea207bf1c68efe461f6d842e616ab5",
       "skillPath": "skills/lower-thirds/SKILL.md",
-      "computedHash": "502c1a8a491e477dd855eb1a45469c09f6ff46a72ea841838d358d0a6a9fd790"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "media-use": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "3b6b2d7d620ca0f60b6d6e1b6a749855c1ef747235848efde0156503e1962a2e",
       "skillPath": "skills/media-use/SKILL.md",
-      "computedHash": "269c7c7da824e004e6cf81069101808ba1f9ee0f2c655cd8bf86ecf42c7338c9"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "openscreen-demo": {
+      "commit": "ffb4fe1f74a71c69d6a355108f25035580d12cdb",
+      "computedHash": "330e7d7cb43a8bc2cf7fa17e5ecb1ccff75edffc1edb673a25191b380b797df9",
+      "skillPath": "plugin/skills/openscreen-demo/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
     },
     "photo-slideshow": {
-      "source": "iart-ai/ecommerce-video-skills",
-      "sourceType": "github",
+      "computedHash": "bc93114885b95a086d802aaac85f43227a6f8e6216f382ed180db3e8e59f6b53",
       "skillPath": "skills/photo-slideshow/SKILL.md",
-      "computedHash": "ec1dc38355073f869c41d6eff2ae3a73323255392b31bcd99e7ff74a61044d55"
+      "source": "iart-ai/ecommerce-video-skills",
+      "sourceType": "github"
     },
     "promo-video": {
-      "source": "iart-ai/ecommerce-video-skills",
-      "sourceType": "github",
+      "computedHash": "ebbdaf6a9b36db8f5a17df3f3b1129d5c5038a6838ee7269afedf0c2e1a4d8ff",
       "skillPath": "skills/promo-video/SKILL.md",
-      "computedHash": "c36e454e50ace08d7bb5189ab325af57721c2ecb3f32deddd87afb9f5e704c3d"
+      "source": "iart-ai/ecommerce-video-skills",
+      "sourceType": "github"
     },
     "remotion-to-hyperframes": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "c664b2e0a0ab4d7f4f0010d8f4c698cb9117ed259295d93e4543729b41a1abf1",
       "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
-      "computedHash": "35f4cdb6e369a58bfb3683bc242a0391538c1e407fd933bbdf25b9c761253f08"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "review-audit": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "e4feda7d5042eef9a01b9e78fc14c4319ecc8db81734611b1fc6b20b0643de50",
       "skillPath": "review-audit/SKILL.md",
-      "computedHash": "f6f04b3e84552db76203dfda8ee6f1b4a54fa4d55956a184f31cac8e876c6ece"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     },
     "short-form-video": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "f55f26c6bb88e7391044300c8db24e732a7ba3e4f632b392201526fdf7a87e86",
       "skillPath": "skills/short-form-video/SKILL.md",
-      "computedHash": "893ea19615f3199159b9fe94f05e37a5e538e7e0c3af7f77f9f9bed7ff933423"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "slideshow": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "6535e04c2db68210547d53e873e1cedd5d334f85ac92c7ff9811570408fe7118",
       "skillPath": "skills/slideshow/SKILL.md",
-      "computedHash": "2cce5d13b634a742a25e62a1d78366ee97d0bf51a708eb4746e44a0579a3b6a7"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "testimonial-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
+      "computedHash": "ff757c49207a53c3a1eec8d16a8d8ae70ae9e291183c100a606bff78ddead4ba",
       "skillPath": "skills/testimonial-video/SKILL.md",
-      "computedHash": "0d71fa501ffc13fc979d4d93865785c16741c6b4041ccbb3926eaf0da0f486da"
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
     },
     "video-shotcraft": {
-      "source": "Vincentwei1021/video-shotcraft",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "SKILL.md",
-      "computedHash": "f4ee855f52b266a9c05d645b90e1f803be17b2c94af59907dfd52910697ac7e8"
+      "source": "Vincentwei1021/video-shotcraft",
+      "sourceType": "github"
     },
     "visual-formats": {
-      "source": "motion-team/creative-strategy-skills",
-      "sourceType": "github",
+      "computedHash": "77467d45562e05542f50911cd955db117ce3301908d5bf79fef5c8d1dfe8acc9",
       "skillPath": "visual-formats/SKILL.md",
-      "computedHash": "1cd4b4dc07fba616a96c3eebdfc8b7fd40749fb5bd65dbfa230eba91a4529b2c"
+      "source": "motion-team/creative-strategy-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
