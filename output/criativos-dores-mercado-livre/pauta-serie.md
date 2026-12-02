@@ -42,6 +42,8 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 33 Marca dos outros no título | a gerar | 05/12 18h |
 | 34 Produto da moda que já está caindo | a gerar | 05/12 20h |
 | 35 Conta nova: cedo demais pro Full | a gerar | 06/12 16h |
+| 36 Revisão da semana: mexer ou esperar | a gerar | 06/12 18h |
+| 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -257,3 +259,15 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) antes de anunciar, confere se o produto tem procura e espaço de preço; 2) primeiro mês é pra conta ganhar histórico: venda pequena é normal, não desiste nem queima preço; 3) acompanha a reputação e conta as vendas entregues sem reclamação, uma por uma; 4) o Full entra quando a conta já tem as primeiras vendas boas e um produto mostrou que gira.
 - Pergunta: "Minha conta é nova: quantas vendas eu já entreguei, como está minha reputação, teve reclamação ou atraso, e qual produto já mostrou giro suficiente pra ser o primeiro a ir pro Full?"
 - Resposta: vendas entregues · cor da reputação · reclamações/atrasos · produto candidato ao Full com venda por semana · "ainda não" ou "pode mandar um lote pequeno" (valores de exemplo).
+
+### 36. Revisão da semana: mexer ou esperar — paleta azul-marinho (#1e3a8a / #3b82f6 / #dbeafe)
+- Gancho: "Você muda preço, título e campanha quase todo dia… e no fim não sabe o que deu resultado?"
+- Passos: 1) acompanhar todo dia é uma coisa, mexer todo dia é outra: separa as duas; 2) marca um dia fixo na semana pra revisar e comparar 7 dias com os 7 anteriores; 3) preço só muda olhando a média de alguns dias, não um dia ruim isolado; 4) campanha de Ads precisa de alguns dias sem mudança pra aprender; fora disso, só mexe se algo sair muito do normal.
+- Pergunta: "Compara a última semana com a anterior em cada anúncio: visitas, vendas, conversão e gasto de Ads. Separa o que mudou de verdade do que é oscilação normal e me diz em quais vale mexer nesta semana."
+- Resposta: anúncio · semana atual × anterior (visitas, vendas, conversão, Ads) · "oscilação normal, deixa" ou "queda real, revisar preço/campanha" (valores de exemplo).
+
+### 37. Loja física: o que do estoque anunciar primeiro — paleta cobre (#78350f / #b45309 / #fef3c7) ⚠ confirmar com o Itamar
+- Gancho: "Tem loja física e prateleira cheia, mas ainda não vende no marketplace? Não sobe tudo de uma vez."
+- Passos: 1) começa pelo estoque que você já tem: é dinheiro parado que pode girar sem compra nova; 2) não anuncia tudo: o que vende no balcão nem sempre vende online, e o contrário também; 3) pra cada produto, confere se tem procura no marketplace e se o preço fecha com taxa e frete; 4) sobe primeiro um lote pequeno dos que passaram na conferência e amplia conforme vender.
+- Pergunta: "Cruza o estoque do meu ERP com os meus anúncios: quais produtos eu tenho em estoque e ainda não anuncio no Mercado Livre, quanto tenho de cada e quais têm mais procura lá? Ordena por onde começar."
+- Resposta: produto · estoque no ERP · já anunciado? · sinal de procura no marketplace · "anunciar primeiro" ou "segurar" (valores de exemplo). ⚠ confirmar se o Marketplace Connect cruza o estoque do Bling/Olist com os anúncios e mostra a procura no ML.
