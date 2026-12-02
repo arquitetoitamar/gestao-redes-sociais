@@ -15,6 +15,28 @@ Pedido do Itamar (02/12/2026): usar o OpenScreen (https://github.com/getopenscre
   - voz (voz HeyGen do Itamar, `c463ef5b…`, mixada com `--audio` / `importMedia`);
   - formato (16:9 para YouTube; versão 9:16 depois).
 
+## Decidido em 02/12 (depois do primeiro rascunho)
+- Tema: **visão geral** — "Precisa de um escritório de agentes trabalhando para você? O GestorPro é isso." (Itamar trocou o pós-venda por "uma geral"; o pós-venda entra como uma das cenas.)
+- Conta: GestorPro aberto no Chrome do Itamar na conta **São Paulo Autopeças**, que NÃO está entre as provas sociais liberadas → **todo dado do cliente sai borrado** ("apague os dados do cliente" = esconder no vídeo; nada é apagado no sistema).
+- Olho de privacidade já fechado em 02/12 (botão agora diz "Mostrar valores"). Ele borra valores em R$, títulos e fotos de produto, mas **NÃO** borra:
+  - Vendas: coluna CLIENTE (apelido do comprador), número do pedido, data, "Pedidos válidos" e as contagens das abas;
+  - Financeiro: Pedidos, Itens vendidos e as variações em % (▲15,4% etc.);
+  - Pós-venda: texto dos casos (relato do comprador), número do caso, contagens de reclamação/devolução por conta.
+  → blur (`addAnnotation type: "blur"`) em todas essas áreas pelo tempo em que aparecem, conferido com `getFrames`. Se o blur ficar grande demais, cortar a cena.
+- Não gravar Inteligência → TikTok Shop (fica em "consultando...").
+- Formato: 16:9, 40–50 s, título nos 3 primeiros segundos, legendas curtas; voz HeyGen do Itamar opcional por cima (`--audio`). Fundo claro, CTA "Saiba mais" (nunca "teste grátis").
+
+## Storyboard proposto (mostrar ao Itamar antes de gravar)
+| Tempo | Na tela | Legenda | Zoom |
+|---|---|---|---|
+| 0–4 s | Escritório 3D com os agentes nas mesas (`#/office`) | **Um escritório de agentes trabalhando para você** | aberto |
+| 4–10 s | cartões Atendente, Guardião de margem, Analista de estoque | Cada agente cuida de uma área | nos cartões |
+| 10–18 s | Operação → Pós-venda (`#/claims`): prazos 0 / 4 / 21 / 15 e "Decisões que esperam você" | O Atendente responde no prazo. Você decide. | nos contadores; texto dos casos borrado |
+| 18–26 s | Vendas (`#/sales`): pedidos com taxa, imposto e frete descontados | Cada pedido com a conta que fecha | cabeçalho; cliente, pedido e contagens borrados |
+| 26–34 s | Financeiro: visão financeira por loja | Receita, repasse e margem por loja | cartões (valores já borrados); contagens e % borrados |
+| 34–42 s | "Entender com a IA" ou "Falar com o Gestor" (só abrir e mostrar; nada que execute ação) | Pergunte em português | no chat |
+| 42–48 s | volta ao Escritório | **GestorPro · Saiba mais** | aberto |
+
 ## Regras para gravar o GestorPro (as mesmas das aulas)
 - Olho de privacidade **fechado**: botão `aria-label="Mostrar valores"` no topo (valores e nomes de produto borrados). Nada de faturamento, margem ou nome da loja na tela ou na fala.
 - Nunca clicar em botão que muda dado: Enviar para aprovação, Mandar para a fila, Rodar o motor, Sincronizar, Conferir…, interruptores. Só navegação.
