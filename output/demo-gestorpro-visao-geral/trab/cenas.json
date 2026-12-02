@@ -1,0 +1,237 @@
+{
+ "fim": 44.9,
+ "cenas": [
+  {
+   "img": "v2-escritorio3d",
+   "titulo": true,
+   "legenda": "Um escritório de agentes trabalhando para você",
+   "ini": 0,
+   "fim": 5,
+   "borrar": [
+    [
+     0.065,
+     0.955,
+     0.225,
+     0.997
+    ]
+   ],
+   "chaves": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     5,
+     1.12,
+     0.45,
+     0.42
+    ]
+   ]
+  },
+  {
+   "img": "v2-escritorio3d",
+   "legenda": "Cada agente cuida de uma área",
+   "ini": 5,
+   "fim": 11,
+   "borrar": [
+    [
+     0.065,
+     0.955,
+     0.225,
+     0.997
+    ]
+   ],
+   "chaves": [
+    [
+     0,
+     1.12,
+     0.45,
+     0.42
+    ],
+    [
+     6,
+     1.65,
+     0.37,
+     0.4
+    ]
+   ]
+  },
+  {
+   "img": "v2-posvenda",
+   "legenda": "O Atendente responde no prazo. Você decide.",
+   "ini": 11,
+   "fim": 19,
+   "chaves": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     2.2,
+     1.1,
+     0.4,
+     0.35
+    ],
+    [
+     6.5,
+     1.5,
+     0.43,
+     0.636
+    ]
+   ]
+  },
+  {
+   "img": "v2-vendas",
+   "legenda": "Cada pedido com a conta que fecha",
+   "ini": 19,
+   "fim": 27,
+   "chaves": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     3,
+     1.4,
+     0.42,
+     0.42
+    ],
+    [
+     7,
+     1.35,
+     0.5,
+     0.66
+    ]
+   ],
+   "borrar": [
+    [
+     0.525,
+     0.363,
+     0.751,
+     0.426
+    ],
+    [
+     0.76,
+     0.363,
+     0.986,
+     0.426
+    ]
+   ]
+  },
+  {
+   "img": "v2-financeiro",
+   "legenda": "Receita e repasse de cada loja, num lugar só",
+   "ini": 27,
+   "fim": 35,
+   "chaves": [
+    [
+     0,
+     1.9,
+     0.285,
+     0.3
+    ],
+    [
+     8,
+     2.1,
+     0.285,
+     0.31
+    ]
+   ],
+   "borrar": [
+    [
+     0.528,
+     0.27,
+     0.747,
+     0.335
+    ],
+    [
+     0.763,
+     0.27,
+     0.982,
+     0.335
+    ],
+    [
+     0.056,
+     0.372,
+     0.986,
+     0.427
+    ],
+    [
+     0.062,
+     0.494,
+     0.179,
+     0.547
+    ],
+    [
+     0.464,
+     0.494,
+     0.58,
+     0.547
+    ],
+    [
+     0.598,
+     0.494,
+     0.714,
+     0.547
+    ]
+   ]
+  },
+  {
+   "img": "v2-escritorio3d",
+   "legenda": "Pergunte ao Gestor em português",
+   "ini": 35,
+   "fim": 44.5,
+   "borrar": [
+    [
+     0.065,
+     0.955,
+     0.225,
+     0.997
+    ]
+   ],
+   "chaves": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.45
+    ],
+    [
+     6,
+     1.8,
+     0.69,
+     0.42
+    ]
+   ]
+  },
+  {
+   "img": "v2-escritorio",
+   "legenda": "",
+   "ini": 44.5,
+   "fim": 48,
+   "chaves": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     3.5,
+     1.04,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "formato": "16x9",
+ "saida": "demo-gestorpro-16x9.mp4",
+ "audio": "trilha.wav"
+}
