@@ -1,0 +1,5 @@
+Você sabe quanto sobra de cada venda depois da comissão e do frete? Muita gente vende bem e no fim do mês não vê o dinheiro.
+Faz assim. Primeiro: parte do preço de venda. Segundo: tira a comissão e a taxa fixa. Terceiro: tira o frete que você paga. Quarto: tira o custo do produto e o imposto.
+Agora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quanto sobra por venda nos meus dez anúncios mais vendidos, com comissão, frete e custo?
+Ele devolve cada anúncio com o preço, quanto sobra por venda e a porcentagem.
+Comenta CONNECT que eu te mando o link no direct.

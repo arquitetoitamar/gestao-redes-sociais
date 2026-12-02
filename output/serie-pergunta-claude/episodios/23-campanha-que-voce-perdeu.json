@@ -1,0 +1,107 @@
+{
+ "num": 23,
+ "slug": "campanha-que-voce-perdeu",
+ "data": "2026-12-02",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#ca8a04",
+  "accent2": "#facc15",
+  "destaque": "#a16207",
+  "brilho": "#fefce8"
+ },
+ "narracao": "O Mercado Livre te convidou pra campanha e você nem viu? Enquanto isso, o concorrente aparece com selo de oferta.\nFaz assim. Primeiro: confere as campanhas abertas pra sua conta. Segundo: vê quais anúncios são candidatos. Terceiro: entra só onde o preço final cabe no seu piso. Quarto: anota quando a campanha acaba.\nAgora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais campanhas estão abertas pra minha conta e quais anúncios meus cabem sem passar do piso?\nEle devolve cada campanha com o anúncio, o preço final e se cabe no seu piso.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Convite de campanha<br><span class=\"a\">que você não viu?</span>",
+  "emoji": "📣",
+  "produto": "Garrafa térmica 1 L",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Campanhas abertas",
+    "valor": 3,
+    "ruim": true
+   },
+   {
+    "rotulo": "Anúncios candidatos",
+    "valor": 14,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 3
+  },
+  "alerta": "⚠ uma delas acaba em 2 dias"
+ },
+ "c2": {
+  "titulo": "Campanha certa<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Campanhas abertas",
+    "confere as da sua conta"
+   ],
+   [
+    "Anúncios candidatos",
+    "vê quais podem entrar"
+   ],
+   [
+    "Preço final no piso",
+    "entra só onde a margem cabe"
+   ],
+   [
+    "Data de fim",
+    "anota quando a campanha acaba"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 120,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>campanhas abertas</b>…",
+  "prompt": "Quais campanhas estão abertas pra minha conta e quais anúncios meus cabem sem passar do piso?",
+  "titulo": "Campanhas × seu piso",
+  "linhas": [
+   {
+    "emoji": "🧴",
+    "nome": "Garrafa térmica 1 L",
+    "detalhe": "Natal · final R$ 79,90 · piso R$ 74",
+    "tag": "cabe no piso"
+   },
+   {
+    "emoji": "🍳",
+    "nome": "Frigideira 28 cm",
+    "detalhe": "Natal · final R$ 99 · piso R$ 108",
+    "tag": "fica de fora"
+   },
+   {
+    "emoji": "🔦",
+    "nome": "Lanterna recarregável",
+    "detalhe": "Oferta · final R$ 54,90 · piso R$ 49",
+    "tag": "cabe no piso"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "piso",
+  "botao": "Revisar campanhas"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "O Mercado Livre te convidou pra campanha e você nem viu? Enquanto isso, o concorrente aparece com selo de oferta.\n\nFaz em 4 passos:\n1. Confere as campanhas abertas pra sua conta.\n2. Vê quais anúncios são candidatos.\n3. Entra só onde o preço final cabe no seu piso de margem.\n4. Anota quando a campanha acaba.\n\nCom 120 anúncios, conferir isso toda semana toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as campanhas abertas do seu Mercado Livre e devolve cada anúncio candidato com o preço final e se cabe ou não no seu piso.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #promocao #margem #vendasonline #inteligenciaartificial",
+ "short": {
+  "titulo": "Campanha do Mercado Livre que você perdeu: 4 passos (e com IA) #shorts",
+  "tags": [
+   "campanhas mercado livre",
+   "promoção mercado livre",
+   "piso de margem",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

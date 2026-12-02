@@ -1,0 +1,5 @@
+Estoque parado no Full também custa. Produto que fica muito tempo no armazém prende dinheiro e pode gerar cobrança extra.
+Faz assim. Primeiro: lista o que está há mais tempo no armazém. Segundo: compara com a venda por dia. Terceiro: passou de noventa dias de estoque, para de mandar. Quarto: gira com promoção ou tira do Full.
+Agora, fazer essa conta em cento e cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos no Full têm estoque pra mais de noventa dias de venda?
+Ele devolve cada produto com quanto tem no Full, a venda por dia e os dias de estoque.
+Comenta CONNECT que eu te mando o link no direct.

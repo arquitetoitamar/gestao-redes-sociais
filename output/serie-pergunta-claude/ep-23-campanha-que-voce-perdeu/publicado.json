@@ -1,0 +1,11 @@
+{
+ "ig_agendamento": "ig-serie-pc-23-20261202",
+ "ig_quando": "2026-12-02 16:00 BRT",
+ "previa": "https://tiops-public-assets-1785392019.s3.amazonaws.com/temp/agendados/serie-pc-23-20261202.mp4",
+ "short": {
+  "id": "csL4-olNxqs",
+  "url": "https://youtube.com/shorts/csL4-olNxqs",
+  "publica_em": "2026-12-02T19:00:00Z"
+ },
+ "cancelar": "python3 scripts/ig-agendado/agenda.py cancela serie-pc-23-20261202  +  apagar o Short csL4-olNxqs no YouTube Studio"
+}

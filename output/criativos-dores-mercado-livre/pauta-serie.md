@@ -29,9 +29,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 20 Devolução que se repete | agendado 01/12 16h · Short N7T1t97i5M0 | 01/12 16h |
 | 21 Abaixo do frete grátis | agendado 01/12 18h · Short CKXyAdCl96c | 01/12 18h |
 | 22 Mensagem pós-venda sem resposta | agendado 01/12 20h · Short EvTxapvyxGM | 01/12 20h |
-| 23 Campanha do ML que você perdeu | a gerar | 02/12 16h |
-| 24 Quanto sobra de cada venda | a gerar | 02/12 18h |
-| 25 Estoque demais no Full | a gerar | 02/12 20h |
+| 23 Campanha do ML que você perdeu | agendado 02/12 16h · Short csL4-olNxqs | 02/12 16h |
+| 24 Quanto sobra de cada venda | agendado 02/12 18h · Short M6o5g43Cliw | 02/12 18h |
+| 25 Estoque demais no Full | agendado 02/12 20h · Short WB5wNUsfrG8 | 02/12 20h |
 | 26 Pedido sem nota fiscal | a gerar | 03/12 16h |
 | 27 Anúncio fraco na Shopee | ⚠ confirmar diagnóstico de qualidade da Shopee no MC | 03/12 18h |
 | 28 Título sem a palavra que o cliente busca | a gerar | 03/12 20h |

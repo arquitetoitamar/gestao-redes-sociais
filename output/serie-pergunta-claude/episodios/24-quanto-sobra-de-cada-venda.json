@@ -1,0 +1,106 @@
+{
+ "num": 24,
+ "slug": "quanto-sobra-de-cada-venda",
+ "data": "2026-12-02",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#4d7c0f",
+  "accent2": "#84cc16",
+  "destaque": "#3f6212",
+  "brilho": "#f7fee7"
+ },
+ "narracao": "Você sabe quanto sobra de cada venda depois da comissão e do frete? Muita gente vende bem e no fim do mês não vê o dinheiro.\nFaz assim. Primeiro: parte do preço de venda. Segundo: tira a comissão e a taxa fixa. Terceiro: tira o frete que você paga. Quarto: tira o custo do produto e o imposto.\nAgora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quanto sobra por venda nos meus dez anúncios mais vendidos, com comissão, frete e custo?\nEle devolve cada anúncio com o preço, quanto sobra por venda e a porcentagem.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Vendeu R$ 100.<br><span class=\"a\">Quanto sobrou?</span>",
+  "emoji": "🧮",
+  "produto": "Fone Bluetooth",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Preço de venda (R$)",
+    "valor": 100
+   },
+   {
+    "rotulo": "Sobra por venda (R$)",
+    "valor": 18,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 100,
+   "para": 18
+  },
+  "alerta": "⚠ R$ 82 ficam no caminho"
+ },
+ "c2": {
+  "titulo": "Quanto sobra<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Preço de venda",
+    "é o ponto de partida"
+   ],
+   [
+    "Comissão e taxa fixa",
+    "o que o marketplace cobra"
+   ],
+   [
+    "Frete que você paga",
+    "entra na conta, sempre"
+   ],
+   [
+    "Custo e imposto",
+    "o que sobra é seu"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 80,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Calculando <b>comissão, frete e custo</b>…",
+  "prompt": "Quanto sobra por venda nos meus 10 anúncios mais vendidos, com comissão, frete e custo?",
+  "titulo": "Sobra por venda",
+  "linhas": [
+   {
+    "emoji": "🎧",
+    "nome": "Fone Bluetooth",
+    "detalhe": "R$ 100,00 · sobra R$ 18,00 · 18%",
+    "tag": "margem ok"
+   },
+   {
+    "emoji": "⌚",
+    "nome": "Smartwatch",
+    "detalhe": "R$ 189,90 · sobra R$ 9,50 · 5%",
+    "tag": "margem baixa"
+   },
+   {
+    "emoji": "🔌",
+    "nome": "Carregador turbo",
+    "detalhe": "R$ 49,90 · sobra −R$ 2,00 · −4%",
+    "tag": "no prejuízo"
+   }
+  ],
+  "destaque": 2,
+  "destaque_palavra": "sobra",
+  "botao": "Ver conta completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Você sabe quanto sobra de cada venda depois da comissão e do frete? Muita gente vende bem e no fim do mês não vê o dinheiro.\n\nFaz em 4 passos:\n1. Parte do preço de venda.\n2. Tira a comissão e a taxa fixa.\n3. Tira o frete que você paga.\n4. Tira o custo do produto e o imposto. O que sobra é seu.\n\nExemplo: vendeu por R$ 100, sai R$ 14 de comissão, R$ 22 de frete, R$ 38 de custo e R$ 8 de imposto. Sobram R$ 18.\n\nCom 80 anúncios, essa conta toda semana cansa. Com o Marketplace Connect, o Claude (ou o ChatGPT) cruza as taxas e o frete do seu Mercado Livre com o custo que você informa e devolve quanto sobra por venda em cada anúncio.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #margem #precificacao #vendasonline #inteligenciaartificial",
+ "short": {
+  "titulo": "Quanto sobra de cada venda no Mercado Livre: 4 passos (e com IA) #shorts",
+  "tags": [
+   "margem mercado livre",
+   "precificação",
+   "comissão mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

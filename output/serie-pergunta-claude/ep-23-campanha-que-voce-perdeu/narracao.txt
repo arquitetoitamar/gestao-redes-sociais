@@ -1,0 +1,5 @@
+O Mercado Livre te convidou pra campanha e você nem viu? Enquanto isso, o concorrente aparece com selo de oferta.
+Faz assim. Primeiro: confere as campanhas abertas pra sua conta. Segundo: vê quais anúncios são candidatos. Terceiro: entra só onde o preço final cabe no seu piso. Quarto: anota quando a campanha acaba.
+Agora, fazer essa conta em cento e vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais campanhas estão abertas pra minha conta e quais anúncios meus cabem sem passar do piso?
+Ele devolve cada campanha com o anúncio, o preço final e se cabe no seu piso.
+Comenta CONNECT que eu te mando o link no direct.
