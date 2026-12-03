@@ -1,0 +1,106 @@
+{
+ "num": 28,
+ "slug": "titulo-sem-palavra-buscada",
+ "data": "2026-12-03",
+ "hora": "20:00",
+ "paleta": {
+  "accent": "#be185d",
+  "accent2": "#f472b6",
+  "destaque": "#9d174d",
+  "brilho": "#fdf2f8"
+ },
+ "narracao": "Seu título tem a palavra que o cliente digita na busca? Se não tem, o seu anúncio nem aparece.\nFaz assim. Primeiro: descobre como o cliente chama o produto. Segundo: coloca a palavra principal no começo do título. Terceiro: tira palavra repetida e marca dos outros. Quarto: muda um título por vez e acompanha as visitas.\nAgora, fazer essa conta em duzentos anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais dos meus títulos não têm a palavra mais buscada da categoria?\nEle devolve cada anúncio com o título atual, a palavra que falta e uma sugestão de título.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Seu título tem<br><span class=\"a\">a palavra certa?</span>",
+  "emoji": "🔎",
+  "produto": "Garrafa térmica inox",
+  "selo": "BUSCA",
+  "stats": [
+   {
+    "rotulo": "Visitas na semana",
+    "valor": 12,
+    "ruim": true
+   },
+   {
+    "rotulo": "Buscas por \"garrafa\"",
+    "valor": 900
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 12
+  },
+  "alerta": "⚠ título sem \"garrafa\""
+ },
+ "c2": {
+  "titulo": "Título que aparece<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Como o cliente chama",
+    "a palavra que ele digita"
+   ],
+   [
+    "Palavra no começo",
+    "a principal abre o título"
+   ],
+   [
+    "Sem repetição",
+    "nada repetido, nem marca alheia"
+   ],
+   [
+    "Um por vez",
+    "muda e acompanha as visitas"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 200,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>títulos e buscas</b>…",
+  "prompt": "Quais dos meus títulos não têm a palavra mais buscada da categoria?",
+  "titulo": "Títulos sem a palavra buscada",
+  "linhas": [
+   {
+    "emoji": "🥤",
+    "nome": "Térmica inox 1 litro",
+    "detalhe": "falta \"garrafa\" · Garrafa Térmica Inox 1 L",
+    "tag": "trocar título"
+   },
+   {
+    "emoji": "🎒",
+    "nome": "Bolsa escolar reforçada",
+    "detalhe": "falta \"mochila\" · Mochila Escolar Reforçada",
+    "tag": "trocar título"
+   },
+   {
+    "emoji": "💡",
+    "nome": "Luz LED p/ mesa",
+    "detalhe": "falta \"luminária\" · Luminária LED de Mesa",
+    "tag": "trocar título"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "palavra",
+  "botao": "Ver sugestões de título"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu título tem a palavra que o cliente digita na busca? Se não tem, o seu anúncio nem aparece.\n\nFaz em 4 passos:\n1. Descobre como o cliente chama o produto.\n2. Coloca a palavra principal no começo do título.\n3. Tira palavra repetida e marca dos outros.\n4. Muda um título por vez e acompanha as visitas.\n\nCom 200 anúncios, revisar título por título toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus anúncios do Mercado Livre e as buscas da categoria e devolve quais títulos estão sem a palavra mais buscada, com uma sugestão de título.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #tituloanuncio #seo #vendasonline #inteligenciaartificial",
+ "short": {
+  "titulo": "Título sem a palavra que o cliente busca no Mercado Livre: 4 passos (e com IA) #shorts",
+  "tags": [
+   "titulo mercado livre",
+   "seo mercado livre",
+   "palavra-chave anuncio",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

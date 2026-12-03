@@ -1,0 +1,106 @@
+{
+ "num": 26,
+ "slug": "pedido-sem-nota-fiscal",
+ "data": "2026-12-03",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#1d4ed8",
+  "accent2": "#60a5fa",
+  "destaque": "#1e3a8a",
+  "brilho": "#eff6ff"
+ },
+ "narracao": "Pedido parado esperando nota fiscal atrasa o envio. E envio atrasado derruba a sua reputação.\nFaz assim. Primeiro: lista os pedidos pagos que ainda estão sem nota. Segundo: confere os dados fiscais do produto, como NCM e origem. Terceiro: emite as notas em lote. Quarto: confere se a nota chegou mesmo no pedido.\nAgora, fazer essa conta em oitenta pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais pedidos pagos ainda estão sem nota fiscal?\nEle devolve cada pedido com o produto, há quanto tempo foi pago e o status da nota.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Pedido pago<br><span class=\"a\">sem nota fiscal?</span>",
+  "emoji": "🧾",
+  "produto": "Fone bluetooth sem fio",
+  "selo": "PAGO",
+  "stats": [
+   {
+    "rotulo": "Horas esperando nota",
+    "valor": 26,
+    "ruim": true
+   },
+   {
+    "rotulo": "Pedidos sem nota",
+    "valor": 9
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 26
+  },
+  "alerta": "⚠ envio pode atrasar"
+ },
+ "c2": {
+  "titulo": "Nota em dia<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Pedidos sem nota",
+    "lista os pagos sem nota fiscal"
+   ],
+   [
+    "Dados fiscais",
+    "confere NCM e origem do produto"
+   ],
+   [
+    "Emite em lote",
+    "todas as notas de uma vez"
+   ],
+   [
+    "Confere o pedido",
+    "a nota chegou no pedido?"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 80,
+  "rotulo": "pedidos",
+  "sub": "todo dia"
+ },
+ "chat": {
+  "pensando": "Lendo <b>pedidos pagos</b>…",
+  "prompt": "Quais pedidos pagos ainda estão sem nota fiscal?",
+  "titulo": "Pedidos sem nota fiscal",
+  "linhas": [
+   {
+    "emoji": "🎧",
+    "nome": "Fone bluetooth sem fio",
+    "detalhe": "pago há 26 h · sem nota",
+    "tag": "emitir já"
+   },
+   {
+    "emoji": "🍳",
+    "nome": "Frigideira antiaderente",
+    "detalhe": "pago há 8 h · NCM vazio",
+    "tag": "corrigir NCM"
+   },
+   {
+    "emoji": "🧢",
+    "nome": "Boné aba curva",
+    "detalhe": "pago há 3 h · nota rejeitada",
+    "tag": "reemitir"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "pago",
+  "botao": "Ver pedidos sem nota"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Pedido parado esperando nota fiscal atrasa o envio. E envio atrasado derruba a sua reputação.\n\nFaz em 4 passos:\n1. Lista os pedidos pagos que ainda estão sem nota.\n2. Confere os dados fiscais do produto (NCM e origem).\n3. Emite as notas em lote.\n4. Confere se a nota chegou mesmo no pedido.\n\nCom 80 pedidos por dia, conferir isso na mão toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus pedidos do Mercado Livre e devolve quais pagos ainda estão sem nota, há quanto tempo e o status de cada nota.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #notafiscal #nfe #vendasonline #inteligenciaartificial",
+ "short": {
+  "titulo": "Pedido pago sem nota fiscal no Mercado Livre: 4 passos (e com IA) #shorts",
+  "tags": [
+   "nota fiscal mercado livre",
+   "nfe marketplace",
+   "pedido sem nota",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

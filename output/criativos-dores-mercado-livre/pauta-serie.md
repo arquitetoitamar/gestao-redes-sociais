@@ -32,9 +32,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 23 Campanha do ML que você perdeu | agendado 02/12 16h · Short csL4-olNxqs | 02/12 16h |
 | 24 Quanto sobra de cada venda | agendado 02/12 18h · Short M6o5g43Cliw | 02/12 18h |
 | 25 Estoque demais no Full | agendado 02/12 20h · Short WB5wNUsfrG8 | 02/12 20h |
-| 26 Pedido sem nota fiscal | a gerar | 03/12 16h |
+| 26 Pedido sem nota fiscal | agendado 03/12 16h · Short rbslceCUMzk | 03/12 16h |
 | 27 Anúncio fraco na Shopee | ⚠ confirmar diagnóstico de qualidade da Shopee no MC | 03/12 18h |
-| 28 Título sem a palavra que o cliente busca | a gerar | 03/12 20h |
+| 28 Título sem a palavra que o cliente busca | aguardando HeyGen (03/12 sem crédito; JSON pronto) | 03/12 20h |
 | 29 Raio-x das ferramentas do ML que você não usa | a gerar | 04/12 16h |
 | 30 Mexeu no anúncio que vendia | a gerar | 04/12 18h |
 | 31 Em qual produto reinvestir o lucro | a gerar | 04/12 20h |

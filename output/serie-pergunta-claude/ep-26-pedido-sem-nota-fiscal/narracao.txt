@@ -1,0 +1,5 @@
+Pedido parado esperando nota fiscal atrasa o envio. E envio atrasado derruba a sua reputação.
+Faz assim. Primeiro: lista os pedidos pagos que ainda estão sem nota. Segundo: confere os dados fiscais do produto, como NCM e origem. Terceiro: emite as notas em lote. Quarto: confere se a nota chegou mesmo no pedido.
+Agora, fazer essa conta em oitenta pedidos todo dia... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais pedidos pagos ainda estão sem nota fiscal?
+Ele devolve cada pedido com o produto, há quanto tempo foi pago e o status da nota.
+Comenta CONNECT que eu te mando o link no direct.
