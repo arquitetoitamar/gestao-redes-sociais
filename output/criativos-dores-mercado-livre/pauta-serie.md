@@ -44,6 +44,8 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 35 Conta nova: cedo demais pro Full | a gerar | 06/12 16h |
 | 36 Revisão da semana: mexer ou esperar | a gerar | 06/12 18h |
 | 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |
+| 38 Dois anúncios do mesmo produto | a gerar | 07/12 16h |
+| 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -271,3 +273,15 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) começa pelo estoque que você já tem: é dinheiro parado que pode girar sem compra nova; 2) não anuncia tudo: o que vende no balcão nem sempre vende online, e o contrário também; 3) pra cada produto, confere se tem procura no marketplace e se o preço fecha com taxa e frete; 4) sobe primeiro um lote pequeno dos que passaram na conferência e amplia conforme vender.
 - Pergunta: "Cruza o estoque do meu ERP com os meus anúncios: quais produtos eu tenho em estoque e ainda não anuncio no Mercado Livre, quanto tenho de cada e quais têm mais procura lá? Ordena por onde começar."
 - Resposta: produto · estoque no ERP · já anunciado? · sinal de procura no marketplace · "anunciar primeiro" ou "segurar" (valores de exemplo). ⚠ confirmar se o Marketplace Connect cruza o estoque do Bling/Olist com os anúncios e mostra a procura no ML.
+
+### 38. Dois anúncios do mesmo produto — paleta ciano (#164e63 / #0891b2 / #cffafe)
+- Gancho: "Criou outro anúncio igual pra aparecer mais na busca? Talvez você só tenha dividido a sua própria venda."
+- Passos: 1) dois anúncios do mesmo item disputam entre si: visita, venda e histórico ficam repartidos; 2) escolhe como principal o que tem mais venda e melhor avaliação; 3) as palavras que você queria alcançar com o segundo vão pro título e pra ficha técnica do principal; 4) o outro pausa, ou só fica no ar se for diferente de verdade (kit, cor, tamanho).
+- Pergunta: "Lista os meus anúncios ativos que parecem ser o mesmo produto (título, SKU ou ficha técnica parecidos), com visitas e vendas dos últimos 30 dias de cada um, e me diz qual manter como principal e o que levar do outro pra ele."
+- Resposta: grupo de anúncios parecidos · visitas e vendas de cada · "principal" ou "pausar/juntar" · palavras a levar pro título/ficha (valores de exemplo).
+
+### 39. Voltou o estoque e a venda não voltou — paleta carmim (#881337 / #e11d48 / #ffe4e6) ⚠ confirmar com o Itamar
+- Gancho: "O produto zerou, você repôs… e agora ele vende menos do que antes? Não é azar."
+- Passos: 1) anúncio parado alguns dias sem estoque perde força na busca, e ela não volta sozinha; 2) quando o estoque chegar, trata o anúncio como se fosse novo: preço competitivo e promoção ligada nos primeiros dias; 3) se usa Ads, dá um empurrão maior nessa semana de volta; 4) pra não repetir, calcula quantos dias o estoque dura e pede reposição antes de zerar, com folga (no Full, contando o tempo de chegada).
+- Pergunta: "Quais anúncios ficaram sem estoque no último mês e por quantos dias? Compara visitas e vendas por dia antes de zerar com depois que voltou, e me diz quais estão abaixo e quantos dias de estoque sobram hoje em cada um."
+- Resposta: anúncio · dias sem estoque · venda/dia antes × depois · dias de estoque restantes · "relançar com promoção" ou "normal" (valores de exemplo). ⚠ confirmar se o Marketplace Connect mostra o histórico de dias sem estoque por anúncio (senão, a pergunta fica só com antes × depois pelas visitas e vendas).
