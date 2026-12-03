@@ -910,3 +910,17 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Perguntado ao Itamar: recarregar ~R$ 150 para A1 + remarketing até 04/12 ou deixar encerrar.
 - Lembrete: 04/12 fim do A1 e do remarketing.
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 02/12/2026 (lida em 03/12 pela rotina das 08h, executada às ~08h15)
+| Campanha | 02/12 | Acumulado |
+|---|---|---|
+| A1 Topo VSL (fim 04/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 |
+| Remarketing /comece (fim 04/12) | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (5º dia). Gasto 02/12: R$ 0; 03/12 até ~08h15: R$ 0. A1, remarketing e Alcance notícia seguem ACTIVE na Meta, sem entrega. Sem recarga registrada. (Conta simples R$ 653 − R$ 608,19 daria ~R$ 45; o real é zero.)
+- **Decisão diária: nenhuma mudança** (sem saldo).
+- Pixel 02/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 24.541 (⚠️ sem anúncio → robô), ConectouCanal 21, ViewContent 14, CompleteRegistration 7, InitiateCheckout 1, ClicouAssinar 1, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 0.
+- Taxa VSL → Assinar: sem visitas pagas, não se aplica.
+- Stripe 02/12: **0 assinaturas Marketplace Connect** (última criada em 01/12 ~22h). Últimos 5 dias sem anúncio: 3, 3, 5, 6, 0.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques (1 robô).
+- Lembrete: 04/12 fim do A1 e do remarketing. Sem recarga, a rotina diária pode ser desligada depois de 04/12 (perguntado ao Itamar).
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
