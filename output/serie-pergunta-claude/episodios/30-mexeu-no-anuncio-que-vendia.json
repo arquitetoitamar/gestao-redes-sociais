@@ -1,0 +1,106 @@
+{
+ "num": 30,
+ "slug": "mexeu-no-anuncio-que-vendia",
+ "data": "2026-12-04",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#0369a1",
+  "accent2": "#38bdf8",
+  "destaque": "#0c4a6e",
+  "brilho": "#f0f9ff"
+ },
+ "narracao": "Seu anúncio vendia, você mudou uma coisa e a venda sumiu?\nFaz assim. Primeiro: anúncio que vende toda semana é o último que você mexe. Segundo: quer melhorar? Começa pelo que pesa menos, fotos do meio, descrição e respostas. Terceiro: uma mudança de cada vez, e espera alguns dias pra ver o efeito. Quarto: anota o que mudou e quando, pra saber o que voltar.\nAgora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios que vendiam toda semana caíram em visitas ou vendas nas últimas duas semanas?\nEle devolve cada anúncio com o antes e o depois.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Mexeu no anúncio<br>e a <span class=\"a\">venda sumiu?</span>",
+  "emoji": "📉",
+  "produto": "Mochila notebook 15\"",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Vendas por semana",
+    "valor": 14
+   },
+   {
+    "rotulo": "Depois da mudança",
+    "valor": 3,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 14,
+   "para": 3
+  },
+  "alerta": "⚠ caiu depois da troca"
+ },
+ "c2": {
+  "titulo": "Mexer sem perder venda<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Campeão por último",
+    "o que vende fica pro fim"
+   ],
+   [
+    "Começa pelo leve",
+    "fotos do meio, descrição"
+   ],
+   [
+    "Uma por vez",
+    "e espera alguns dias"
+   ],
+   [
+    "Anota tudo",
+    "o que mudou e quando"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 100,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Comparando <b>visitas e vendas</b>…",
+  "prompt": "Quais anúncios que vendiam toda semana caíram em visitas ou vendas nas últimas 2 semanas?",
+  "titulo": "Anúncios que caíram",
+  "linhas": [
+   {
+    "emoji": "🎒",
+    "nome": "Mochila notebook 15\"",
+    "detalhe": "visitas 820 → 310 · vendas 28 → 6",
+    "tag": "ver o que mudou"
+   },
+   {
+    "emoji": "☕",
+    "nome": "Cafeteira italiana",
+    "detalhe": "visitas 540 → 420 · vendas 18 → 9",
+    "tag": "ver o que mudou"
+   },
+   {
+    "emoji": "🧴",
+    "nome": "Garrafa squeeze 1 L",
+    "detalhe": "visitas 400 → 390 · vendas 12 → 5",
+    "tag": "ver o que mudou"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "caíram",
+  "botao": "Ver antes e depois"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu anúncio vendia bem, você mudou uma coisa e a venda sumiu?\n\nFaz em 4 passos:\n1. Anúncio que vende toda semana é o último que você mexe.\n2. Quer melhorar? Começa pelo que pesa menos: fotos do meio, descrição, respostas.\n3. Uma mudança de cada vez, e espera alguns dias pra ver o efeito.\n4. Anota o que mudou e quando, pra saber o que voltar se cair.\n\nCom 100 anúncios, comparar semana a semana toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus anúncios do Mercado Livre e devolve quais caíram em visitas ou vendas nas últimas 2 semanas, com o antes e o depois.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #anuncio #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Mexeu no anúncio do Mercado Livre e a venda caiu? 4 passos (e com IA) #shorts",
+  "tags": [
+   "anuncio mercado livre",
+   "queda de vendas",
+   "visitas mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

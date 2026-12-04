@@ -1,0 +1,105 @@
+{
+ "num": 31,
+ "slug": "em-qual-produto-reinvestir",
+ "data": "2026-12-04",
+ "hora": "20:00",
+ "paleta": {
+  "accent": "#c2410c",
+  "accent2": "#fb923c",
+  "destaque": "#7c2d12",
+  "brilho": "#fff7ed"
+ },
+ "narracao": "Sobrou dinheiro no mês e você não sabe se compra mais do mesmo ou tenta outro produto?\nFaz assim. Primeiro: antes de tirar pra você, separa o que volta pro negócio. Segundo: põe primeiro no produto que gira rápido e deixa sobra boa por venda. Terceiro: confere quantos dias de estoque ele ainda tem. Quarto: produto parado não recebe dinheiro novo até girar.\nAgora, fazer essa conta em oitenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios vendem todo dia, deixam boa sobra e têm estoque pra menos de trinta dias?\nEle devolve a lista em ordem de onde reinvestir primeiro.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Sobrou dinheiro.<br><span class=\"a\">Onde reinvestir?</span>",
+  "emoji": "💰",
+  "produto": "Organizador de gaveta",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Sobra do mês (R$)",
+    "valor": 3000
+   },
+   {
+    "rotulo": "Produtos na loja",
+    "valor": 80
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 3000
+  },
+  "alerta": "⚠ compra mais do mesmo ou outro?"
+ },
+ "c2": {
+  "titulo": "Reinvestir certo<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Separa a parte",
+    "o que volta pro negócio"
+   ],
+   [
+    "Gira e sobra",
+    "primeiro no que vende rápido"
+   ],
+   [
+    "Dias de estoque",
+    "pra não deixar zerar"
+   ],
+   [
+    "Parado espera",
+    "sem dinheiro novo até girar"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 80,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>vendas, sobra e estoque</b>…",
+  "prompt": "Quais anúncios vendem todo dia, deixam boa sobra e têm estoque pra menos de 30 dias?",
+  "titulo": "Onde reinvestir primeiro",
+  "linhas": [
+   {
+    "emoji": "🗂️",
+    "nome": "Organizador de gaveta",
+    "detalhe": "6/dia · sobra R$ 14 · 9 dias de estoque",
+    "tag": "repor 1º"
+   },
+   {
+    "emoji": "🧺",
+    "nome": "Cesto dobrável",
+    "detalhe": "4/dia · sobra R$ 11 · 15 dias de estoque",
+    "tag": "repor 2º"
+   },
+   {
+    "emoji": "🪴",
+    "nome": "Vaso autoirrigável",
+    "detalhe": "3/dia · sobra R$ 9 · 22 dias de estoque",
+    "tag": "repor 3º"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "reinvestir",
+  "botao": "Ver lista completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Sobrou dinheiro no mês e você não sabe se compra mais do mesmo ou tenta outro produto?\n\nFaz em 4 passos:\n1. Antes de tirar dinheiro pra você, separa o que volta pro negócio.\n2. Põe primeiro no produto que gira rápido e deixa sobra boa por venda.\n3. Confere quantos dias de estoque ele ainda tem, pra não deixar zerar.\n4. Produto parado não recebe dinheiro novo até girar.\n\nCom 80 anúncios, cruzar venda, sobra e estoque toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus anúncios do Mercado Livre e devolve quais vendem todo dia, deixam boa sobra e têm estoque pra menos de 30 dias, em ordem de onde reinvestir primeiro.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #estoque #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Em qual produto reinvestir o lucro no Mercado Livre: 4 passos (e com IA) #shorts",
+  "tags": [
+   "reinvestir lucro",
+   "estoque mercado livre",
+   "reposicao de estoque",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

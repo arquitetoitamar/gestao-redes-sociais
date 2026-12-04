@@ -35,9 +35,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 26 Pedido sem nota fiscal | agendado 03/12 16h · Short rbslceCUMzk | 03/12 16h |
 | 27 Anúncio fraco na Shopee | ⚠ confirmar diagnóstico de qualidade da Shopee no MC | 03/12 18h |
 | 28 Título sem a palavra que o cliente busca | aguardando HeyGen (03/12 sem crédito; JSON pronto) | 03/12 20h |
-| 29 Raio-x das ferramentas do ML que você não usa | a gerar | 04/12 16h |
-| 30 Mexeu no anúncio que vendia | a gerar | 04/12 18h |
-| 31 Em qual produto reinvestir o lucro | a gerar | 04/12 20h |
+| 29 Raio-x das ferramentas do ML que você não usa | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 16h |
+| 30 Mexeu no anúncio que vendia | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 18h |
+| 31 Em qual produto reinvestir o lucro | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 20h |
 | 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
 | 33 Marca dos outros no título | a gerar | 05/12 18h |
 | 34 Produto da moda que já está caindo | a gerar | 05/12 20h |

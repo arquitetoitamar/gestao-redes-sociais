@@ -1,0 +1,106 @@
+{
+ "num": 29,
+ "slug": "ferramentas-do-ml-que-voce-nao-usa",
+ "data": "2026-12-04",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#d946ef",
+  "accent2": "#e879f9",
+  "destaque": "#a21caf",
+  "brilho": "#fdf4ff"
+ },
+ "narracao": "Seu anúncio aparece pouco? Talvez você não use o que o próprio Mercado Livre te oferece.\nFaz assim. Primeiro: lista o que o Mercado Livre dá e marca o que você usa. Segundo: começa pelo barato: promoção e clip no anúncio campeão. Terceiro: Ads com verba pequena, só no que já vende. Quarto: liga uma por vez e compara as visitas.\nAgora, fazer essa conta em vinte anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: nos meus vinte mais vendidos, quais estão sem Full, promoção, clip ou Ads?\nEle devolve cada anúncio com o que falta e o próximo passo.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Você usa o que<br>o <span class=\"a\">ML te oferece?</span>",
+  "emoji": "🧰",
+  "produto": "Kit chaves de fenda",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Ferramentas do ML",
+    "valor": 4
+   },
+   {
+    "rotulo": "Usadas no anúncio",
+    "valor": 1,
+    "ruim": true
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 4,
+   "para": 1
+  },
+  "alerta": "⚠ sem promoção, clip e Ads"
+ },
+ "c2": {
+  "titulo": "Use o que o ML dá<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Lista e marca",
+    "Full, Ads, promoção e clip"
+   ],
+   [
+    "Começa pelo barato",
+    "promoção e clip no campeão"
+   ],
+   [
+    "Ads com pouca verba",
+    "só no que já vende"
+   ],
+   [
+    "Uma por vez",
+    "compara as visitas da semana"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 20,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>Full, promoções, clips e Ads</b>…",
+  "prompt": "Nos meus 20 mais vendidos, quais estão sem Full, promoção, clip ou Ads?",
+  "titulo": "O que falta em cada anúncio",
+  "linhas": [
+   {
+    "emoji": "🪛",
+    "nome": "Kit chaves de fenda",
+    "detalhe": "Full sim · promoção não · clip não · Ads não",
+    "tag": "criar promoção"
+   },
+   {
+    "emoji": "🔦",
+    "nome": "Lanterna recarregável",
+    "detalhe": "Full não · promoção sim · clip não · Ads não",
+    "tag": "gravar clip"
+   },
+   {
+    "emoji": "🧤",
+    "nome": "Luva de proteção",
+    "detalhe": "Full sim · promoção sim · clip sim · Ads não",
+    "tag": "Ads verba baixa"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "falta",
+  "botao": "Ver próximo passo"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Seu anúncio aparece pouco? Talvez você esteja deixando de lado o que o próprio Mercado Livre te oferece.\n\nFaz em 4 passos:\n1. Lista o que o ML oferece pro vendedor (Full, Ads, promoções da central, clips) e marca o que você usa.\n2. Começa pelo que custa pouco: uma promoção na central e um clip no anúncio que mais vende.\n3. Ads com verba pequena, só nos anúncios que já vendem.\n4. Liga uma coisa de cada vez e compara as visitas de uma semana com a seguinte.\n\nCom 20 anúncios, conferir um por um toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus anúncios do Mercado Livre e devolve quais estão sem Full, sem promoção, sem clip ou fora do Ads, com o próximo passo de cada um.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #mercadolivreads #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Ferramentas do Mercado Livre que você não usa: 4 passos (e com IA) #shorts",
+  "tags": [
+   "mercado livre ads",
+   "promoção mercado livre",
+   "clips mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}
