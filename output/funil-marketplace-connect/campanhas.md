@@ -924,3 +924,19 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques (1 robô).
 - Lembrete: 04/12 fim do A1 e do remarketing. Sem recarga, a rotina diária pode ser desligada depois de 04/12 (perguntado ao Itamar).
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 03/12/2026 (lida em 04/12 pela rotina das 08h, executada às ~14h10) — resumo final
+| Campanha | 03/12 | Acumulado (final) |
+|---|---|---|
+| A1 Topo VSL (fim 04/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · 49.373 pessoas · freq. 1,43 |
+| Remarketing /comece (fim 04/12) | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 · 9.897 pessoas · freq. 2,00 |
+| Alcance notícia (encerrou 30/11) | R$ 0 | 46.879 de 100 mil pessoas · R$ 98,53 · 17 visitas |
+| 1 milhão (pausada 28/11) | — | 164 mil impressões · R$ 315,95 (leitura de 29/11) |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (6º dia). Gasto 03/12: R$ 0; 04/12 até ~14h10: R$ 0. A1, remarketing e notícia ainda ACTIVE na Meta, sem entrega. A1 e remarketing terminam hoje (04/12).
+- **Decisão diária: nenhuma mudança** (sem saldo).
+- Pixel 03/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 10.237 (⚠️ sem anúncio → robô), ConectouCanal 27, ViewContent 10, InitiateCheckout 5, ClicouAssinar 4, CompleteRegistration 3, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 1.
+- Taxa VSL → Assinar: sem visitas pagas, não se aplica.
+- Stripe 03/12: **3 assinaturas Marketplace Connect** (todas Plus mensal, ativas) + 1 GestorPro em teste (não contada). Últimos 6 dias sem anúncio: 3, 3, 5, 6, 0, 3.
+- Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques.
+- Campanhas do período encerradas: mensagem final enviada dizendo que a rotina diária das 08h pode ser desligada (decisão do Itamar).
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
