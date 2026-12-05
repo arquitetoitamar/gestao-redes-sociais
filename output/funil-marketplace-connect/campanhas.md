@@ -940,3 +940,15 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `comece` sem leitura (403, link de outra conta); `madeira` 0 cliques.
 - Campanhas do período encerradas: mensagem final enviada dizendo que a rotina diária das 08h pode ser desligada (decisão do Itamar).
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 04/12/2026 (lida em 05/12 pela rotina das 08h, executada às ~10h35) — período encerrado
+| Campanha | 04/12 | Acumulado (final) |
+|---|---|---|
+| A1 Topo VSL (fim 04/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 |
+| Remarketing /comece (fim 04/12) | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (7º dia). Gasto 04/12: R$ 0; 05/12 até ~10h35: R$ 0. A1, remarketing e notícia ainda aparecem ACTIVE na Meta, sem entrega. Janela do A1 e do remarketing terminou em 04/12.
+- **Decisão diária: nenhuma mudança** (sem saldo, campanhas encerradas).
+- Pixel 04/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 16.748 (⚠️ sem anúncio → robô), ConectouCanal 19, CompleteRegistration 6, ClicouAssinar 3, ViewContent 3, InitiateCheckout 1, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 1.
+- Stripe 04/12: **1 assinatura Marketplace Connect** (Plus mensal, ativa). Fora da conta: 1 GestorPro em teste e 3 do Emissor NF-e (1 em teste, 2 testes cancelados). Últimos 7 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1.
+- Link curto (2 dias): `madeira` 0 cliques; `comece` não lido (403 em leituras anteriores, link de outra conta).
+- WhatsApp: resumo final enviado (✅ confirmado pelo Chatiops), perguntando se desliga a rotina ou recarrega para campanha nova.
