@@ -1,0 +1,105 @@
+{
+ "num": 34,
+ "slug": "produto-da-moda-caindo",
+ "data": "2026-12-05",
+ "hora": "20:00",
+ "paleta": {
+  "accent": "#8b5e34",
+  "accent2": "#c08a5b",
+  "destaque": "#3b2414",
+  "brilho": "#faf5ef"
+ },
+ "narracao": "Aquele produto que explodiu de venda mês passado… você vai recomprar o mesmo tanto?\nFaz assim. Primeiro: separa venda de pico, que subiu rápido, de venda de giro, parecida toda semana. Segundo: no produto de pico, se cada semana vende menos, a onda está passando. Terceiro: produto de pico só recebe compra pequena, do tamanho da última semana. Quarto: o dinheiro grande vai pro produto de giro.\nAgora, fazer essa conta em setenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: nas últimas oito semanas, quais produtos vendem estável e quais tiveram pico e já estão caindo?\nEle devolve quanto recomprar de cada um.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Explodiu de venda.<br><span class=\"a\">Recompra igual?</span>",
+  "emoji": "📈",
+  "produto": "Copo térmico com tampa",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Pico (vendas/sem.)",
+    "valor": 120
+   },
+   {
+    "rotulo": "Última semana",
+    "valor": 45
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 120
+  },
+  "alerta": "⚠ a onda pode estar passando"
+ },
+ "c2": {
+  "titulo": "Recomprar certo<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Pico ou giro",
+    "subiu rápido ou é igual toda semana"
+   ],
+   [
+    "Últimas 4 semanas",
+    "cada semana menos: onda passando"
+   ],
+   [
+    "Pico: compra pequena",
+    "do tamanho da última semana"
+   ],
+   [
+    "Giro: compra grande",
+    "repete a compra sem susto"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 70,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>8 semanas de vendas</b>…",
+  "prompt": "Nas últimas 8 semanas, quais produtos vendem estável e quais tiveram pico e já estão caindo?",
+  "titulo": "Pico ou giro",
+  "linhas": [
+   {
+    "emoji": "🥤",
+    "nome": "Copo térmico com tampa",
+    "detalhe": "120 → 80 → 60 → 45/sem · −25%",
+    "tag": "pico em queda"
+   },
+   {
+    "emoji": "🧦",
+    "nome": "Meia esportiva kit 3",
+    "detalhe": "32 → 30 → 33 → 31/sem",
+    "tag": "giro estável"
+   },
+   {
+    "emoji": "🔦",
+    "nome": "Lanterna recarregável",
+    "detalhe": "18 → 19 → 17 → 18/sem",
+    "tag": "giro estável"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "pico",
+  "botao": "Ver lista completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Aquele produto que explodiu de venda mês passado… você vai recomprar o mesmo tanto?\n\nFaz em 4 passos:\n1. Separa venda de pico (subiu rápido em poucas semanas) de venda de giro (parecida toda semana).\n2. Olha as últimas 4 semanas do produto de pico: se cada semana vende menos, a onda está passando.\n3. Produto de pico só recebe compra pequena, do tamanho da semana mais recente.\n4. O dinheiro grande vai pro produto de giro, que você repete sem susto.\n\nCom 70 anúncios, olhar a curva de cada um toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as suas vendas do Mercado Livre semana a semana e separa o que vende estável do que teve pico e já está caindo, antes de você recomprar.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #estoque #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Produto da moda caindo no Mercado Livre: recompra igual? 4 passos (e com IA) #shorts",
+  "tags": [
+   "produto da moda",
+   "recompra de estoque",
+   "estoque mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

@@ -38,9 +38,9 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 29 Raio-x das ferramentas do ML que você não usa | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 16h |
 | 30 Mexeu no anúncio que vendia | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 18h |
 | 31 Em qual produto reinvestir o lucro | aguardando HeyGen (04/12 sem crédito, saldo US$ 0,08; JSON pronto) | 04/12 20h |
-| 32 Duas contas no mesmo marketplace | a gerar | 05/12 16h |
-| 33 Marca dos outros no título | a gerar | 05/12 18h |
-| 34 Produto da moda que já está caindo | a gerar | 05/12 20h |
+| 32 Duas contas no mesmo marketplace | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 16h |
+| 33 Marca dos outros no título | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 18h |
+| 34 Produto da moda que já está caindo | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 20h |
 | 35 Conta nova: cedo demais pro Full | a gerar | 06/12 16h |
 | 36 Revisão da semana: mexer ou esperar | a gerar | 06/12 18h |
 | 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |

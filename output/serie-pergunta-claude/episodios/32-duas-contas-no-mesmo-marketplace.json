@@ -1,0 +1,105 @@
+{
+ "num": 32,
+ "slug": "duas-contas-no-mesmo-marketplace",
+ "data": "2026-12-05",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#ec4899",
+  "accent2": "#f472b6",
+  "destaque": "#831843",
+  "brilho": "#fdf2f8"
+ },
+ "narracao": "Abriu uma segunda conta achando que ia vender o dobro?\nFaz assim. Primeiro: duas contas com o mesmo produto disputam o mesmo comprador. Segundo: cada uma junta metade das vendas e das avaliações, e nenhuma fica forte. Terceiro: o produto repetido fica só na conta com a melhor reputação. Quarto: a outra conta, se ficar, vende uma linha diferente.\nAgora, fazer essa conta em sessenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais produtos estão nas duas contas, quanto cada uma vendeu no último mês e qual tem a reputação melhor?\nEle devolve a lista dizendo em qual conta cada produto fica.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Duas contas.<br><span class=\"a\">Vende o dobro?</span>",
+  "emoji": "👥",
+  "produto": "Garrafa térmica 1 L",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Vendas conta A/mês",
+    "valor": 42
+   },
+   {
+    "rotulo": "Vendas conta B/mês",
+    "valor": 18
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 42
+  },
+  "alerta": "⚠ uma conta disputa com a outra"
+ },
+ "c2": {
+  "titulo": "Juntar a força<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Mesmo comprador",
+    "as duas disputam a mesma venda"
+   ],
+   [
+    "Força dividida",
+    "metade das vendas e avaliações"
+   ],
+   [
+    "Fica na melhor",
+    "repetido só na de melhor reputação"
+   ],
+   [
+    "Outra linha",
+    "a 2ª conta vende outro produto"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 60,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Comparando <b>as duas contas</b>…",
+  "prompt": "Quais produtos estão nas duas contas, quanto cada uma vendeu no último mês e qual tem a reputação melhor?",
+  "titulo": "Onde cada produto fica",
+  "linhas": [
+   {
+    "emoji": "🧴",
+    "nome": "Garrafa térmica 1 L",
+    "detalhe": "A: 42 · B: 18 vendas/mês",
+    "tag": "só na conta A"
+   },
+   {
+    "emoji": "🍳",
+    "nome": "Frigideira antiaderente",
+    "detalhe": "A: 25 · B: 21 vendas/mês",
+    "tag": "só na conta A"
+   },
+   {
+    "emoji": "🔪",
+    "nome": "Kit facas inox",
+    "detalhe": "A: 9 · B: 14 vendas/mês",
+    "tag": "só na conta A"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "reputação",
+  "botao": "Ver lista completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Abriu uma segunda conta achando que ia vender o dobro? Olha o que está acontecendo com as duas.\n\nFaz em 4 passos:\n1. Duas contas com o mesmo produto disputam o mesmo comprador, uma contra a outra.\n2. Cada uma junta metade das vendas e das avaliações, e nenhuma fica forte.\n3. O produto repetido fica só na conta com a melhor reputação (no exemplo, a conta A).\n4. A outra conta, se ficar, vende uma linha diferente, sem anúncio repetido.\n\nCom 60 anúncios em duas contas, comparar tudo isso toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as suas contas do Mercado Livre e devolve quais produtos estão nas duas, quanto cada uma vendeu no último mês e em qual conta cada produto deve ficar.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #vendasonline #ecommerce #reputacao #inteligenciaartificial",
+ "short": {
+  "titulo": "Duas contas no Mercado Livre vendem o dobro? 4 passos pra juntar a força (e com IA) #shorts",
+  "tags": [
+   "duas contas mercado livre",
+   "reputacao mercado livre",
+   "anuncio repetido",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

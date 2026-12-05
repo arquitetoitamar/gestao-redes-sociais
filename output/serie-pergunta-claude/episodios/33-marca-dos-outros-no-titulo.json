@@ -1,0 +1,105 @@
+{
+ "num": 33,
+ "slug": "marca-dos-outros-no-titulo",
+ "data": "2026-12-05",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#16a34a",
+  "accent2": "#4ade80",
+  "destaque": "#14532d",
+  "brilho": "#f0fdf4"
+ },
+ "narracao": "Colocou o nome de uma marca famosa no título? Pode derrubar o seu anúncio.\nFaz assim. Primeiro: marca no título só se você revende aquela marca com autorização. Segundo: compatível com, ou tipo, também conta como uso da marca. Terceiro: varre os títulos e anota onde aparece marca que não é sua. Quarto: troca pelo que descreve o produto: tipo, medida, material e uso.\nAgora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais títulos citam uma marca diferente da marca do próprio anúncio, e qual seria o título novo sem ela?\nEle devolve cada título novo pra aprovar.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Marca dos outros<br><span class=\"a\">no seu título?</span>",
+  "emoji": "🏷️",
+  "produto": "Capa de celular",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Títulos com marca",
+    "valor": 12
+   },
+   {
+    "rotulo": "Anúncios ativos",
+    "valor": 100
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 12
+  },
+  "alerta": "⚠ pode derrubar o anúncio"
+ },
+ "c2": {
+  "titulo": "Título sem risco<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Só com autorização",
+    "marca no título só se você revende"
+   ],
+   [
+    "\"Compatível\" conta",
+    "\"tipo\" e marca no fim também"
+   ],
+   [
+    "Varre os títulos",
+    "anota a marca que não é sua"
+   ],
+   [
+    "Descreve o produto",
+    "tipo, medida, material e uso"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 100,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>títulos e marcas</b>…",
+  "prompt": "Quais títulos citam uma marca diferente da marca do próprio anúncio? Sugere um título novo sem ela.",
+  "titulo": "Títulos pra trocar",
+  "linhas": [
+   {
+    "emoji": "📱",
+    "nome": "Capa de celular silicone",
+    "detalhe": "novo: Capa Silicone Antiqueda 6,1\"",
+    "tag": "trocar título"
+   },
+   {
+    "emoji": "🎧",
+    "nome": "Fone bluetooth",
+    "detalhe": "novo: Fone Bluetooth In-ear com Case",
+    "tag": "trocar título"
+   },
+   {
+    "emoji": "👟",
+    "nome": "Tênis de corrida",
+    "detalhe": "novo: Tênis Corrida Masculino Leve",
+    "tag": "trocar título"
+   }
+  ],
+  "destaque": 0,
+  "destaque_palavra": "marca",
+  "botao": "Ver lista completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Colocou o nome de uma marca famosa no título pra aparecer mais? Isso pode derrubar o seu anúncio.\n\nFaz em 4 passos:\n1. Marca no título só se você revende aquela marca com autorização.\n2. \"Compatível com\", \"tipo\" ou a marca no fim do título continuam sendo uso da marca.\n3. Varre todos os títulos e anota onde aparece marca que não é sua.\n4. Troca pelo que descreve o produto: tipo, medida, material e uso.\n\nCom 100 anúncios, revisar título por título toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê os seus anúncios do Mercado Livre, aponta os títulos que citam uma marca diferente da marca do próprio anúncio e sugere um título novo sem ela, pra você aprovar.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #tituloanuncio #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Marca dos outros no título do Mercado Livre: 4 passos pra não derrubar o anúncio (e com IA) #shorts",
+  "tags": [
+   "titulo mercado livre",
+   "marca no titulo",
+   "anuncio derrubado",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}
