@@ -1,0 +1,105 @@
+{
+ "num": 35,
+ "slug": "conta-nova-cedo-pro-full",
+ "data": "2026-12-06",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#8b5cf6",
+  "accent2": "#a78bfa",
+  "destaque": "#4c1d95",
+  "brilho": "#f5f3ff"
+ },
+ "narracao": "Conta nova, quase nenhuma venda e você já quer mandar estoque pro Full? Calma que a ordem importa.\nFaz assim. Primeiro: confere se o produto tem procura e espaço de preço. Segundo: o primeiro mês é pra conta ganhar histórico; venda pequena é normal. Terceiro: acompanha a reputação e conta cada venda sem reclamação. Quarto: o Full entra quando um produto já mostrou que gira.\nAgora, fazer essa conta em trinta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quantas vendas eu já entreguei, como está minha reputação e qual produto pode ir primeiro pro Full?\nEle devolve se já é hora.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Conta nova.<br><span class=\"a\">Já pro Full?</span>",
+  "emoji": "📦",
+  "produto": "Tapete de yoga 6mm",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Vendas entregues",
+    "valor": 14
+   },
+   {
+    "rotulo": "Dias de conta",
+    "valor": 30
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 14
+  },
+  "alerta": "⚠ Full cedo demais prende dinheiro"
+ },
+ "c2": {
+  "titulo": "A ordem certa<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Procura antes",
+    "produto tem busca e espaço de preço"
+   ],
+   [
+    "1º mês: histórico",
+    "venda pequena é normal, segura o preço"
+   ],
+   [
+    "Reputação",
+    "conta cada venda sem reclamação"
+   ],
+   [
+    "Aí sim, o Full",
+    "quando um produto já mostrou giro"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 30,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Lendo <b>vendas e reputação</b>…",
+  "prompt": "Quantas vendas eu já entreguei, como está minha reputação e qual produto pode ir primeiro pro Full?",
+  "titulo": "Conta nova e Full",
+  "linhas": [
+   {
+    "emoji": "📋",
+    "nome": "Sua conta (30 dias)",
+    "detalhe": "14 entregues · 0 reclamação · 1 atraso",
+    "tag": "em formação"
+   },
+   {
+    "emoji": "🧘",
+    "nome": "Tapete de yoga 6mm",
+    "detalhe": "9 vendas · 6 na última semana",
+    "tag": "lote pequeno"
+   },
+   {
+    "emoji": "🥤",
+    "nome": "Garrafa squeeze 1L",
+    "detalhe": "4 vendas · 1 na última semana",
+    "tag": "ainda não"
+   }
+  ],
+  "destaque": 1,
+  "destaque_palavra": "Full",
+  "botao": "Ver análise completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Conta nova, quase nenhuma venda e você já quer mandar estoque pro Full? Calma que a ordem importa.\n\nFaz em 4 passos:\n1. Antes de anunciar, confere se o produto tem procura e espaço de preço.\n2. O primeiro mês é pra conta ganhar histórico: venda pequena é normal, não desiste nem queima preço.\n3. Acompanha a reputação e conta as vendas entregues sem reclamação, uma por uma.\n4. O Full entra quando a conta já tem as primeiras vendas boas e um produto mostrou que gira.\n\nCom 30 anúncios, acompanhar isso na mão toma tempo. Com o Marketplace Connect, o Claude (ou o ChatGPT) lê as suas vendas e a sua reputação no Mercado Livre e mostra qual produto já tem giro pra ser o primeiro a ir pro Full, ou se ainda é cedo.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #mercadolivrefull #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Conta nova no Mercado Livre: já dá pra mandar pro Full? 4 passos (e com IA) #shorts",
+  "tags": [
+   "mercado livre full",
+   "conta nova mercado livre",
+   "reputação mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

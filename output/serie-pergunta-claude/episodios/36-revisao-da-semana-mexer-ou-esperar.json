@@ -1,0 +1,105 @@
+{
+ "num": 36,
+ "slug": "revisao-da-semana-mexer-ou-esperar",
+ "data": "2026-12-06",
+ "hora": "18:00",
+ "paleta": {
+  "accent": "#3b82f6",
+  "accent2": "#93c5fd",
+  "destaque": "#1e3a8a",
+  "brilho": "#eff6ff"
+ },
+ "narracao": "Você muda preço, título e campanha quase todo dia… e no fim não sabe o que deu resultado?\nFaz assim. Primeiro: acompanhar todo dia é uma coisa, mexer todo dia é outra. Segundo: marca um dia fixo pra comparar sete dias com os sete anteriores. Terceiro: preço só muda pela média, não por um dia ruim. Quarto: campanha de Ads precisa de alguns dias quieta pra aprender.\nAgora, fazer essa conta em cinquenta anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: comparando esta semana com a anterior, o que mudou de verdade e o que é oscilação normal?\nEle devolve em quais vale mexer.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Mexe todo dia.<br><span class=\"a\">O que funcionou?</span>",
+  "emoji": "🔁",
+  "produto": "Suporte de celular",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Mudanças na semana",
+    "valor": 9
+   },
+   {
+    "rotulo": "Com resultado claro",
+    "valor": 0
+   }
+  ],
+  "anima": {
+   "stat": 0,
+   "de": 0,
+   "para": 9
+  },
+  "alerta": "⚠ mexer demais esconde o resultado"
+ },
+ "c2": {
+  "titulo": "Revisar sem afobar<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Olhar ≠ mexer",
+    "acompanha todo dia, muda com calma"
+   ],
+   [
+    "Dia fixo na semana",
+    "7 dias contra os 7 anteriores"
+   ],
+   [
+    "Preço pela média",
+    "não por um dia ruim isolado"
+   ],
+   [
+    "Ads precisa aprender",
+    "alguns dias sem mudança"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 50,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Comparando <b>7 dias × 7 anteriores</b>…",
+  "prompt": "Comparando esta semana com a anterior, o que mudou de verdade e o que é oscilação normal?",
+  "titulo": "Mexer ou esperar",
+  "linhas": [
+   {
+    "emoji": "🎧",
+    "nome": "Fone bluetooth",
+    "detalhe": "1.200 → 1.150 visitas · 30 → 29 vendas",
+    "tag": "oscilação normal"
+   },
+   {
+    "emoji": "📱",
+    "nome": "Suporte de celular",
+    "detalhe": "900 → 540 visitas · 20 → 11 vendas",
+    "tag": "queda real"
+   },
+   {
+    "emoji": "🎒",
+    "nome": "Mochila notebook",
+    "detalhe": "400 → 420 visitas · 8 → 9 vendas",
+    "tag": "oscilação normal"
+   }
+  ],
+  "destaque": 1,
+  "destaque_palavra": "mexer",
+  "botao": "Ver revisão completa"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Você muda preço, título e campanha quase todo dia… e no fim não sabe o que deu resultado?\n\nFaz em 4 passos:\n1. Acompanhar todo dia é uma coisa, mexer todo dia é outra: separa as duas.\n2. Marca um dia fixo na semana pra revisar e comparar 7 dias com os 7 anteriores.\n3. Preço só muda olhando a média de alguns dias, não um dia ruim isolado.\n4. Campanha de Ads precisa de alguns dias sem mudança pra aprender; fora disso, só mexe se algo sair muito do normal.\n\nCom 50 anúncios, essa comparação na mão toma a tarde. Com o Marketplace Connect, o Claude (ou o ChatGPT) compara a semana com a anterior em cada anúncio do Mercado Livre (visitas, vendas, conversão e gasto de Ads) e separa o que é queda real do que é oscilação normal.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #mercadoads #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Mercado Livre: mexer no anúncio ou esperar? Revisão da semana em 4 passos (e com IA) #shorts",
+  "tags": [
+   "revisão de anúncios",
+   "mercado ads",
+   "conversão mercado livre",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}

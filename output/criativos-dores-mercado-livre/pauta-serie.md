@@ -41,8 +41,8 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 32 Duas contas no mesmo marketplace | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 16h |
 | 33 Marca dos outros no título | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 18h |
 | 34 Produto da moda que já está caindo | aguardando HeyGen (05/12 sem crédito, saldo US$ 0,08; voz travou; JSON pronto) | 05/12 20h |
-| 35 Conta nova: cedo demais pro Full | a gerar | 06/12 16h |
-| 36 Revisão da semana: mexer ou esperar | a gerar | 06/12 18h |
+| 35 Conta nova: cedo demais pro Full | aguardando HeyGen (06/12 sem crédito, saldo US$ 0,08; JSON pronto) | 06/12 16h |
+| 36 Revisão da semana: mexer ou esperar | aguardando HeyGen (06/12 sem crédito, saldo US$ 0,08; JSON pronto) | 06/12 18h |
 | 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |
 | 38 Dois anúncios do mesmo produto | a gerar | 07/12 16h |
 | 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
