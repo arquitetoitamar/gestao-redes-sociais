@@ -46,6 +46,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |
 | 38 Dois anúncios do mesmo produto | a gerar | 07/12 16h |
 | 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
+| 40 Estoque vai acabar antes da reposição | ⚠ confirmar previsão de dias de estoque e prazo de reposição no MC | 07/12 20h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -285,3 +286,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) anúncio parado alguns dias sem estoque perde força na busca, e ela não volta sozinha; 2) quando o estoque chegar, trata o anúncio como se fosse novo: preço competitivo e promoção ligada nos primeiros dias; 3) se usa Ads, dá um empurrão maior nessa semana de volta; 4) pra não repetir, calcula quantos dias o estoque dura e pede reposição antes de zerar, com folga (no Full, contando o tempo de chegada).
 - Pergunta: "Quais anúncios ficaram sem estoque no último mês e por quantos dias? Compara visitas e vendas por dia antes de zerar com depois que voltou, e me diz quais estão abaixo e quantos dias de estoque sobram hoje em cada um."
 - Resposta: anúncio · dias sem estoque · venda/dia antes × depois · dias de estoque restantes · "relançar com promoção" ou "normal" (valores de exemplo). ⚠ confirmar se o Marketplace Connect mostra o histórico de dias sem estoque por anúncio (senão, a pergunta fica só com antes × depois pelas visitas e vendas).
+
+### 40. Estoque vai acabar antes da reposição — paleta salmão (#7c2d24 / #e2725b / #fde4de) ⚠ confirmar com o Itamar
+- Gancho: "Sobraram poucas unidades e a mercadoria nova só chega daqui a semanas? Vender rápido agora pode ser o maior erro."
+- Passos: 1) compara quantos dias o estoque dura no ritmo atual com quantos dias faltam pra reposição chegar; 2) se ele zera antes, o anúncio fica parado e perde força na busca: o objetivo vira esticar o estoque até a reposição; 3) ajusta o preço pra cima em passos, mais firmes quanto menor a folga, e desliga promoção e Ads desse item; 4) quando a reposição chegar, volta pro preço normal e religa o que desligou.
+- Pergunta: "Quais anúncios vão ficar sem estoque antes da próxima reposição? Mostra estoque atual, venda por dia, dias de estoque restantes e quantos dias faltam pra reposição, e sugere um ajuste de preço pra cada um esticar o estoque até lá, sem baixar da minha margem."
+- Resposta: anúncio · estoque · venda/dia · dias restantes × dias até a reposição · ajuste sugerido de preço · "desligar promoção/Ads" (valores de exemplo). ⚠ confirmar se o Marketplace Connect sabe a data da reposição (pedido de compra no ERP ou envio ao Full agendado); senão, o vendedor informa o prazo na pergunta.
