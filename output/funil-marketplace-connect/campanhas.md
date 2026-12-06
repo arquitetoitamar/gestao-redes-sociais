@@ -971,3 +971,14 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Rodízio pendente desde 28/11 feito: **A1 Reel Claude+ML+Shopee pausado** (no ar desde 03/11; R$ 517 · 3.226 visitas · R$ 0,16). Entrou **A4 | Reel série #20 Devolução** (`120255560157060007`, criativo `2968817490164470`, IG 17902352145610591, melhor orgânico da semana: 4 curtidas e 2 comentários), botão "Saiba mais" → `l.tiops.com.br/comece?o=meta-br-dez`. A3 MadeiraMadeira segue ativo.
 - Conta em modo rascunho na Meta: alterações publicadas às ~17h25; anúncio novo em análise. Entrega ainda marcava "account_spend_limit_reached" logo após publicar; às 17h30 o Gerenciador mostrava "Seus anúncios não estão sendo veiculados porque seus fundos acabaram" e A1 em "Erro no pagamento" → crédito ainda não caiu na conta 1322329366662228.
 - Para voltar ao vencedor antigo: reativar o anúncio `120255061346410007` (está só pausado).
+
+### 06/12/2026 ~17h45 — campanhas organizadas (pedido do Itamar: "Organize as campanhas")
+- Pausadas as 2 encerradas que ainda constavam ACTIVE: Notícia R$ 50 mi + Danilo e Remarketing /comece.
+- **16 arquivadas** (Itamar escolheu "Arquivar as 16"; resultados seguem nos relatórios, não dá para editar nem religar, só duplicar): BF26 Black Friday, C Remarketing VSL nov26 (antigo), Alcance 100 mil sellers, MX Connect ES, Isca avaliar anúncio, AR Connect ES, NFE Reel Claude, Story escritório out-26, Assinantes cadastro out-26, 3 testes Sellers set-26, Curso Claude Udemy, Curso IA Lista de Espera, post de maio, Notícia R$ 50 mi + Danilo.
+- Ficaram na lista (4):
+  | Campanha | Estado | Por quê |
+  |---|---|---|
+  | MC \| Topo VSL /comece (A1) | ativa, R$ 150 até 13/12 | vencedora, R$ 0,17/visita |
+  | MC \| 1 milhão de visualizações | pausada, R$ 1.184 de verba até 14/12 | pode voltar |
+  | MC \| C Remarketing /comece | pausada | R$ 0,26/visita, religar quando houver verba |
+  | MC \| Seguidores @tiopstecnologia | pausada | R$ 0,09/visita ao perfil |
