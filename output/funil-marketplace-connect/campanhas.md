@@ -952,3 +952,15 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Stripe 04/12: **1 assinatura Marketplace Connect** (Plus mensal, ativa). Fora da conta: 1 GestorPro em teste e 3 do Emissor NF-e (1 em teste, 2 testes cancelados). Últimos 7 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1.
 - Link curto (2 dias): `madeira` 0 cliques; `comece` não lido (403 em leituras anteriores, link de outra conta).
 - WhatsApp: resumo final enviado (✅ confirmado pelo Chatiops), perguntando se desliga a rotina ou recarrega para campanha nova.
+
+### 05/12/2026 (lida em 06/12 pela rotina das 08h, executada às ~08h15) — período encerrado
+| Campanha | 05/12 | Acumulado (final) |
+|---|---|---|
+| A1 Topo VSL (fim 04/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 |
+| Remarketing /comece (fim 04/12) | R$ 0 · 0 visitas | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Saldo zerado** desde a madrugada de 29/11 (8º dia). Gasto 05/12: R$ 0. A1, remarketing e notícia ainda aparecem ACTIVE na Meta, sem entrega.
+- **Decisão diária: nenhuma mudança** (sem saldo, campanhas encerradas).
+- Pixel 05/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 11.585 (⚠️ sem anúncio → robô), ConectouCanal 9, CompleteRegistration 6, Lead 2, ClicouAssinar 1, ViewContent 1, SubscribedButtonClick 0. Purchase (servidor): 0.
+- Stripe 05/12: **4 assinaturas Marketplace Connect** (todas Plus mensal, ativas). Últimos 8 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1, 4.
+- Link curto (2 dias): `madeira` 0 cliques; `comece` não lido (403 em leituras anteriores).
+- WhatsApp: **falhou** ("conexão WhatsApp não está ativa" no Chatiops). Texto salvo em `resumo-pendente.md`. Mensagem sugere desligar a rotina diária.
