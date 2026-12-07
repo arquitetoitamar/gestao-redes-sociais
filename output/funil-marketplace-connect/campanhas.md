@@ -982,3 +982,16 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
   | MC \| 1 milhão de visualizações | pausada, R$ 1.184 de verba até 14/12 | pode voltar |
   | MC \| C Remarketing /comece | pausada | R$ 0,26/visita, religar quando houver verba |
   | MC \| Seguidores @tiopstecnologia | pausada | R$ 0,09/visita ao perfil |
+
+### 06/12/2026 (lida em 07/12 pela rotina das 08h, executada às ~08h15)
+| Campanha | 06/12 | Acumulado |
+|---|---|---|
+| A1 Topo VSL (R$ 150 até 13/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · freq. 1,43 |
+| Remarketing /comece (pausada) | R$ 0 | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Recarga de 06/12 ainda não caiu.** Conjunto A1 ACTIVE com R$ 150 restantes, mas entrega "off" por `account_spend_limit_reached`. Gasto 06/12: R$ 0; 07/12 até ~08h15: R$ 0. A3 MadeiraMadeira e A4 Devolução ACTIVE, sem impressões.
+- **Decisão diária: nenhuma mudança** (sem entrega, nada a avaliar).
+- Pixel 06/12 (só navegador, dia BRT aproximado pelos blocos da Meta): PageView 16.297 (⚠️ sem anúncio → robô), ConectouCanal 12, ViewContent 3, CompleteRegistration 3, ClicouAssinar 1, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 0.
+- Stripe 06/12: **2 assinaturas Marketplace Connect** (Plus mensal, ativas) + 1 GestorPro em teste (não contada). Últimos 9 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1, 4, 2.
+- Link curto (2 dias): `madeira` 0 cliques (6 robôs); `comece` sem leitura (403, link de outra conta).
+- Pedido ao Itamar: conferir se o crédito entrou na conta (tela de cobrança pede 2FA dele).
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
