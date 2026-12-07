@@ -44,7 +44,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 35 Conta nova: cedo demais pro Full | aguardando HeyGen (06/12 sem crédito, saldo US$ 0,08; JSON pronto) | 06/12 16h |
 | 36 Revisão da semana: mexer ou esperar | aguardando HeyGen (06/12 sem crédito, saldo US$ 0,08; JSON pronto) | 06/12 18h |
 | 37 Loja física: o que do estoque anunciar primeiro | ⚠ confirmar leitura do estoque do ERP (Bling/Olist) cruzada com os anúncios e com a procura no ML | 06/12 20h |
-| 38 Dois anúncios do mesmo produto | a gerar | 07/12 16h |
+| 38 Dois anúncios do mesmo produto | aguardando HeyGen (sem saldo 07/12; JSON pronto) | 07/12 16h |
 | 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
 | 40 Estoque vai acabar antes da reposição | ⚠ confirmar previsão de dias de estoque e prazo de reposição no MC | 07/12 20h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |

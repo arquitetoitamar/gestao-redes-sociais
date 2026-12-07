@@ -1,0 +1,105 @@
+{
+ "num": 38,
+ "slug": "dois-anuncios-do-mesmo-produto",
+ "data": "2026-12-07",
+ "hora": "16:00",
+ "paleta": {
+  "accent": "#0891b2",
+  "accent2": "#22d3ee",
+  "destaque": "#155e75",
+  "brilho": "#ecfeff"
+ },
+ "narracao": "Criou outro anúncio igual pra aparecer mais na busca? Talvez só tenha dividido sua própria venda.\nFaz assim. Primeiro: dois anúncios do mesmo item repartem visita, venda e histórico. Segundo: escolhe como principal o que tem mais venda e melhor avaliação. Terceiro: as palavras do segundo vão pro título e pra ficha do principal. Quarto: o outro pausa, a não ser que seja kit, cor ou tamanho diferente.\nAgora, fazer essa conta em cem anúncios toda semana... Eu pergunto pro Claude, ligado no Mercado Livre pelo Marketplace Connect: quais anúncios meus parecem ser o mesmo produto, e qual eu mantenho como principal?\nEle devolve os pares e o que juntar.\nComenta CONNECT que eu te mando o link no direct.",
+ "c1": {
+  "titulo": "Dois anúncios iguais.<br><span class=\"a\">Venda dividida.</span>",
+  "emoji": "👯",
+  "produto": "Garrafa térmica 1 L",
+  "selo": "",
+  "stats": [
+   {
+    "rotulo": "Anúncio A · vendas/mês",
+    "valor": 18
+   },
+   {
+    "rotulo": "Anúncio B · vendas/mês",
+    "valor": 7
+   }
+  ],
+  "anima": {
+   "stat": 1,
+   "de": 0,
+   "para": 7
+  },
+  "alerta": "⚠ um disputa a busca com o outro"
+ },
+ "c2": {
+  "titulo": "Juntar a força<br><span>em 4 passos</span>",
+  "passos": [
+   [
+    "Eles brigam entre si",
+    "visita, venda e histórico repartidos"
+   ],
+   [
+    "Escolhe o principal",
+    "mais venda e melhor avaliação"
+   ],
+   [
+    "Leva as palavras",
+    "pro título e ficha do principal"
+   ],
+   [
+    "O outro pausa",
+    "só fica se for kit, cor ou tamanho"
+   ]
+  ],
+  "conta": null
+ },
+ "c3": {
+  "n": 100,
+  "rotulo": "anúncios",
+  "sub": "toda semana"
+ },
+ "chat": {
+  "pensando": "Comparando <b>títulos, SKU e ficha</b>…",
+  "prompt": "Quais anúncios meus parecem ser o mesmo produto, e qual eu mantenho como principal?",
+  "titulo": "Anúncios repetidos",
+  "linhas": [
+   {
+    "emoji": "🥤",
+    "nome": "Garrafa térmica 1 L (A)",
+    "detalhe": "1.300 visitas · 18 vendas · 4,8★",
+    "tag": "principal"
+   },
+   {
+    "emoji": "🥤",
+    "nome": "Garrafa térmica 1 L (B)",
+    "detalhe": "600 visitas · 7 vendas · levar \"inox\"",
+    "tag": "pausar e juntar"
+   },
+   {
+    "emoji": "🎒",
+    "nome": "Mochila kit 2 peças",
+    "detalhe": "kit diferente do avulso · 9 vendas",
+    "tag": "manter os dois"
+   }
+  ],
+  "destaque": 1,
+  "destaque_palavra": "juntar",
+  "botao": "Ver todos os pares"
+ },
+ "cta": "CONNECT",
+ "legenda_ig": "Criou outro anúncio igual pra aparecer mais na busca? Talvez você só tenha dividido sua própria venda.\n\nFaz em 4 passos:\n1. Dois anúncios do mesmo item disputam entre si: visita, venda e histórico ficam repartidos.\n2. Escolhe como principal o que tem mais venda e melhor avaliação.\n3. As palavras que você queria alcançar com o segundo vão pro título e pra ficha técnica do principal.\n4. O outro pausa, ou só fica no ar se for diferente de verdade (kit, cor, tamanho).\n\nCom 100 anúncios, achar os repetidos na mão toma horas. Com o Marketplace Connect, o Claude (ou o ChatGPT) olha seus anúncios ativos do Mercado Livre, agrupa os que parecem ser o mesmo produto (título, SKU ou ficha técnica parecidos), mostra visitas e vendas dos últimos 30 dias de cada um e diz qual manter como principal e o que levar do outro pra ele.\n\n💬 Comenta CONNECT que eu te mando o link no direct.\n\n(valores de exemplo)\n\n#mercadolivre #anuncios #vendasonline #ecommerce #inteligenciaartificial",
+ "short": {
+  "titulo": "Mercado Livre: dois anúncios do mesmo produto dividem a sua venda? 4 passos (e com IA) #shorts",
+  "tags": [
+   "anúncio duplicado",
+   "mercado livre",
+   "título de anúncio",
+   "claude",
+   "chatgpt",
+   "marketplace connect",
+   "ia para ecommerce",
+   "vender no mercado livre"
+  ]
+ }
+}
