@@ -47,6 +47,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 38 Dois anúncios do mesmo produto | aguardando HeyGen (sem saldo 07/12; JSON pronto) | 07/12 16h |
 | 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
 | 40 Estoque vai acabar antes da reposição | ⚠ confirmar previsão de dias de estoque e prazo de reposição no MC | 07/12 20h |
+| 41 Avaliação boa escondida no fim da página | ⚠ confirmar leitura das avaliações dos anúncios no MC | 08/12 16h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -292,3 +293,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) compara quantos dias o estoque dura no ritmo atual com quantos dias faltam pra reposição chegar; 2) se ele zera antes, o anúncio fica parado e perde força na busca: o objetivo vira esticar o estoque até a reposição; 3) ajusta o preço pra cima em passos, mais firmes quanto menor a folga, e desliga promoção e Ads desse item; 4) quando a reposição chegar, volta pro preço normal e religa o que desligou.
 - Pergunta: "Quais anúncios vão ficar sem estoque antes da próxima reposição? Mostra estoque atual, venda por dia, dias de estoque restantes e quantos dias faltam pra reposição, e sugere um ajuste de preço pra cada um esticar o estoque até lá, sem baixar da minha margem."
 - Resposta: anúncio · estoque · venda/dia · dias restantes × dias até a reposição · ajuste sugerido de preço · "desligar promoção/Ads" (valores de exemplo). ⚠ confirmar se o Marketplace Connect sabe a data da reposição (pedido de compra no ERP ou envio ao Full agendado); senão, o vendedor informa o prazo na pergunta.
+
+### 41. Avaliação boa escondida no fim da página — paleta uva (#581c87 / #7e22ce / #f3e8ff) ⚠ confirmar com o Itamar
+- Gancho: "Seu produto tem um monte de cinco estrelas… e quase ninguém chega a ver? É porque elas estão no rodapé do anúncio."
+- Passos: 1) quem compra decide muito pelo que outros compradores disseram, mas a maioria olha as fotos e desiste antes de rolar até as avaliações; 2) separa as avaliações de nota máxima que falam de algo concreto (chegou rápido, serviu, qualidade do material) e as fotos ou vídeos que clientes mandaram; 3) leva isso pra cima: uma das imagens do meio do anúncio com dois ou três trechos curtos dessas avaliações, e um clip juntando as imagens enviadas pelos clientes; 4) a primeira imagem continua só com o produto, sem texto, e a cada mês troca os trechos pelos mais recentes.
+- Pergunta: "Quais dos meus anúncios têm nota alta e mais avaliações, mas ainda não mostram isso nas imagens? Pra cada um, separa as três avaliações de cinco estrelas mais específicas, em frases curtas, pra eu usar numa imagem do anúncio."
+- Resposta: anúncio · nota média · nº de avaliações · três trechos curtos sugeridos · "montar imagem de prova social" (valores e trechos de exemplo). ⚠ confirmar se o Marketplace Connect lê as avaliações (nota e texto) dos anúncios do próprio vendedor; senão, a pergunta fica só com nota e quantidade, e os trechos o vendedor copia da página.
