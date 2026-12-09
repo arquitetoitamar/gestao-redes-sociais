@@ -86,6 +86,9 @@ def handler(event, context):
             dados.update(media_type='CAROUSEL', children=','.join(filhos))
         else:
             dados['image_url'] = event['url']
+            if event.get('user_tags'):
+                # [{"username": "fulano", "x": 0.5, "y": 0.5}]; só contas públicas
+                dados['user_tags'] = json.dumps(event['user_tags'])
         r = http('POST', '%s/%s/media' % (G, ig), dados)
         if 'id' not in r:
             raise RuntimeError('container recusado: %s' % r)

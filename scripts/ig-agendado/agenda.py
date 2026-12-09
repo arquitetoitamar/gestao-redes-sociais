@@ -3,8 +3,9 @@
 Não depende do Mac ligado na hora de publicar.
 
   python3 agenda.py infra                      cria/atualiza segredo, papéis e a Lambda
-  python3 agenda.py agenda <id> reel|imagem <arquivo> <legenda.md> "AAAA-MM-DD HH:MM" [capa_ms]
+  python3 agenda.py agenda <id> reel|imagem <arquivo> <legenda.md> "AAAA-MM-DD HH:MM" [capa_ms] [@usuario ...]
   python3 agenda.py agenda <id> carrossel <pasta-com-JPEGs> <legenda.md> "AAAA-MM-DD HH:MM"
+  python3 agenda.py codigo                     só atualiza o código da Lambda (não mexe no segredo)
   python3 agenda.py lista                      agendamentos pendentes e resultados
   python3 agenda.py cancela <id>
 
@@ -90,7 +91,7 @@ def textos(md):
     return legenda, '\n'.join(com).strip()
 
 
-def agenda(pid, tipo, arquivo, md, quando, capa=None):
+def agenda(pid, tipo, arquivo, md, quando, capa=None, marcas=()):
     legenda, comentario = textos(md)
     assert len(legenda) <= 2200 and legenda.count('#') <= 30
     if tipo == 'carrossel':
@@ -112,6 +113,11 @@ def agenda(pid, tipo, arquivo, md, quando, capa=None):
         ev = {'id': pid, 'tipo': tipo, 'url': url, 'key': key, 'caption': legenda, 'comentario': comentario, 'apagar_midia': True}
     if capa is not None:
         ev['thumb_offset'] = int(capa)
+    if marcas:
+        assert tipo == 'imagem', 'marcar pessoa só em imagem'
+        # marcas espalhadas na altura do meio da foto
+        ev['user_tags'] = [{'username': m, 'x': 0.25 + 0.5 * i / max(1, len(marcas) - 1) if len(marcas) > 1 else 0.25, 'y': 0.5}
+                           for i, m in enumerate(marcas)]
     teste = json.loads(lam.invoke(FunctionName=FN, Payload=json.dumps(dict(ev, teste=True)).encode())['Payload'].read())
     print('teste:', teste)
     assert teste.get('midia_http') == 200 and teste.get('conta') == 'tiopstecnologia' and not teste.get('ja_rodou'), teste
@@ -130,6 +136,15 @@ def agenda(pid, tipo, arquivo, md, quando, capa=None):
     print('agendado:', nome, quando, 'BRT')
 
 
+def codigo():
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, 'w', zipfile.ZIP_DEFLATED) as z:
+        z.write(os.path.join(AQUI, 'lambda_function.py'), 'lambda_function.py')
+    lam.update_function_code(FunctionName=FN, ZipFile=buf.getvalue())
+    lam.get_waiter('function_updated_v2').wait(FunctionName=FN)
+    print('código ok:', FN)
+
+
 def lista():
     for x in sch.list_schedules(NamePrefix='ig-')['Schedules']:
         d = sch.get_schedule(Name=x['Name'])
@@ -143,7 +158,11 @@ if __name__ == '__main__':
     if cmd == 'infra':
         infra()
     elif cmd == 'agenda':
-        agenda(*sys.argv[2:])
+        args = [a for a in sys.argv[2:] if not a.startswith('@')]
+        marcas = tuple(a[1:] for a in sys.argv[2:] if a.startswith('@'))
+        agenda(*args, marcas=marcas)
+    elif cmd == 'codigo':
+        codigo()
     elif cmd == 'lista':
         lista()
     elif cmd == 'cancela':
