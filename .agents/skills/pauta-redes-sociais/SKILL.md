@@ -35,8 +35,11 @@ Cadência: uma notícia por dia, disparada pelo usuário. Se já existe `output/
    - Grupo WhatsApp: `send_group_message` (MCP Chatiops; ferramenta diferida, carregar via ToolSearch
      `select:mcp__412ee624-9ab4-429a-b67e-24e89d8badd8__send_group_message,mcp__412ee624-9ab4-429a-b67e-24e89d8badd8__list_groups`).
      Grupo **#21 Consultoria IA marketplaces Claude ChatGPT**, JID `120363407151462316@g.us` (139 membros). Confirmar o JID com `list_groups`;
-     há grupos de nomes parecidos. O MCP envia só texto; a imagem não vai ao grupo (API REST é por número e exige `CHATIOPS_TOKEN`).
-     Avisar o usuário e deixar o card na pasta para ele anexar.
+     há grupos de nomes parecidos (em 09/12/2026 o mesmo JID aparecia como "Tiops - Geral - Claude GPT", 191 membros).
+     `send_group_message` envia só texto. **Card + legenda no grupo:** suba a imagem no bucket público
+     (`aws s3 cp card.png s3://tiops-public-assets-1785392019/temp/whatsapp/<nome>.png`, sem `--acl`) e chame `send_whatsapp`
+     com `number` = JID do grupo, `mediaUrl` = URL pública e `body` = legenda, com `idempotency_key`. Testado em 09/12/2026:
+     chegou certo. `get_message_status` e `list_group_messages` não mostram o envio; peça ao usuário para conferir e não reenvie.
    - Instagram/TikTok: skills `instagram-graph-publisher` e `tiktok-content-publisher`, só se o usuário aprovou esse destino.
 6. Commit e push de `output/pauta-*` (< 10 MB).
 

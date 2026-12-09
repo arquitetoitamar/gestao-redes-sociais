@@ -1024,4 +1024,4 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 
 ### 09/12/2026 ~16h15 — card dos conectores no WhatsApp
 - Itamar aprovou o card (`card-conectores.png`, gerado no Codex CLI) e escolheu o grupo **Tiops - Geral - Claude GPT** (191 membros, `120363407151462316@g.us`).
-- Enviado pelo Chatiops (`send_whatsapp` com o JID do grupo + `mediaUrl` do card em `s3://tiops-public-assets-1785392019/temp/whatsapp/card-conectores.png`), legenda = `whatsapp-conectores.md`. Retorno: ✅ id `3EB090EC9C0492E9610D47`. O status de entrega não acha a mensagem e `list_group_messages` não lista mensagens enviadas pela própria conexão → conferir no celular.
+- Enviado pelo Chatiops (`send_whatsapp` com o JID do grupo + `mediaUrl` do card em `s3://tiops-public-assets-1785392019/temp/whatsapp/card-conectores.png`), legenda = `whatsapp-conectores.md`. Retorno: ✅ id `3EB090EC9C0492E9610D47`. O status de entrega não acha a mensagem e `list_group_messages` não lista mensagens enviadas pela própria conexão → Itamar conferiu no celular: chegou certo (card + legenda).
