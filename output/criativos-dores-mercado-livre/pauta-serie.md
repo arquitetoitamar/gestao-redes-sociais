@@ -48,6 +48,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 39 Voltou o estoque e a venda não voltou | ⚠ confirmar histórico de dias sem estoque por anúncio no MC | 07/12 18h |
 | 40 Estoque vai acabar antes da reposição | ⚠ confirmar previsão de dias de estoque e prazo de reposição no MC | 07/12 20h |
 | 41 Avaliação boa escondida no fim da página | ⚠ confirmar leitura das avaliações dos anúncios no MC | 08/12 16h |
+| 42 Vendeu o que não tinha no estoque | ⚠ confirmar estoque do ERP × estoque do anúncio e quem cancelou cada venda no MC | 08/12 18h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -299,3 +300,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) quem compra decide muito pelo que outros compradores disseram, mas a maioria olha as fotos e desiste antes de rolar até as avaliações; 2) separa as avaliações de nota máxima que falam de algo concreto (chegou rápido, serviu, qualidade do material) e as fotos ou vídeos que clientes mandaram; 3) leva isso pra cima: uma das imagens do meio do anúncio com dois ou três trechos curtos dessas avaliações, e um clip juntando as imagens enviadas pelos clientes; 4) a primeira imagem continua só com o produto, sem texto, e a cada mês troca os trechos pelos mais recentes.
 - Pergunta: "Quais dos meus anúncios têm nota alta e mais avaliações, mas ainda não mostram isso nas imagens? Pra cada um, separa as três avaliações de cinco estrelas mais específicas, em frases curtas, pra eu usar numa imagem do anúncio."
 - Resposta: anúncio · nota média · nº de avaliações · três trechos curtos sugeridos · "montar imagem de prova social" (valores e trechos de exemplo). ⚠ confirmar se o Marketplace Connect lê as avaliações (nota e texto) dos anúncios do próprio vendedor; senão, a pergunta fica só com nota e quantidade, e os trechos o vendedor copia da página.
+
+### 42. Vendeu o que não tinha no estoque — paleta verde-menta (#065f46 / #34d399 / #ecfdf5) ⚠ confirmar com o Itamar
+- Gancho: "Você teve que cancelar uma venda porque o produto não estava na prateleira? Esse cancelamento conta contra você, e não contra o cliente."
+- Passos: 1) separa quem cancelou: se foi o comprador que desistiu, sua reputação não sente; se foi você, entra na conta da reputação; 2) o motivo mais comum de cancelar é o anúncio mostrar mais unidades do que existem de verdade; 3) confere o estoque de cada anúncio com o que está fisicamente no depósito (ou no seu sistema de gestão) e corrige a diferença; 4) a partir daí, saiu unidade por outro canal ou quebrou, baixa no anúncio no mesmo dia, e zerou, zera no anúncio na hora.
+- Pergunta: "Quais vendas eu cancelei nos últimos 60 dias e por quê? E em quais anúncios o estoque do Mercado Livre está maior que o estoque do meu sistema de gestão hoje?"
+- Resposta: venda · anúncio · quem cancelou (eu/comprador) · motivo; e anúncio · estoque no ML × estoque no sistema · diferença · "corrigir para X" (valores de exemplo). ⚠ confirmar se o Marketplace Connect mostra quem cancelou cada venda e se cruza o estoque do Bling/Olist com o dos anúncios; senão, a pergunta fica só com as vendas canceladas e o estoque dos anúncios, e o vendedor compara com a contagem dele.
