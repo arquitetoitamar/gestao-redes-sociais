@@ -9,7 +9,6 @@ Reel, Shorts e TikTok da mesma peça saem juntos.
 | qui 10/12 | 13h50 ✅ | Vídeo longo (11:23), publicado: https://youtu.be/q0FYiWQuZE4 | YouTube | `expedicao_final.mp4` + `capa.jpg` + `youtube_spec.json` |
 | qui 10/12 | 13h59 ✅ | Aviso "vídeo novo": cartão com a capa + corte 1 (39 s). Reel https://www.instagram.com/reel/Dgxo1VhBcIY/ e TikTok | Reels, TikTok | `shorts/aviso-video-novo_ig.mp4`, `_tt` (`aviso.py`) |
 | sex 11/12 | 17h | Corte 1 só no Shorts (Reels e TikTok já saíram no aviso); no lugar, puxar o corte 3 | Shorts |
-| (antigo) | 17h | Corte 1: "Não precisa ser programador" (38 s) | Reels, Shorts, TikTok | `shorts/programador_ig.mp4` (Reels), `_yt` (Shorts), `_tt` (TikTok) |
 | sáb 12/12 | 17h | Carrossel "5 formas de usar o Muse" (7 slides) | Instagram | `../carrossel-muse-ecommerce/slide_01..07.png` |
 | dom 13/12 | 17h | Corte 3: "Pedi pro Claude copiar um sistema" (44 s) | Reels, Shorts, TikTok | `shorts/claude-copia-sistema_*.mp4` |
 | seg 14/12 | 17h | Carrossel da expedição (8 slides) | Instagram | `carrossel/slide_01..08.png` |
