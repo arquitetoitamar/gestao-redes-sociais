@@ -6,10 +6,11 @@ Reel, Shorts e TikTok da mesma peça saem juntos.
 
 | Dia | Hora | Peça | Onde | Arquivo |
 |---|---|---|---|---|
-| sex 11/12 | 17h | Vídeo longo (11:23) | YouTube | `expedicao_final.mp4` + `capa.jpg` + `youtube_spec.json` |
-| sáb 12/12 | 17h | Corte 1: "Não precisa ser programador" (38 s) | Reels, Shorts, TikTok | `shorts/programador_ig.mp4` (Reels), `_yt` (Shorts), `_tt` (TikTok) |
-| dom 13/12 | 17h | Carrossel (8 slides) | Instagram | `carrossel/slide_01.png` … `slide_08.png` |
-| seg 14/12 | 17h | Corte 3: "Pedi pro Claude copiar um sistema" (44 s) | Reels, Shorts, TikTok | `shorts/claude-copia-sistema_*.mp4` |
+| qui 10/12 | 13h50 ✅ | Vídeo longo (11:23), publicado: https://youtu.be/q0FYiWQuZE4 | YouTube | `expedicao_final.mp4` + `capa.jpg` + `youtube_spec.json` |
+| sex 11/12 | 17h | Corte 1: "Não precisa ser programador" (38 s) | Reels, Shorts, TikTok | `shorts/programador_ig.mp4` (Reels), `_yt` (Shorts), `_tt` (TikTok) |
+| sáb 12/12 | 17h | Carrossel "5 formas de usar o Muse" (7 slides) | Instagram | `../carrossel-muse-ecommerce/slide_01..07.png` |
+| dom 13/12 | 17h | Corte 3: "Pedi pro Claude copiar um sistema" (44 s) | Reels, Shorts, TikTok | `shorts/claude-copia-sistema_*.mp4` |
+| seg 14/12 | 17h | Carrossel da expedição (8 slides) | Instagram | `carrossel/slide_01..08.png` |
 | ter 15/12 | 17h | Corte 2: "Impressão automática e bipagem" (47 s) | Reels, Shorts, TikTok | `shorts/impressao-bipagem_*.mp4` |
 
 Regras aplicadas:
@@ -53,7 +54,7 @@ Saiba mais no link da bio: marketplaces.tiops.com.br
 ```
 Mandei um vídeo pro Claude com o Marketplace Connect e saiu um painel de expedição funcionando: vendas, notas, etiquetas e bipagem ao vivo.
 
-Vídeo completo: (link do vídeo longo)
+Vídeo completo: https://youtu.be/q0FYiWQuZE4
 Comece aqui: https://l.tiops.com.br/comece?o=youtube-shorts-expedicao
 Comunidade no WhatsApp: https://l.tiops.com.br/comunidade
 ```
