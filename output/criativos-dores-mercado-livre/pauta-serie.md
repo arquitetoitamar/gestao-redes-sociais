@@ -49,6 +49,7 @@ Motor: `output/serie-pergunta-claude/motor/` (narração HeyGen voz c463ef5b ~US
 | 40 Estoque vai acabar antes da reposição | ⚠ confirmar previsão de dias de estoque e prazo de reposição no MC | 07/12 20h |
 | 41 Avaliação boa escondida no fim da página | ⚠ confirmar leitura das avaliações dos anúncios no MC | 08/12 16h |
 | 42 Vendeu o que não tinha no estoque | ⚠ confirmar estoque do ERP × estoque do anúncio e quem cancelou cada venda no MC | 08/12 18h |
+| 43 Fechou o mês: qual produto dobrar e qual trocar | a gerar | 08/12 20h |
 | 15 O que vender | ⚠ confirmar dados de concorrentes; sem OK, não sai | — |
 | 4 Anúncio sem vídeo | ⚠ confirmar se gerar/subir clip com IA está liberado | — |
 
@@ -306,3 +307,9 @@ Tarefa diária `monitor-pronix-pauta` (09h30): confere Reels novos do @pronixnap
 - Passos: 1) separa quem cancelou: se foi o comprador que desistiu, sua reputação não sente; se foi você, entra na conta da reputação; 2) o motivo mais comum de cancelar é o anúncio mostrar mais unidades do que existem de verdade; 3) confere o estoque de cada anúncio com o que está fisicamente no depósito (ou no seu sistema de gestão) e corrige a diferença; 4) a partir daí, saiu unidade por outro canal ou quebrou, baixa no anúncio no mesmo dia, e zerou, zera no anúncio na hora.
 - Pergunta: "Quais vendas eu cancelei nos últimos 60 dias e por quê? E em quais anúncios o estoque do Mercado Livre está maior que o estoque do meu sistema de gestão hoje?"
 - Resposta: venda · anúncio · quem cancelou (eu/comprador) · motivo; e anúncio · estoque no ML × estoque no sistema · diferença · "corrigir para X" (valores de exemplo). ⚠ confirmar se o Marketplace Connect mostra quem cancelou cada venda e se cruza o estoque do Bling/Olist com o dos anúncios; senão, a pergunta fica só com as vendas canceladas e o estoque dos anúncios, e o vendedor compara com a contagem dele.
+
+### 43. Fechou o mês: qual produto dobrar e qual trocar — paleta goiaba (#881337 / #fb7185 / #fff1f2)
+- Gancho: "Virou o mês e você vai repetir a mesma compra de todos os produtos, sem olhar qual deles entregou o que você esperava?"
+- Passos: 1) todo produto precisa de um número de vendas esperado pro mês, definido antes de anunciar; sem esse número, qualquer resultado parece bom; 2) no fechamento, põe lado a lado o esperado e o que cada um vendeu de verdade; 3) passou do esperado e o estoque acabou cedo? aumenta o pedido desse; ficou bem abaixo? ele não ganha compra nova, e só sai quando o substituto já estiver escolhido; 4) mantém sempre um candidato já estudado, pra vaga não ficar vazia.
+- Pergunta: "Quanto vendeu cada um dos meus anúncios nos últimos 30 dias? Minha meta era 40 vendas por produto: separa em 'aumentar a compra', 'manter' e 'trocar', e mostra quantos dias de estoque cada um ainda tem."
+- Resposta: anúncio · vendas em 30 dias · meta · % da meta · dias de estoque · decisão (aumentar/manter/trocar) (valores de exemplo).
