@@ -1,0 +1,857 @@
+1
+00:00:00,207 --> 00:00:04,253
+para vocês como automação e já substituiu
+uma pessoa que na minha operação mais e
+
+2
+00:00:04,253 --> 00:00:08,210
+toda a parte de emissão de
+nota de impressão de nota é
+
+3
+00:00:08,210 --> 00:00:11,940
+automática não precisa ninguém
+entrar no nosso ERP aqui para
+
+4
+00:00:11,940 --> 00:00:15,873
+imprimir para emitir a nota e
+depois imprimir tudo é feito
+
+5
+00:00:15,873 --> 00:00:19,707
+automaticamente meia e meia
+hora a impressora imprime os
+
+6
+00:00:19,707 --> 00:00:23,897
+pedidos que caíram no sistema antes eu
+tinha uma pessoa só para fazer isso
+
+7
+00:00:23,897 --> 00:00:27,547
+daqui ficar o dia e emitindo nota
+e imprimindo a etiqueta hoje é
+
+8
+00:00:27,547 --> 00:00:31,710
+100% automatizado show pessoal esse vídeo
+
+9
+00:00:31,710 --> 00:00:35,500
+aqui eu vou passar aqui vou
+fazer referência ao dono que é um
+
+10
+00:00:35,500 --> 00:00:39,600
+dono de operação mas o que eu queria
+trazer para você nesse vídeo a
+
+11
+00:00:39,600 --> 00:00:43,500
+gente consegue fazer isso daqui hoje você
+consegue fazer isso com a minha ferramenta
+
+12
+00:00:43,513 --> 00:00:47,650
+você me pergunta mas tem que ser programador
+né gente isso aqui eu sempre falo
+
+13
+00:00:47,650 --> 00:00:51,800
+para vocês vocês vão se tornar citizen
+developers então o papel de uma
+
+14
+00:00:51,800 --> 00:00:55,807
+pessoa vai fazer uma pessoa de
+negócio vai fazer aplicações como essa
+
+15
+00:00:56,547 --> 00:01:00,500
+como é que eu faria aqui no Claude
+exemplo para eu fazer esse processo
+
+16
+00:01:00,500 --> 00:01:01,300
+aqui
+
+17
+00:01:02,067 --> 00:01:05,647
+vou eu vou mostrar para vocês de uma uma
+forma mais simples tá mas você pode usar o
+
+18
+00:01:05,647 --> 00:01:09,430
+Claude code fazer isso daqui é se eu vier
+
+19
+00:01:09,430 --> 00:01:13,087
+aqui no Claude que já tá
+aberto aqui vou abrir um
+
+20
+00:01:13,407 --> 00:01:17,223
+vocês verem então o que que eu
+faria eu tenho aqui o vídeo no
+
+21
+00:01:17,223 --> 00:01:21,180
+finder ó eu vou arrastar o vídeo
+para cá que eu baixei vídeo do
+
+22
+00:01:21,870 --> 00:01:25,490
+amigo aqui eu vou ver qual que é
+o instagram dele eu coloco aqui
+
+23
+00:01:25,490 --> 00:01:29,520
+embaixo tá bom os meus
+clientes já fizeram isso tá
+
+24
+00:01:29,520 --> 00:01:33,503
+criaram aplicativos do utilizando
+a ferramenta que a gente criou
+
+25
+00:01:33,787 --> 00:01:36,967
+vamos colocar esse vídeo aqui vamos ver
+se carrega aqui porque ele tá um pouco
+
+26
+00:01:36,967 --> 00:01:40,903
+grande tá com 30 megas mas você poderia
+botar o link do vídeo do instagram
+
+27
+00:01:40,903 --> 00:01:45,103
+aqui entendeu inclusive para ele fazer
+isso para você mas por exemplo eu posso
+
+28
+00:01:45,103 --> 00:01:49,143
+falar o seguinte você tendo
+marketplace Connect instalado que é a
+
+29
+00:01:49,143 --> 00:01:52,757
+nossa ferramenta é vai
+conectar sua loja aqui mercado
+
+30
+00:01:52,757 --> 00:01:56,713
+livre e aí você conectar
+aqui do brasil né que tem
+
+31
+00:01:56,713 --> 00:02:00,577
+argentina méxico mas se conecta
+essa aqui do bom aí você vai
+
+32
+00:02:00,577 --> 00:02:04,753
+conectar aqui é o livre ele
+vai trazer sua conta para cá
+
+33
+00:02:04,857 --> 00:02:09,047
+você vem aqui ó conectar aí a
+tá vendo aí tem aqui as suas
+
+34
+00:02:09,047 --> 00:02:13,097
+contas mas eu gosto de vir
+por aqui a de a e o põe no
+
+35
+00:02:13,097 --> 00:02:17,027
+Claude esse mcp aqui eu
+copio certo eu de novo
+
+36
+00:02:17,027 --> 00:02:20,987
+essa parte do mcp porque o
+Claude mudo tempo inteiro né
+
+37
+00:02:20,987 --> 00:02:24,833
+então agora mudou tá vendo agora é plugins
+aqui no canto você clica em plugins
+
+38
+00:02:24,930 --> 00:02:28,267
+vem adicionar um plugin customizado aqui
+
+39
+00:02:28,267 --> 00:02:32,433
+adicionar um coletor personalizado cola
+
+40
+00:02:32,433 --> 00:02:36,353
+aqui e manda bala para frente
+depois que você autorizou esse esse
+
+41
+00:02:37,600 --> 00:02:41,463
+você vai de novo volta aqui onde a começou
+
+42
+00:02:41,463 --> 00:02:44,677
+aqui vou fechar vou falar o
+
+43
+00:02:45,573 --> 00:02:46,373
+ó use o market
+
+44
+00:02:47,056 --> 00:02:49,997
+marketplace Connect
+
+45
+00:02:51,120 --> 00:02:52,967
+implementar esta solução
+
+46
+00:02:54,287 --> 00:02:57,567
+apenas planeje porque ele vai desenvolver
+para mim vai sair planejando apenas
+
+47
+00:02:57,567 --> 00:03:00,190
+planeje primeiro e veja se é
+
+48
+00:03:00,190 --> 00:03:04,370
+possível qual o caminho
+tenho um marketplace
+
+49
+00:03:04,530 --> 00:03:08,320
+Connect aqui né o conector
+plugado aqui na minha operação
+
+50
+00:03:08,710 --> 00:03:11,947
+aí que o Claude vai fazer o
+Claude vai olhar esse vídeo vai
+
+51
+00:03:12,757 --> 00:03:16,897
+essa solução vai olhar já o que eu tenho
+de conhecimento aqui também na minha ia
+
+52
+00:03:16,897 --> 00:03:18,997
+tá um pouco vai montar para mim um plano
+
+53
+00:03:19,853 --> 00:03:23,897
+aí depois disso eu posso
+aplicar para o como que a gente
+
+54
+00:03:23,897 --> 00:03:28,020
+pode fazer isso para vários funcionários
+por exemplo um lá me pando outro
+
+55
+00:03:28,020 --> 00:03:31,730
+aqui acompanhando igual ele falou
+quero tirar a pessoa que faz isso
+
+56
+00:03:31,730 --> 00:03:35,747
+quais os processos que eu faço
+eu vou lá faço filtro do que tá
+
+57
+00:03:35,747 --> 00:03:39,267
+para imprimir de etiqueta e depois eu
+
+58
+00:03:39,267 --> 00:03:43,057
+vou mandar essa lista para a você fazer
+a expedição a expedição vai separar enfim
+
+59
+00:03:43,057 --> 00:03:44,427
+vai me par vai ver se já separou ou
+
+60
+00:03:46,120 --> 00:03:50,020
+esse processo inteiro que é um processo
+de operação do dia a dia de vocês
+
+61
+00:03:50,020 --> 00:03:50,820
+são
+
+62
+00:03:51,253 --> 00:03:55,167
+você pode fazer usando esse
+eu posso fazer um pronto só
+
+63
+00:03:55,167 --> 00:03:59,320
+mas eu vou mostrar um exemplo só de
+planejamento para a poder ser rápido
+
+64
+00:03:59,320 --> 00:04:02,520
+aqui aqui e a gente vai ver no
+Claude trabalhar aqui para a gente
+
+65
+00:04:03,400 --> 00:04:07,020
+se a gente fizer no Claude de
+melhor eu vocês a usar o Claude
+
+66
+00:04:07,020 --> 00:04:08,790
+de Claude ou codex
+
+67
+00:04:10,500 --> 00:04:14,467
+aqui também dá como falei eu quero
+fazer a parte mais simples tá que
+
+68
+00:04:14,467 --> 00:04:18,470
+fez aqui ó o plano para mim
+eu vou analisar o vídeo frame
+
+69
+00:04:18,470 --> 00:04:22,307
+tu dá para fazer marketplace connect
+já cobra maior parte passa falta
+
+70
+00:04:22,307 --> 00:04:26,140
+construir três coisas o
+agendador o agente que manda para
+
+71
+00:04:26,140 --> 00:04:30,320
+impressora e bipagem ó aí eu posso
+falar para ele ó o que faltar faz
+
+72
+00:04:30,320 --> 00:04:34,453
+aqui mesmo Claude porque
+o Claude já tem ele
+
+73
+00:04:34,453 --> 00:04:38,017
+também já tem agentes entendeu a gente não
+consegue criar o agente aqui dentro então
+
+74
+00:04:38,017 --> 00:04:41,737
+com o Claude por isso que o Claude tem
+que funcionar junto com o marketplace
+
+75
+00:04:41,737 --> 00:04:45,767
+Connect aí você pode integrar o
+vai pegar o bling ó corre para
+
+76
+00:04:45,767 --> 00:04:49,853
+emitir notas o Olist ou bling
+né porque o Claude não ainda
+
+77
+00:04:49,853 --> 00:04:53,743
+emitir nota pelo MCP pela
+API é o seguinte ó ele vai
+
+78
+00:04:53,743 --> 00:04:57,527
+falar quais são as etapas
+principais puxar os pedidos enviar
+
+79
+00:04:57,527 --> 00:05:01,260
+então vai fazer já mostrou aqui já mostrou
+aqui de todos o marketplace porque são
+
+80
+00:05:01,260 --> 00:05:05,410
+vários marketplace aqui
+Magalu tiktok shop Shein
+
+81
+00:05:05,410 --> 00:05:08,953
+shopee amazon né mercado
+e aqui eu vou emitir a
+
+82
+00:05:08,953 --> 00:05:13,037
+nota para poder ter uns que precisa
+emitir a nota antes então se você tem o
+
+83
+00:05:13,037 --> 00:05:16,833
+Olist também ou bling plugado aqui ó
+no marketplace connect quer ver ó aqui
+
+84
+00:05:16,833 --> 00:05:17,633
+lojas
+
+85
+00:05:18,780 --> 00:05:22,720
+aí tem ERPs aqui ó tá vendo se eu
+tenho bling ou o Olist ou Tiny já posso
+
+86
+00:05:22,720 --> 00:05:26,753
+mandar emitir nota e anexar lá
+no pedido já tá certo né mas
+
+87
+00:05:26,753 --> 00:05:30,300
+normalmente a pessoa deixa configurado
+automático e já vai estar pronto para enviar
+
+88
+00:05:30,300 --> 00:05:33,153
+mandar a nota ao canal
+gerar etiqueta ele vai
+
+89
+00:05:33,653 --> 00:05:37,231
+etiqueta é e vai olhar dar
+uma olhada nos prazos aqui
+
+90
+00:05:38,610 --> 00:05:42,450
+ele vai sugerir aqui se a sua conta já
+estiver conectado ele vai perguntar em
+
+91
+00:05:42,450 --> 00:05:46,213
+qual conta você quer fazer ó qual ERP deve
+emitir a nota dos pedidos aí eu tenho o
+
+92
+00:05:46,213 --> 00:05:49,923
+emissor da nossa empresa também que é
+o nfe tá grátis agora por enquanto tá
+
+93
+00:05:49,923 --> 00:05:53,840
+gente você emitir provar
+o 100% automático emite
+
+94
+00:05:53,840 --> 00:05:57,253
+automático caso aqui como você já
+tem o ERP configurado que eu sei
+
+95
+00:05:58,160 --> 00:06:01,753
+precisa é deixa eu nessa
+ponta aqui de teste
+
+96
+00:06:01,753 --> 00:06:05,253
+porque aí exemplo eu falei
+selecionei as pontas que eu quero
+
+97
+00:06:05,267 --> 00:06:09,033
+windows onde fica impressora
+térmica do modelo pcs da
+
+98
+00:06:09,033 --> 00:06:13,170
+expedição tá vendo eu um pcs
+windows aqui para fazer esse tipo de
+
+99
+00:06:13,170 --> 00:06:16,820
+teste mas não tá ligado agora mas é ou menos
+para simular como vocês vão desenvolver
+
+100
+00:06:17,100 --> 00:06:20,840
+isso aí dentro da operação de vocês
+esse vídeo não vai levar mais de 10
+
+101
+00:06:20,840 --> 00:06:25,010
+minutos gente e aí beleza ele vai
+fazer o plano aqui falou com onde que
+
+102
+00:06:25,010 --> 00:06:29,013
+eu vou emitir a nota onde que eu
+vou gerar as etiquetas e aí o que eu
+
+103
+00:06:29,013 --> 00:06:32,753
+posso fazer dentro do marketplace
+Connect gente posso pedir para ele
+
+104
+00:06:32,753 --> 00:06:36,933
+agrupar as etiquetas agrupar os
+pedidos produtos antes de fazer o envio
+
+105
+00:06:37,053 --> 00:06:41,213
+como ele fez no vídeo ele fez a cada
+meia hora ele vai pega e já manda
+
+106
+00:06:41,213 --> 00:06:45,353
+para impressora eu tenho
+computador da expedição tá na rede
+
+107
+00:06:45,353 --> 00:06:49,477
+você vai falar para ele ó o ip do
+computador da expedição tal aí você vai
+
+108
+00:06:49,477 --> 00:06:53,400
+pesquisar isso é uma coisa simples que
+você de fazer você vai encontrar lá vai
+
+109
+00:06:53,400 --> 00:06:57,367
+clicar no windows lá e procurar o
+endereço de rede né clicar lá no
+
+110
+00:06:57,367 --> 00:07:01,553
+wi-fi configurações de rede e você
+vai achar o endereço ip da sua
+
+111
+00:07:01,667 --> 00:07:05,733
+e aí que acontece você vai pegar a
+usuário e senha desse computador vai
+
+112
+00:07:05,733 --> 00:07:09,893
+dar para o Claude vai falar para ele
+configura tudo para mim lá no pc da
+
+113
+00:07:09,893 --> 00:07:14,040
+expedição vai configurar essa parte
+onde está impressora vai identificar
+
+114
+00:07:14,040 --> 00:07:17,350
+a impressora cada meia hora você fala
+para ele faz a busca cada meia hora dos
+
+115
+00:07:17,350 --> 00:07:21,550
+pedidos prontos enviar e já vai imprimir
+etiquetas automática ponto gente
+
+116
+00:07:21,550 --> 00:07:23,697
+qual a outra parte que vai faltar
+
+117
+00:07:24,553 --> 00:07:28,493
+eles é lá robô de impressão
+ele tá fazendo quando você
+
+118
+00:07:28,493 --> 00:07:32,633
+fizer essa parte você quer bipar
+para ver se o produto já foi
+
+119
+00:07:32,943 --> 00:07:37,053
+aí o que que você faz você pedir para
+o Claude criar um aplicativo um link
+
+120
+00:07:37,053 --> 00:07:40,987
+o aplicativo é o seu funcionário abrir no
+
+121
+00:07:40,987 --> 00:07:45,153
+celular pode ser um android um
+droidinho que você tem jogado aí que
+
+122
+00:07:45,153 --> 00:07:49,020
+você joga fora falar para ele cria um
+sistema de bip aqui para o celular
+
+123
+00:07:49,020 --> 00:07:52,673
+que já manda automaticamente
+para o meu sistema e aí feito
+
+124
+00:07:52,673 --> 00:07:56,800
+tá completo aquele passo a passo do
+vídeo aqui eu achei muito bom então por
+
+125
+00:07:56,800 --> 00:08:00,837
+isso que eu compartilhei trouxe para porque
+é assim que vocês vão desenvolver os
+
+126
+00:08:00,837 --> 00:08:04,820
+próprios aplicativos vão economizar
+milhares de reais talvez um funcionário que
+
+127
+00:08:04,820 --> 00:08:08,680
+cuida disso hoje igual ele falou
+você vai levar ele para outro ponto
+
+128
+00:08:08,680 --> 00:08:12,277
+da operação que mão de obra tá faltando
+então não pode mandar ninguém embora vocês
+
+129
+00:08:12,277 --> 00:08:16,387
+tem que remanejar essa pessoa
+certo para um local que faça
+
+130
+00:08:16,923 --> 00:08:20,563
+lá ele tá criando aqui um index.html tal
+
+131
+00:08:20,563 --> 00:08:24,240
+para gente verificar como que vai ficar as
+
+132
+00:08:24,240 --> 00:08:28,033
+telas do sistema legal aqui que
+ele montou a progressa construir
+
+133
+00:08:28,033 --> 00:08:31,967
+app operação 360 painel robô impressão e
+
+134
+00:08:31,967 --> 00:08:35,713
+publicar declarar capacidade gravar
+configuração inicial e verificar
+
+135
+00:08:35,713 --> 00:08:39,420
+a página publicada dei um
+prompt gente eu selecionei lá
+
+136
+00:08:39,420 --> 00:08:43,403
+algumas opções né um prompt
+com meu sistema conectado
+
+137
+00:08:43,403 --> 00:08:47,053
+esse tipo de solução você consegue
+criar dentro da sua operação
+
+138
+00:08:47,133 --> 00:08:50,953
+entende o poder disso uma licença de
+Claude você tem um sistema aqui que você
+
+139
+00:08:50,953 --> 00:08:55,063
+pagaria 300 400 reais por
+você tem essa licença de
+
+140
+00:08:55,063 --> 00:08:59,213
+Claude aqui que você vai criar não só isso
+você vai criar centenas de aplicativos
+
+141
+00:08:59,213 --> 00:09:03,187
+entende tempo quando você
+seguir os meus conteúdos e
+
+142
+00:09:03,187 --> 00:09:05,627
+começar a entender esse processo
+
+143
+00:09:06,837 --> 00:09:07,685
+vamos
+
+144
+00:09:10,553 --> 00:09:14,553
+aqui ele construiu tá vendo
+operação 360 vendas hoje
+
+145
+00:09:14,553 --> 00:09:17,220
+falta falta ncm notas emitidas
+
+146
+00:09:17,753 --> 00:09:21,797
+a separar e aqui ó você já tem o sistema
+
+147
+00:09:21,797 --> 00:09:25,450
+funcionando e aqui a bipagem do operador
+vendo vendo e aí você pode ver ao vivo
+
+148
+00:09:25,450 --> 00:09:28,620
+também ele vai ficar atualizando né ao
+vivo deixa eu ver o que configurar aqui ó
+
+149
+00:09:28,930 --> 00:09:31,190
+deixa eu ver o que configurar aqui ó
+
+150
+00:09:33,107 --> 00:09:33,907
+aqui ó
+
+151
+00:09:37,793 --> 00:09:41,620
+e aonde que tá o caminho impressora a
+
+152
+00:09:41,620 --> 00:09:45,623
+impressora e a impressora isso
+aqui é o jeito mais fácil gente de
+
+153
+00:09:45,623 --> 00:09:49,403
+fazer, o jeito mais simples, você não
+precisa ser programador, isso aqui e vai
+
+154
+00:09:49,403 --> 00:09:53,327
+funcionar, aí quando você
+transformar num sistema mais
+
+155
+00:09:53,327 --> 00:09:56,693
+profissional, igual ele
+fez ali, você vai poder
+
+156
+00:09:57,340 --> 00:10:01,300
+esse aplicativo para o Windows
+usando o Claude Code, aí
+
+157
+00:10:01,300 --> 00:10:05,403
+você vai clicar nessa aba aqui em
+cima, aqui nessa aba aqui do cantinho
+
+158
+00:10:05,403 --> 00:10:09,470
+aqui, tá vendo o Code? e você
+continua essa operação lá, aí ele
+
+159
+00:10:09,470 --> 00:10:13,130
+cria sim uma aplicação mais
+complexa, mas aqui pronto, tá
+
+160
+00:10:13,130 --> 00:10:17,297
+funcionando, é porque não tem
+nenhuma venda nessas lojas aqui,
+
+161
+00:10:17,390 --> 00:10:21,360
+por exemplo, se eu mudar de conta do
+Mercado Livre, colocar uma outra conta,
+
+162
+00:10:21,433 --> 00:10:25,340
+empresa emitente, já achou, tá vendo
+a empresa que vai emitir nota? e aí eu
+
+163
+00:10:25,340 --> 00:10:29,257
+falo se é homologação
+lá, que o meu emissor
+
+164
+00:10:29,257 --> 00:10:33,453
+tem essa opção, de 30
+minutos, imprimir Danf
+
+165
+00:10:33,453 --> 00:10:37,553
+também, se eu quiser, né, imprimir
+a Danf, caminho da sua, no
+
+166
+00:10:37,553 --> 00:10:38,733
+Windows, tá vendo?
+
+167
+00:10:39,453 --> 00:10:43,380
+opção silenciosa, da
+impressora, que colocar lá, da
+
+168
+00:10:43,380 --> 00:10:47,463
+impressora, e o operador, tá
+tudo configurado já, o emissor,
+
+169
+00:10:47,467 --> 00:10:50,773
+posso até simular aqui pra vocês, mas
+não tem necessidade, porque vocês já
+
+170
+00:10:50,773 --> 00:10:52,393
+entenderam a essência da coisa, certo?
+
+171
+00:10:53,203 --> 00:10:57,147
+então, é basicamente, é a gente pegar
+e fazer esse junto com o Marketplace
+
+172
+00:10:57,147 --> 00:11:01,273
+Connect, e você vai ver a mágica que vai
+acontecer na sua operação então eu te
+
+173
+00:11:01,273 --> 00:11:05,123
+convido a conhecer, o link tá aqui embaixo,
+faça parte do nosso ecossistema, não é
+
+174
+00:11:05,123 --> 00:11:08,860
+só essa ferramenta, temos muitas
+ferramentas aqui dentro do nosso
+
+175
+00:11:08,860 --> 00:11:13,030
+ecossistema, agentes, habilidades
+temos o escritório de agentes
+
+176
+00:11:13,030 --> 00:11:16,897
+também, que já tá funcionando
+já tem bastante clientes,
+
+177
+00:11:16,977 --> 00:11:20,527
+obrigado por assistir até esse vídeo,
+não deixa de se inscrever no canal
+
+178
+00:11:22,527 --> 00:11:23,327
+por Sônia
