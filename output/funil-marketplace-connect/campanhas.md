@@ -1025,3 +1025,16 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 ### 09/12/2026 ~16h15 — card dos conectores no WhatsApp
 - Itamar aprovou o card (`card-conectores.png`, gerado no Codex CLI) e escolheu o grupo **Tiops - Geral - Claude GPT** (191 membros, `120363407151462316@g.us`).
 - Enviado pelo Chatiops (`send_whatsapp` com o JID do grupo + `mediaUrl` do card em `s3://tiops-public-assets-1785392019/temp/whatsapp/card-conectores.png`), legenda = `whatsapp-conectores.md`. Retorno: ✅ id `3EB090EC9C0492E9610D47`. O status de entrega não acha a mensagem e `list_group_messages` não lista mensagens enviadas pela própria conexão → Itamar conferiu no celular: chegou certo (card + legenda).
+
+### 09/12/2026 (lida em 10/12 pela rotina das 08h, executada às ~08h15)
+| Campanha | 09/12 | Acumulado |
+|---|---|---|
+| A1 Topo VSL (R$ 150 até 13/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · freq. 1,43 |
+| Remarketing /comece (pausada) | R$ 0 | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Recarga de 06/12 ainda não caiu (4º dia).** Campanha A1 ACTIVE, entrega "off" por `account_spend_limit_reached`. A3 MadeiraMadeira e A4 Devolução ACTIVE, 0 impressões; A1 Reel Claude+ML+Shopee segue pausado. Gasto 09/12: R$ 0; 10/12 até ~08h15: R$ 0; últimos 7 dias: R$ 0.
+- **Decisão diária: nenhuma mudança** (sem entrega, nada a avaliar).
+- Pixel 09/12 (só navegador, dia BRT pelos blocos da Meta): PageView 969 (caiu de ~12 mil/dia: o tráfego de robô sumiu), ConectouCanal 36, CompleteRegistration 11, ClicouAssinar 8, SubscribedButtonClick 0, Lead 0, ViewContent 0. Purchase (servidor): 2.
+- Stripe 09/12: **4 assinaturas Marketplace Connect** (todas Plus mensal, ativas). Últimos 12 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1, 4, 2, 4, 1, 4.
+- Link curto (2 dias): `madeira` 0 cliques (1 robô); `comece` sem leitura (403, link de outra conta).
+- Pedido ao Itamar: conferir na cobrança da Meta se o PIX caiu; se não, refazer a recarga. A1 termina em 13/12.
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
