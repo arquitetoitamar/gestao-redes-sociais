@@ -1,0 +1,15 @@
+🎬 *Vídeo novo no canal: sistema de expedição com IA em 10 minutos*
+
+Um vendedor mostrou que uma automação com IA fez o trabalho de uma pessoa na expedição dele. Fui testar se dá pra montar o mesmo sistema sem programar, só com o Claude e o Marketplace Connect.
+
+No vídeo eu mostro:
+✅ Nota fiscal emitida sozinha (Olist, Bling, Tiny ou emissor NF-e)
+✅ Etiqueta indo pra impressora a cada 30 minutos
+✅ Bipagem de cada pacote pelo celular do funcionário
+✅ Painel com a operação toda ao vivo
+
+Funciona com Mercado Livre, Shopee, TikTok Shop, Magalu e Amazon.
+
+▶️ Assiste aqui: https://youtu.be/q0FYiWQuZE4
+
+Quer montar o seu? Saiba mais: https://l.tiops.com.br/comece?o=whatsapp-expedicao
