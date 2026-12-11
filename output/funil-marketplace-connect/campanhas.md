@@ -1038,3 +1038,16 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `madeira` 0 cliques (1 robô); `comece` sem leitura (403, link de outra conta).
 - Pedido ao Itamar: conferir na cobrança da Meta se o PIX caiu; se não, refazer a recarga. A1 termina em 13/12.
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 10/12/2026 (lida em 11/12 pela rotina das 08h, executada às ~08h15)
+| Campanha | 10/12 | Acumulado |
+|---|---|---|
+| A1 Topo VSL (até 13/12) | R$ 0 · 0 visitas | R$ 542,56 · 3.283 visitas · R$ 0,17 · freq. 1,43 |
+| Remarketing /comece (pausada) | R$ 0 | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ⚠️ **Recarga de 06/12 ainda não caiu (5º dia).** Campanha A1 ACTIVE, entrega "off" por `account_spend_limit_reached`. A3 MadeiraMadeira e A4 Devolução ACTIVE, 0 impressões; A1 Reel Claude+ML+Shopee segue pausado. Gasto 10/12: R$ 0; 11/12 até ~08h15: R$ 0; últimos 7 dias: R$ 0.
+- **Decisão diária: nenhuma mudança** (sem entrega, nada a avaliar).
+- Pixel 10/12 (só navegador, dia BRT pelos blocos da Meta): PageView 10.600 (⚠️ voltou a subir sem anúncio → robô), ConectouCanal 26, CompleteRegistration 4, InitiateCheckout 2, ViewContent 2, ClicouAssinar 1, SubscribedButtonClick 0, Lead 0. Purchase (servidor): 1.
+- Stripe 10/12: **1 assinatura Marketplace Connect** (Plus mensal, ativa) + 1 GestorPro em teste (não contada). Últimos 13 dias sem anúncio: 3, 3, 5, 6, 0, 3, 1, 4, 2, 4, 1, 4, 1.
+- Link curto (2 dias): `madeira` 0 cliques (1 robô); `comece` sem leitura (403, link de outra conta).
+- Pedido ao Itamar: conferir na cobrança da Meta se o PIX caiu; se não, refazer a recarga. A1 termina em 13/12 (domingo).
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
