@@ -38,3 +38,8 @@ Rascunho criado pelo conector Meta ADS (não publicado; publica com `ads_activat
 ## Rastreio (11/12)
 - PR arquitetoitamar/meli-oauth-buddy#787: link curto repassa fbclid; tela Integrações manda origem/fbp/fbc ao checkout. Aguardando merge.
 - Diagnóstico Stripe 07–10/12: maioria das assinaturas MC fecha pelo Payment Link estático (sem metadata) → Purchase segue só com e-mail.
+
+## Publicação (11/12)
+- Bloqueio era saldo pré-pago zerado (não limite). Itamar recarregou R$ 500 por Pix.
+- Campanha Muse publicada e ativa; anúncio aprovado, entrega "preparando".
+- Topo VSL /comece (até 13/12) voltou a entregar com A3 (MadeiraMadeira) e A4 (Reel série #20 Devolução).
