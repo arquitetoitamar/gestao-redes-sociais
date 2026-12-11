@@ -1,0 +1,139 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=block" rel="stylesheet">
+<script src="__GSAP__"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:#f7f9fc;font-family:'Plus Jakarta Sans',sans-serif;color:#0b1d33;-webkit-font-smoothing:antialiased;position:relative}
+.bg1{position:absolute;width:900px;height:900px;left:-300px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(25,230,160,.16),rgba(25,230,160,0) 65%)}
+.bg2{position:absolute;width:1000px;height:1000px;right:-380px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(90,124,255,.16),rgba(90,124,255,0) 65%)}
+.abs{position:absolute}
+.marca{left:60px;top:70px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:26px;color:#4a5568;letter-spacing:.02em}
+.marca .m{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#1877f2,#7b5cff);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800}
+.marca .x{color:#a0aec0}
+/* títulos */
+.tit{left:60px;top:150px;width:960px;opacity:0}
+.pill{display:inline-block;font-weight:800;font-size:26px;letter-spacing:.07em;padding:12px 24px;border-radius:999px;color:#fff;margin-bottom:20px}
+.p-azul{background:linear-gradient(135deg,#4f6bff,#7b5cff)}.p-verde{background:#0fbf86}.p-laranja{background:#ff7a1a}
+h1{font-weight:800;font-size:66px;line-height:1.08;letter-spacing:-.025em}
+h1 b{color:#0fbf86}h1 i{font-style:normal;color:#4f6bff}
+/* celular */
+.card{left:160px;top:470px;width:760px;height:1200px;border-radius:46px;background:#0b0b0d;border:10px solid #fff;
+ box-shadow:0 30px 80px rgba(11,29,51,.22),0 0 0 1px rgba(11,29,51,.06);overflow:hidden;opacity:0}
+.card img{position:absolute;left:0;top:0;width:740px;opacity:0}
+/* bonequinho e balões */
+.mas{opacity:0;transform-origin:50% 100%}
+.bal{opacity:0;max-width:640px;padding:24px 30px;border-radius:34px;font-weight:700;font-size:38px;line-height:1.22;
+ box-shadow:0 14px 40px rgba(11,29,51,.14)}
+.b-muse{background:#fff;border:3px solid #4f6bff;color:#0b1d33;border-bottom-left-radius:10px}
+.b-ml{background:#ffe600;color:#2d3277;border-bottom-right-radius:10px}
+.b-sh{background:#ee4d2d;color:#fff;border-bottom-right-radius:10px}
+.b-dica{background:#fff;border:3px solid #0fbf86;border-bottom-left-radius:10px;font-size:34px;max-width:560px}
+.who{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800;opacity:.75;margin-bottom:8px;letter-spacing:.03em}
+.who img{height:40px}
+.logo{opacity:0;background:#fff;border-radius:30px;box-shadow:0 12px 34px rgba(11,29,51,.13);display:flex;align-items:center;justify-content:center}
+.logo img{max-width:78%;max-height:78%}
+.chip{font-weight:800;font-size:34px}
+.ok{position:absolute;right:-10px;top:-10px;width:52px;height:52px;border-radius:50%;background:#0fbf86;color:#fff;font-size:30px;font-weight:800;
+ display:flex;align-items:center;justify-content:center;border:4px solid #fff;opacity:0}
+.cta{opacity:0}
+.barra{display:flex;align-items:center;gap:22px;margin:0 0 22px}
+.barra .nm{width:250px;font-weight:800;font-size:34px;text-align:right}
+.barra .tr{height:58px;border-radius:16px;background:linear-gradient(90deg,#0fbf86,#19e6a0);width:0}
+.barra .n{font-weight:800;font-size:36px;color:#0b1d33;min-width:90px}
+.sub{font-weight:600;font-size:36px;color:#4a5568;margin-top:22px;line-height:1.35}
+.grande{font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.03em;text-align:center}
+.grande b{color:#0fbf86}
+.link{display:inline-block;margin-top:30px;font-weight:800;font-size:44px;color:#fff;background:#0b1d33;padding:22px 40px;border-radius:999px}
+</style></head><body>
+<div class="bg1"></div><div class="bg2"></div>
+<div class="abs marca"><div class="m">M</div>Muse <span class="x">+</span> Marketplace Connect</div>
+__CORPO__
+<script>
+const C = __CFG__;
+gsap.ticker.lagSmoothing(0);
+const tl = gsap.timeline({paused:true});
+const $ = s => document.querySelector(s);
+const em = (sel, t, d=.45) => tl.fromTo(sel,{opacity:0,y:40},{opacity:1,y:0,duration:d,ease:'back.out(1.6)'},t);
+const sai = (sel, t, d=.3) => tl.to(sel,{opacity:0,y:-30,duration:d,ease:'power2.in'},t);
+const pop = (sel, t) => tl.fromTo(sel,{opacity:0,scale:.4},{opacity:1,scale:1,duration:.45,ease:'back.out(2)'},t);
+const S = C.cenas;
+// ---- 0: gancho
+em('#t0', .15, .55);
+tl.fromTo('#m0',{opacity:0,y:260,scale:.8},{opacity:1,y:0,scale:1,duration:.7,ease:'back.out(1.5)'},.25);
+['#lg1','#lg2','#lg3','#lg4','#lg5'].forEach((s,i)=>pop(s,.45+i*.12));
+const B0 = [['#b1',.95],['#b2',2.05],['#b3',3.2],['#b4',4.3]];
+B0.forEach(([s,t])=>pop(s,t));
+tl.to(['#b1','#b2'],{y:-260,opacity:0,duration:.4,ease:'power2.in'},3.05);
+em('#c0', 5.35);
+// bonequinho "fala" nos balões dele
+[.95,3.2].forEach(t=>tl.to('#m0',{scaleY:.95,scaleX:1.03,duration:.12,yoyo:true,repeat:5,ease:'sine.inOut'},t));
+tl.to(['#t0','#m0','#lg1','#lg2','#lg3','#lg4','#lg5','#b3','#b4','#c0'],{opacity:0,duration:.35},S[1].t-.35);
+// ---- cenas com o celular
+tl.fromTo('#card',{opacity:0,y:120,scale:.92},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.4)'},S[1].t);
+tl.fromTo('#mp',{opacity:0,x:-200},{opacity:1,x:0,duration:.5,ease:'back.out(1.6)'},S[1].t+.3);
+C.passos.forEach((p,i)=>{
+  const t0=p.t, t1=p.t+p.dur;
+  if(i>0) tl.to('#card',{scale:.97,duration:.12,yoyo:true,repeat:1},t0-.06);
+  em('#tp'+i, t0+.05, .45); sai('#tp'+i, t1-.28);
+  tl.set('#img_'+p.clip,{opacity:1},t0); tl.set('#img_'+p.clip,{opacity:0},t1);
+  tl.to('#card',{height:p.cardH,duration:.35,ease:'power2.inOut'},t0);
+  tl.fromTo('#img_'+p.clip,{y:p.pan[0]},{y:p.pan[1],duration:p.dur,ease:'none'},t0);
+  pop('#dp'+i, t0+.55); tl.to('#dp'+i,{opacity:0,duration:.25},t1-.25);
+  tl.to('#mp',{scaleY:.95,scaleX:1.03,duration:.12,yoyo:true,repeat:3,ease:'sine.inOut'},t0+.55);
+});
+const fimP = C.passos[C.passos.length-1];
+tl.to(['#card','#mp'],{opacity:0,y:80,duration:.35,ease:'power2.in'},C.conectado.t-.3);
+// ---- conectado
+const K = C.conectado.t;
+em('#tk', K+.05);
+tl.fromTo('#mk',{opacity:0,y:200,scale:.7},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(1.7)'},K+.1);
+['#k1','#k2','#k3','#k4','#k5','#k6'].forEach((s,i)=>{pop(s,K+.35+i*.1); tl.to(s+' .ok',{opacity:1,scale:1,duration:.3,ease:'back.out(3)'},K+.9+i*.12);});
+tl.to('#mk',{y:-40,duration:.25,yoyo:true,repeat:3,ease:'power1.out'},K+.7);
+tl.to(['#tk','#mk','#k1','#k2','#k3','#k4','#k5','#k6'],{opacity:0,duration:.3},C.acoes.t-.3);
+// ---- ações (gravação)
+const A = C.acoes;
+tl.fromTo('#card',{opacity:0,y:120},{opacity:1,y:0,duration:.5,ease:'back.out(1.4)'},A.t);
+tl.set('#card',{height:A.cardH},A.t);
+tl.set('#img_'+A.clip,{opacity:1},A.t); tl.set('#img_'+A.clip,{opacity:0},A.t+A.dur);
+tl.fromTo('#img_'+A.clip,{y:A.pan[0]},{y:A.pan[1],duration:A.dur,ease:'none'},A.t);
+em('#ta', A.t+.05);
+tl.fromTo('#mp',{opacity:0,x:-200,y:0},{opacity:1,x:0,duration:.5,ease:'back.out(1.6)'},A.t+.3);
+pop('#da', A.t+.8);
+tl.to(['#card','#mp','#ta','#da'],{opacity:0,duration:.3},C.barras.t-.3);
+// ---- barras por marketplace
+const R = C.barras;
+em('#tr', R.t+.05);
+tl.fromTo('#mr',{opacity:0,x:200},{opacity:1,x:0,duration:.55,ease:'back.out(1.5)'},R.t+.15);
+document.querySelectorAll('.barra').forEach((el,i)=>{
+  em(el, R.t+.35+i*.12, .4);
+  tl.to(el.querySelector('.tr'),{width:el.dataset.w+'px',duration:.7,ease:'power3.out'},R.t+.45+i*.12);
+  const n=el.querySelector('.n'), o={v:0};
+  tl.to(o,{v:+el.dataset.v,duration:.7,ease:'power3.out',onUpdate:()=>n.textContent=Math.round(o.v)},R.t+.45+i*.12);
+});
+em('#sr', R.t+1.4);
+tl.to(['#tr','#mr','#sr','.barra'],{opacity:0,duration:.3},C.cta.t-.3);
+// ---- CTA
+const F = C.cta.t;
+tl.fromTo('#mf',{opacity:0,y:240,scale:.8},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(1.6)'},F+.05);
+em('#cf', F+.25, .5);
+tl.to('#mf',{rotation:-4,duration:.3,yoyo:true,repeat:5,ease:'sine.inOut'},F+.7);
+tl.set({}, {}, C.dur);
+
+// avanço quadro a quadro
+const imgs = {}; C.passos.concat([A]).forEach(p=>imgs[p.clip]=p);
+window.seek = async (t) => {
+  tl.seek(t, false);
+  const vivos = [];
+  for (const k in imgs) {
+    const p = imgs[k];
+    if (t >= p.t - .02 && t < p.t + p.dur + .02) {
+      const i = Math.min(p.n, Math.max(1, Math.floor((t - p.t) * 30) + 1));
+      const el = document.getElementById('img_'+k), src = 'clip/'+k+'/f_'+String(i).padStart(4,'0')+'.jpg';
+      if (!el.src.endsWith(src)) { el.src = src; vivos.push(el.decode().catch(()=>{})); }
+    }
+  }
+  await Promise.all(vivos);
+  return true;
+};
+</script></body></html>
