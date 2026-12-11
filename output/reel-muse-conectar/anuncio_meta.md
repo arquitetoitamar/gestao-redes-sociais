@@ -28,3 +28,13 @@ Rascunho criado pelo conector Meta ADS (não publicado; publica com `ads_activat
 | C Remarketing /comece | R$ 199 | 777 | R$ 0,26 | encerrada em 04/12; religar só com OK |
 | 1 milhão de visualizações | R$ 316 | 36 | R$ 8,78 | segue pausada (pior custo) |
 | Seguidores visita ao perfil | R$ 52 | — | — | segue pausada (0 seguidores atribuídos) |
+
+## ManyChat (11/12)
+- `CONNECT - Marketplace Connect` (geral, qualquer post) manda o passo a passo do **Claude**.
+- Criada e **LIVE** `CONNECT - Reel Muse conectar (11/12)`: só no Reel do Muse, palavra CONNECT, DM com os 4 passos do Muse.
+  Botões: "Conectar minha loja" → l.tiops.com.br/automatizar-loja?o=manychat-muse · "Saiba mais" → l.tiops.com.br/connect-saiba-mais?o=manychat-muse
+- Gatilho de post específico deve ter prioridade sobre o de "qualquer post"; conferir no primeiro comentário real.
+
+## Rastreio (11/12)
+- PR arquitetoitamar/meli-oauth-buddy#787: link curto repassa fbclid; tela Integrações manda origem/fbp/fbc ao checkout. Aguardando merge.
+- Diagnóstico Stripe 07–10/12: maioria das assinaturas MC fecha pelo Payment Link estático (sem metadata) → Purchase segue só com e-mail.

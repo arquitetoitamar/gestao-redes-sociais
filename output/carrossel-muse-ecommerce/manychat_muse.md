@@ -29,3 +29,9 @@ Aqui estão os 5 comandos pra testar no Muse da Meta (no muse.ai ou no WhatsApp)
 E se quiser a IA executando dentro das suas lojas (pedidos, notas e anúncios), conheça o Marketplace Connect 👇
 
 Botão "Saiba mais" → https://l.tiops.com.br/connect-saiba-mais?o=manychat-muse
+
+## Status (11/12/2026)
+
+- Automação `MUSE - 5 comandos do Muse (carrossel)` criada e **LIVE** (cópia da CONNECT; palavra MUSE; qualquer publicação).
+  Botão único "Saiba mais" → https://l.tiops.com.br/connect-saiba-mais?o=manychat-muse-carrossel
+- Comentário bônus publicado e **fixado** no post DgxmPuAodFV (pelo Instagram web).
