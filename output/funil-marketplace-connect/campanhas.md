@@ -1051,3 +1051,21 @@ Gasto desde a recarga ~R$ 210; saldo estimado ~R$ 230; acaba ~25/11 à noite. Su
 - Link curto (2 dias): `madeira` 0 cliques (1 robô); `comece` sem leitura (403, link de outra conta).
 - Pedido ao Itamar: conferir na cobrança da Meta se o PIX caiu; se não, refazer a recarga. A1 termina em 13/12 (domingo).
 - WhatsApp: enviado (✅ confirmado pelo Chatiops).
+
+### 11/12/2026 (lida em 12/12 pela rotina das 08h, executada às ~08h15)
+| Campanha / anúncio | 11/12 | Acumulado (até 12/12 ~08h15) |
+|---|---|---|
+| A1 Topo VSL (até 13/12) | R$ 37,80 · 107 visitas · R$ 0,35 · freq. 1,08 | R$ 587,67 · 3.405 visitas · R$ 0,17 · freq. 1,38 |
+| ↳ A4 Reel série #20 Devolução | R$ 24,93 · 64 visitas · R$ 0,39 | R$ 31,31 · 78 visitas · R$ 0,40 |
+| ↳ A3 Reel MadeiraMadeira | R$ 12,87 · 43 visitas · R$ 0,30 | R$ 23,40 · 81 visitas · R$ 0,29 |
+| Muse conectar `120255635147850007` (R$ 210 até 18/12) | R$ 19,40 · 57 visitas · R$ 0,34 · 7 comentários · freq. 1,07 | R$ 24,18 · 64 visitas · R$ 0,38 |
+| Remarketing /comece (pausada) | R$ 0 | R$ 199,10 · 777 visitas · R$ 0,26 |
+- ✅ **Recarga de R$ 500 (Pix de 11/12) caiu**; A1 e Muse voltaram a entregar. Gasto total 11/12: R$ 57,20. Hoje até ~08h15: R$ 12,09.
+- Saldo estimado: nova base R$ 500 (saldo estava zerado) − gasto desde 11/12 = **~R$ 443 no fim de 11/12**. Verba programada restante: A1 R$ 104,89 + Muse ~R$ 185,82 = ~R$ 291; sobram ~R$ 140.
+- **Decisão diária: nenhuma mudança.** Nenhum anúncio acima de R$ 0,45/visita. A3 passou de 7 dias no ar (criado em 09/11), mas quase não tinha entregue (R$ 23 no total), é o mais barato do conjunto e o A1 termina em 13/12: um anúncio novo mal sairia da análise.
+- ⚠️ A1 acima de R$ 0,30/visita no 1º dia após a parada; vira alerta se repetir em 12/12.
+- Pixel 11/12 (só navegador, dia BRT): PageView 4.087, ConectouCanal 28, ViewContent 12, CompleteRegistration 8, ClicouAssinar 4, Lead 1, SubscribedButtonClick 0. Purchase (servidor): 3. São números do site todo, não só dos anúncios.
+- Stripe 11/12: **4 assinaturas Marketplace Connect** (3 Plus mensal, 1 Pro Max mensal, ativas). Média dos 13 dias sem anúncio: 2,8/dia.
+- Link curto: `madeira` 70 cliques em 11/12, todos `meta-madeira` (9 robôs em 2 dias); `comece` sem leitura (403, link de outra conta), então `meta-muse` e `meta-br-dez` não foram medidos.
+- Pergunta ao Itamar: estender o A1 até 18/12 com os ~R$ 140 que sobram?
+- WhatsApp: enviado (✅ confirmado pelo Chatiops).
